@@ -9,6 +9,7 @@ permissions:
 
 jobs:
   ask:
+    if: vars.CLAUDE_RULE != ''   # no rule in the Console yet: nothing to ask
     runs-on: ubuntu-latest
     env:   # four names and a file. None of them is a secret.
       ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.CLAUDE_RULE }}
