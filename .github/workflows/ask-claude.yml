@@ -1,8 +1,7 @@
 # Copy this file to .github/workflows/ of your own repository.
 name: Ask Claude without a stored key
 
-on:
-  workflow_dispatch:   # a button on the page Actions
+on: push
 
 permissions:
   id-token: write      # this run may ask GitHub for a note that says who it is
