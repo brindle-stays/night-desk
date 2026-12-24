@@ -1,0 +1,13 @@
+.venv/
+search/models/
+__pycache__/
+cases/*.json
+cases/batch.txt
+rebooking/run/
+rebooking/managed_ids.json
+last_season/batch.txt
+last_season/answers.jsonl
+programs/
+logs/
+spans/
+records/

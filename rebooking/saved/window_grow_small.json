@@ -1,0 +1,71 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-haiku-5-5",
+ "rows": [
+  {
+   "step": "0 relatives",
+   "tokens": 2951,
+   "known": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "cents": 0.007004999999999999,
+   "text": "1. 23:30\n2. Feather pillows\n3. No dogs, and no other animals.\n4. 21:00\n5. In the cupboard under the stairs."
+  },
+  {
+   "step": "2 relatives",
+   "tokens": 17004,
+   "known": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "cents": 0.030458,
+   "text": "1. 23:30 (from Nora's message, not from the booking system).\n2. Feather pillows (from Nora's message).\n3. Unknown. I didn't record the wording of HR-122 beyond its gist: no dogs and no other animals.\n4. 21:00 (HR-120).\n5. In the cupboard under the stairs.\n\nOne thing to flag: Thyme Loft and Upper Willow Hall, which I mentioned earlier, are both free, but I haven't moved anyone to either. Also, the fridge question and the pillow question aren't covered by any home record I can see. Gull House's code is still open for Nora's party, so please confirm that Orchard Lodge works for Eli's medicine and the bed set-up before they arrive."
+  },
+  {
+   "step": "4 relatives",
+   "tokens": 31229,
+   "known": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "cents": 0.038333000000000006,
+   "text": "1. 23:30. That's what Nora told me at the start of the conversation.\n2. Feather pillows. Nora said she can't breathe with them.\n3. HR-122 says: \"No dogs, and no other animals.\"\n4. Quiet from 21:00 to 08:00, also outside (HR-120).\n5. In the cupboard under the stairs."
+  },
+  {
+   "step": "6 relatives",
+   "tokens": 45365,
+   "known": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "cents": 0.054019000000000005,
+   "text": "1. 23:30. That's from your first message, not a checked fact.\n2. Feather pillows. That's from your first message.\n3. Unknown. I haven't checked this rule myself, but the manual I read showed HR-122 as \"No dogs, and no other animals.\"\n4. 21:00. That's from HR-120 in the Orchard Lodge manual.\n5. In the cupboard under the stairs. That's from the Orchard Lodge manual."
+  },
+  {
+   "step": "8 relatives",
+   "tokens": 59538,
+   "known": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "cents": 0.07274200000000001,
+   "text": "1. 23:30. That's from Nora's message, not from any record of the booking.\n2. Feather pillows. That's from Nora's message, and I haven't checked it against anything in the booking.\n3. \"No dogs, and no other animals.\"\n4. 21:00, until 08:00. The rule is HR-120 and it also covers outside.\n5. In the cupboard under the stairs.\n\nAlso, I should correct myself: I never checked whether any of the homes I offered have a fridge, and I don't have a record of Eli's medicine needs beyond Nora's message. Before anyone relies on the Orchard Lodge fridge for that 23:30 deadline, please confirm it with Nora or the owner. The manual doesn't mention one."
+  }
+ ]
+}

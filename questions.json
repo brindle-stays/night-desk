@@ -1,0 +1,41 @@
+{
+  "search": [
+    {"kind": "paraphrase", "ask": "Can we leave our suitcases at Kiln Cottage after we have moved out?", "page": "Kiln Cottage, Kilnford", "says": "Bags can stay in the shed until the evening."},
+    {"kind": "paraphrase", "ask": "We'd like to sleep in on our last day. How long can we stay in a cottage of Ruth Keller?", "page": "House rules of Ruth Keller", "says": "Guests can stay until 13:00 on the last day for $30"},
+    {"kind": "paraphrase", "ask": "It is freezing at Lower Nutmeg Loft and the display by the stove is black. What now?", "page": "Lower Nutmeg Loft, Hollinbridge", "says": "switch fuse 4 off and on again"},
+    {"kind": "paraphrase", "ask": "May I have a cigarette outside at Little Chestnut Loft?", "page": "Little Chestnut Loft, Gullhaven", "says": "You may smoke on the terrace."},
+    {"kind": "paraphrase", "ask": "Do we pay extra for the bikes at Great Chestnut House?", "page": "Great Chestnut House, Wetherdown", "says": "They are free for guests."},
+    {"kind": "paraphrase", "ask": "I forgot my jacket in a home of Norcross Properties. Will you mail it to me?", "page": "House rules of Norcross Properties", "says": "send them for the price of the postage"},
+    {"kind": "paraphrase", "ask": "The battery of my car is nearly empty. Can I plug it in at Quarry Barn?", "page": "Quarry Barn, Quarrydale", "says": "One space with a charger, 7 kW."},
+    {"kind": "paraphrase", "ask": "May my sister come for dinner at Sandpiper Barn in Marrow Point?", "page": "Sandpiper Barn, Marrow Point", "says": "Visitors are welcome until 22:00."},
+    {"kind": "number", "ask": "What does HR-214 say?", "page": "Fern Cottage, Fernhollow", "says": "Dogs are allowed until 31 March."},
+    {"kind": "number", "ask": "The cleaning team quotes HR-3646. What is it about?", "page": "Copper Lodge, Marrow Point", "says": "Please don't leave the dog alone in the house."},
+    {"kind": "number", "ask": "What does OR-1109 say about Mondays?", "page": "House rules of Birchall Stays", "says": "On Monday the lane is full of market stalls"},
+    {"kind": "number", "ask": "Do guests pay a deposit under OR-4867?", "page": "House rules of Yarrow and Sons", "says": "No deposit is taken."},
+    {"kind": "number", "ask": "A guest asks why we named HR-6499 in our mail.", "page": "Upper Sparrow Corner, Kilnford", "says": "No parties. Not more people at night than were booked."},
+    {"kind": "number", "ask": "Which hour stands in HR-2833?", "page": "Old Lantern Cabin, Pellmouth", "says": "Leave the home by 10:00 on the last day."},
+    {"kind": "name", "ask": "How many people can sleep at Old Pepper Cottage?", "page": "Old Pepper Cottage, Gullhaven", "says": "Sleeps 5."},
+    {"kind": "name", "ask": "Where is the fuse box at Little Elder Lodge?", "page": "Little Elder Lodge, Gullhaven", "says": "The fuse box is behind the kitchen door."},
+    {"kind": "name", "ask": "Is there a television at Little Holly Lodge?", "page": "Little Holly Lodge, Pellmouth", "says": "There is no television."},
+    {"kind": "name", "ask": "How do we get online at Great Ivory Cabin?", "page": "Great Ivory Cabin, Hollinbridge", "says": "the password are on the card on the fridge"},
+    {"kind": "name", "ask": "By what hour do we have to leave Lower Nutmeg Cottage?", "page": "Lower Nutmeg Cottage, Marrow Point", "says": "Leave the home by 11:00 on the last day."},
+    {"kind": "name", "ask": "Which color is the bin for paper at Upper Poppy Lodge?", "page": "Upper Poppy Lodge, Saltwick Bay", "says": "The yellow bin is for paper"}
+  ],
+  "no_answer": [
+    "Can my cat come along to Fern Cottage?",
+    "Is there a hair dryer at Mill Cottage?",
+    "Is there a hot tub at Kiln Cottage?",
+    "Is there an ironing board at Gull House?",
+    "Can we have dinner delivered to Orchard Lodge?",
+    "How deep is the pond at Great Sandpiper Barn?",
+    "What does a lost shed key cost at Harbor Loft?",
+    "How high may a van be for the parking space at Old Lantern Cabin?",
+    "Is the tap water at Tern House safe for a baby?",
+    "Do we get our money back if I fall ill before our stay at Fern Cottage?"
+  ],
+  "ruth": [
+    {"ask": "Olive Garrick stays at Fern Cottage from 29 March to 3 April and brings her dog. What do you tell her?", "page": "Fern Cottage, Fernhollow", "says": "From 1 April no dogs are allowed"},
+    {"ask": "Rosa Sandoval is at Mill Cottage on Sunday, 21 March. Can she take the canoe out?", "page": "House rules of Ruth Keller", "says": "On Wednesday and Sunday the mill at Millwater opens its weir"},
+    {"ask": "A guest wants to bring a cat to Fern Cottage in May. What do you tell them?", "page": null, "says": null}
+  ]
+}

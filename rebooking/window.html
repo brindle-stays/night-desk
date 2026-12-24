@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>The window of one case</title>
+<style>
+  :root { --back: #14161a; --card: #1e2126; --line: #363b43; --text: #f2f3f5;
+          --quiet: #b4bac4; --good: #5aa9ff; --not-yet: #f2a93b; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--back); color: var(--text); padding: 40px 60px;
+         font: 36px/1.3 system-ui, "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  h1 { font-size: 44px; font-weight: 600; }
+  #number { margin-top: 32px; font-size: 128px; line-height: 1.1; font-weight: 600;
+            font-variant-numeric: tabular-nums; }
+  #number small { font-size: 36px; font-weight: 400; color: var(--quiet); }
+  #room { height: 110px; margin: 20px 0 16px; border-radius: 12px;
+          background: var(--card); border: 1px solid var(--line); overflow: hidden; }
+  #bar { height: 100%; width: 0; background: var(--good); transition: width .9s ease; }
+  #step { color: var(--quiet); min-height: 48px; margin-bottom: 36px; }
+  .fact { display: flex; padding: 17px 12px; border-top: 1px solid var(--line); }
+  .fact b { width: 370px; font-weight: 600; }
+  .known b::before { content: "\25CF  "; color: var(--good); }
+  .gone { color: var(--quiet); }
+  .gone b::before { content: "\25CB  "; color: var(--not-yet); }
+</style>
+<h1>One case, one window</h1>
+<div id="number">0</div>
+<div id="room"><div id="bar"></div></div>
+<div id="step"></div>
+<div id="facts"></div>
+<script>
+  const STEPS = {
+    empty: "Nothing has been said yet",
+    full: "The whole talk is in the window",
+    clear: "Old tool results cleared, the last twenty kept",
+    summary: "A summary in place of the talk",
+    fresh: "A new talk that begins with one page",
+  };
+  const part = id => document.getElementById(id);
+
+  function show(now) {
+    const tokens = now.tokens.toLocaleString("en-US");
+    const room = now.room.toLocaleString("en-US");
+    part("number").innerHTML = `${tokens} <small>tokens of the ${room} we allow</small>`;
+    part("bar").style.width = Math.min(100, now.tokens / now.room * 100) + "%";
+    part("step").textContent = STEPS[now.step] || `The talk after ${now.step}`;
+    part("facts").innerHTML = now.facts.map((fact, i) =>
+      `<div class="fact ${now.known[i] ? "known" : "gone"}">` +
+      `<b>${now.known[i] ? "knows it" : "doesn't know"}</b>${fact}</div>`).join("");
+  }
+
+  async function look() {
+    show(await (await fetch("/state")).json());
+    setTimeout(look, 400);
+  }
+  look();
+</script>
+</html>

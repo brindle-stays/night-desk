@@ -1,0 +1,13 @@
+{
+ "about": "A made-up month: 30 nights from 13 February to 15 March 2027, after the storm.",
+ "first_night": "2027-02-13",
+ "nights": 30,
+ "messages_an_hour": {"22": 120, "23": 100, "0": 75, "1": 50, "2": 35, "3": 25, "4": 20, "5": 25, "6": 50},
+ "bad_share": {"refusal": 0.0006, "cut": 0.001, "late": 0.0009, "none": 0.0005},
+ "events": [
+  {"what": "a busy Claude for four minutes, and every retry works", "from": "2027-03-03 23:20", "to": "2027-03-03 23:24", "failed_calls": 0.45},
+  {"what": "a new handbook makes some answers too long", "from": "2027-03-06 22:00", "to": "2027-03-15 07:00", "bad": {"cut": 0.012}},
+  {"what": "somebody lowers the limit for an answer", "from": "2027-03-10 23:05", "to": "2027-03-10 23:35", "bad": {"cut": 0.65}},
+  {"what": "the app of one owner sends its whole history along", "from": "2027-03-08 22:00", "to": "2027-03-15 07:00", "owner": "Penrose Retreats", "times_the_cost": 14}
+ ]
+}

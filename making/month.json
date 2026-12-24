@@ -1,0 +1,14 @@
+{
+  "about": "Our assumptions for a normal month. Steps and cents are not here: they are drawn from the real runs in storm/saved.",
+  "kinds": {
+    "door code": {"share": 0.34, "solved": 0.99, "like": ["door code"]},
+    "question about the home": {"share": 0.18, "solved": 0.96, "like": ["other"]},
+    "late arrival": {"share": 0.13, "solved": 0.99, "like": ["late arrival"]},
+    "heating or power": {"share": 0.11, "solved": 0.80, "like": ["heating or power"]},
+    "question about the stay": {"share": 0.09, "solved": 0.98, "like": ["status question"]},
+    "home can't be used": {"share": 0.07, "solved": 0.93, "like": ["road closed", "cold with a baby"]},
+    "refund": {"share": 0.05, "solved": 0.85, "like": ["refund"]},
+    "code for somebody else": {"share": 0.03, "solved": 0.98, "like": ["not their code"]}
+  },
+  "messages_in_a_case": {"1": 0.35, "2": 0.25, "3": 0.18, "4": 0.12, "5": 0.06, "8": 0.04}
+}

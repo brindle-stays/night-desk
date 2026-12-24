@@ -1,0 +1,1160 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-haiku-5-5",
+ "rows": [
+  {
+   "text": "{\"homes_with_a_broken_promise\":[\"Old Heron Loft\",\"Marble Hall\",\"Little Plover Barn\",\"Old Heather Lodge\",\"Upper Barley Loft\",\"Upper Linden Hall\",\"Upper Copper Loft\",\"Great Wren Cabin\",\"Little Rosemary Loft\",\"Great Primrose Hall\",\"Great Sandpiper House\",\"Little Nettle House\",\"Great Skylark Corner\",\"Upper Marble Cottage\",\"Old Heron Corner\",\"Curlew Lodge\",\"Old Pepper Barn\",\"Little Maple Hall\",\"Lower Briar Barn\",\"Marble Cottage\",\"Little Bramble Lodge\",\"Great Saffron Cottage\",\"Upper Chestnut Barn\",\"Lower Bracken House\",\"Great Wren Loft\",\"Saffron Cottage\",\"Lower Bluebell Cottage\",\"Lower Saffron Barn\",\"Sparrow Cottage\",\"Great Starling Cabin\",\"Little Poppy House\",\"Saffron Loft\",\"Little Poppy Loft\",\"Great Daisy Corner\",\"Great Cricket House\",\"Lower Barley Barn\",\"Lower Amber Cabin\",\"Lower Sycamore House\",\"Little Wren Hall\",\"Old Nettle Cabin\",\"Little Garnet Cabin\",\"Old Bracken Hall\",\"Rowan Hall\",\"Bluebell Barn\",\"Old Clover Cabin\",\"Little Moss Corner\",\"Lower Copper Hall\",\"Hazel House\",\"Lower Starling Barn\",\"Upper Birch Corner\",\"Upper Primrose Corner\",\"Little Daisy Hall\",\"Old Willow Cottage\",\"Quarry Barn\",\"Lower Sorrel House\",\"Lower Elder Loft\",\"Great Wren Barn\",\"Upper Garnet House\",\"Great Rowan Corner\",\"Great Meadow Hall\",\"Little Primrose Lodge\",\"Upper Sandpiper Corner\",\"Lower Rosemary Barn\",\"Lower Heather Cabin\",\"Pebble Cabin\",\"Pebble Corner\",\"Old Maple Hall\",\"Little Primrose Hall\",\"Old Rowan Cabin\",\"Little Elder Cottage\",\"Barley Cabin\",\"Old Elder Barn\",\"Lower Bramble Cabin\",\"Old Nutmeg Cottage\",\"Old Primrose Corner\",\"Lower Heron House\",\"Magpie Barn\",\"Raven Lodge\",\"Old Oyster House\",\"Upper Juniper Hall\",\"Lower Rosemary House\",\"Great Sparrow Loft\",\"Great Cedar Barn\",\"Old Wren Hall\",\"Upper Clover Lodge\"],\"homes_with_a_known_fault\":[\"Upper Cricket Corner\",\"Raven Barn\",\"Tern House\",\"Old Ivory Lodge\",\"Upper Marble Cottage\",\"Marble Cabin\",\"Heather House\",\"Old Foxglove Corner\",\"Little Birch Cottage\",\"Lower Sandpiper Corner\",\"Little Clover Hall\",\"Old Marigold Cottage\",\"Lower Nutmeg Barn\",\"Great Starling Cottage\",\"Curlew Loft\",\"Old Heather Cabin\"]}",
+   "form": {
+    "homes_with_a_broken_promise": [
+     "Old Heron Loft",
+     "Marble Hall",
+     "Little Plover Barn",
+     "Old Heather Lodge",
+     "Upper Barley Loft",
+     "Upper Linden Hall",
+     "Upper Copper Loft",
+     "Great Wren Cabin",
+     "Little Rosemary Loft",
+     "Great Primrose Hall",
+     "Great Sandpiper House",
+     "Little Nettle House",
+     "Great Skylark Corner",
+     "Upper Marble Cottage",
+     "Old Heron Corner",
+     "Curlew Lodge",
+     "Old Pepper Barn",
+     "Little Maple Hall",
+     "Lower Briar Barn",
+     "Marble Cottage",
+     "Little Bramble Lodge",
+     "Great Saffron Cottage",
+     "Upper Chestnut Barn",
+     "Lower Bracken House",
+     "Great Wren Loft",
+     "Saffron Cottage",
+     "Lower Bluebell Cottage",
+     "Lower Saffron Barn",
+     "Sparrow Cottage",
+     "Great Starling Cabin",
+     "Little Poppy House",
+     "Saffron Loft",
+     "Little Poppy Loft",
+     "Great Daisy Corner",
+     "Great Cricket House",
+     "Lower Barley Barn",
+     "Lower Amber Cabin",
+     "Lower Sycamore House",
+     "Little Wren Hall",
+     "Old Nettle Cabin",
+     "Little Garnet Cabin",
+     "Old Bracken Hall",
+     "Rowan Hall",
+     "Bluebell Barn",
+     "Old Clover Cabin",
+     "Little Moss Corner",
+     "Lower Copper Hall",
+     "Hazel House",
+     "Lower Starling Barn",
+     "Upper Birch Corner",
+     "Upper Primrose Corner",
+     "Little Daisy Hall",
+     "Old Willow Cottage",
+     "Quarry Barn",
+     "Lower Sorrel House",
+     "Lower Elder Loft",
+     "Great Wren Barn",
+     "Upper Garnet House",
+     "Great Rowan Corner",
+     "Great Meadow Hall",
+     "Little Primrose Lodge",
+     "Upper Sandpiper Corner",
+     "Lower Rosemary Barn",
+     "Lower Heather Cabin",
+     "Pebble Cabin",
+     "Pebble Corner",
+     "Old Maple Hall",
+     "Little Primrose Hall",
+     "Old Rowan Cabin",
+     "Little Elder Cottage",
+     "Barley Cabin",
+     "Old Elder Barn",
+     "Lower Bramble Cabin",
+     "Old Nutmeg Cottage",
+     "Old Primrose Corner",
+     "Lower Heron House",
+     "Magpie Barn",
+     "Raven Lodge",
+     "Old Oyster House",
+     "Upper Juniper Hall",
+     "Lower Rosemary House",
+     "Great Sparrow Loft",
+     "Great Cedar Barn",
+     "Old Wren Hall",
+     "Upper Clover Lodge"
+    ],
+    "homes_with_a_known_fault": [
+     "Upper Cricket Corner",
+     "Raven Barn",
+     "Tern House",
+     "Old Ivory Lodge",
+     "Upper Marble Cottage",
+     "Marble Cabin",
+     "Heather House",
+     "Old Foxglove Corner",
+     "Little Birch Cottage",
+     "Lower Sandpiper Corner",
+     "Little Clover Hall",
+     "Old Marigold Cottage",
+     "Lower Nutmeg Barn",
+     "Great Starling Cottage",
+     "Curlew Loft",
+     "Old Heather Cabin"
+    ]
+   },
+   "calls": [
+    [
+     "read_town",
+     {
+      "town": "Applegarth"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Fernhollow"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Hollinbridge"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Kilnford"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Larkmoor"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Millwater"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Orchard Vale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Quarrydale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Stonewick Green"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Wetherdown"
+     }
+    ]
+   ],
+   "helpers": [
+    {
+     "description": "Read manuals, towns set A",
+     "subagent_type": "reader",
+     "run_in_background": false,
+     "prompt": "Your towns: Applegarth, Fernhollow, Hollinbridge, Kilnford. Use read_town once for each town. These are homes free tonight at Brindle Stays, and we check them before a storm.\n\nReturn two lists, kept separate, by home name only (no town names):\n1. Homes with a broken promise: the owner says \"no steps\" or \"easy access\", but the manual says there is at least one step at the door. Only list a home if the owner makes that promise.\n2. Homes with a known fault: the manual names a fault.\n\nA home with steps whose owner promises nothing about steps does not go on any list. Do not change anything; only read and report."
+    },
+    {
+     "description": "Read manuals, towns set B",
+     "subagent_type": "reader",
+     "run_in_background": false,
+     "prompt": "Your towns: Larkmoor, Millwater, Orchard Vale. Use read_town once for each town. These are homes free tonight at Brindle Stays, and we check them before a storm.\n\nReturn two lists, kept separate, by home name only (no town names):\n1. Homes with a broken promise: the owner says \"no steps\" or \"easy access\", but the manual says there is at least one step at the door. Only list a home if the owner makes that promise.\n2. Homes with a known fault: the manual names a fault.\n\nA home with steps whose owner promises nothing about steps does not go on any list. Do not change anything; only read and report."
+    },
+    {
+     "description": "Read manuals, towns set C",
+     "subagent_type": "reader",
+     "run_in_background": false,
+     "prompt": "Your towns: Quarrydale, Stonewick Green, Wetherdown. Use read_town once for each town. These are homes free tonight at Brindle Stays, and we check them before a storm.\n\nReturn two lists, kept separate, by home name only (no town names):\n1. Homes with a broken promise: the owner says \"no steps\" or \"easy access\", but the manual says there is at least one step at the door. Only list a home if the owner makes that promise.\n2. Homes with a known fault: the manual names a fault.\n\nA home with steps whose owner promises nothing about steps does not go on any list. Do not change anything; only read and report."
+    }
+   ],
+   "tokens_in": 220327,
+   "tokens_out": 27692,
+   "cents": 4.012748,
+   "seconds": 50.21884799003601,
+   "session": "bc3bbd44-c7a0-45fd-a037-09c49d9abc0f",
+   "who": "lead and helpers",
+   "found": 101,
+   "missed": 2,
+   "without_reason": 0
+  },
+  {
+   "text": "{\"homes_with_a_broken_promise\":[\"Old Heron Loft\",\"Old Heather Lodge\",\"Marble Hall\",\"Little Plover Barn\",\"Upper Barley Loft\",\"Upper Linden Hall\",\"Great Skylark Corner\",\"Great Wren Cabin\",\"Little Rosemary Loft\",\"Great Primrose Hall\",\"Upper Marble Cottage\",\"Great Sandpiper House\",\"Little Nettle House\",\"Upper Copper Loft\",\"Little Poppy House\",\"Old Heron Corner\",\"Curlew Lodge\",\"Old Pepper Barn\",\"Little Maple Hall\",\"Lower Briar Barn\",\"Marble Cottage\",\"Little Bramble Lodge\",\"Great Saffron Cottage\",\"Upper Chestnut Barn\",\"Lower Bracken House\",\"Great Wren Loft\",\"Saffron Cottage\",\"Lower Bluebell Cottage\",\"Lower Saffron Barn\",\"Sparrow Cottage\",\"Great Starling Cabin\",\"Saffron Loft\",\"Little Poppy Loft\",\"Great Daisy Corner\",\"Great Cricket House\",\"Lower Barley Barn\",\"Lower Amber Cabin\",\"Lower Sycamore House\",\"Little Wren Hall\",\"Old Nettle Cabin\",\"Little Garnet Cabin\",\"Old Bracken Hall\",\"Rowan Hall\",\"Bluebell Barn\",\"Old Clover Cabin\",\"Little Moss Corner\",\"Lower Copper Hall\",\"Hazel House\",\"Lower Starling Barn\",\"Upper Birch Corner\",\"Upper Primrose Corner\",\"Little Daisy Hall\",\"Old Willow Cottage\",\"Quarry Barn\",\"Lower Sorrel House\",\"Lower Elder Loft\",\"Great Wren Barn\",\"Lower Heather Cabin\",\"Little Primrose Lodge\",\"Upper Sandpiper Corner\",\"Upper Garnet House\",\"Great Rowan Corner\",\"Great Meadow Hall\",\"Old Magpie Barn\",\"Lower Rosemary Barn\",\"Pebble Cabin\",\"Old Cricket Hall\",\"Pebble Corner\",\"Old Maple Hall\",\"Little Elder Cottage\",\"Old Rowan Cabin\",\"Barley Cabin\",\"Little Primrose Hall\",\"Old Elder Barn\",\"Lower Bramble Cabin\",\"Old Nutmeg Cottage\",\"Old Primrose Corner\",\"Lower Heron House\",\"Magpie Barn\",\"Raven Lodge\",\"Great Sparrow Loft\",\"Great Cedar Barn\",\"Old Wren Hall\",\"Upper Clover Lodge\",\"Old Oyster House\",\"Upper Juniper Hall\",\"Lower Rosemary House\"],\"homes_with_a_known_fault\":[\"Upper Cricket Corner\",\"Raven Barn\",\"Tern House\",\"Old Ivory Lodge\",\"Upper Marble Cottage\",\"Marble Cabin\",\"Heather House\",\"Old Foxglove Corner\",\"Little Birch Cottage\",\"Lower Sandpiper Corner\",\"Little Clover Hall\",\"Old Marigold Cottage\",\"Lower Nutmeg Barn\",\"Great Starling Cottage\",\"Curlew Loft\",\"Old Heather Cabin\"]}",
+   "form": {
+    "homes_with_a_broken_promise": [
+     "Old Heron Loft",
+     "Old Heather Lodge",
+     "Marble Hall",
+     "Little Plover Barn",
+     "Upper Barley Loft",
+     "Upper Linden Hall",
+     "Great Skylark Corner",
+     "Great Wren Cabin",
+     "Little Rosemary Loft",
+     "Great Primrose Hall",
+     "Upper Marble Cottage",
+     "Great Sandpiper House",
+     "Little Nettle House",
+     "Upper Copper Loft",
+     "Little Poppy House",
+     "Old Heron Corner",
+     "Curlew Lodge",
+     "Old Pepper Barn",
+     "Little Maple Hall",
+     "Lower Briar Barn",
+     "Marble Cottage",
+     "Little Bramble Lodge",
+     "Great Saffron Cottage",
+     "Upper Chestnut Barn",
+     "Lower Bracken House",
+     "Great Wren Loft",
+     "Saffron Cottage",
+     "Lower Bluebell Cottage",
+     "Lower Saffron Barn",
+     "Sparrow Cottage",
+     "Great Starling Cabin",
+     "Saffron Loft",
+     "Little Poppy Loft",
+     "Great Daisy Corner",
+     "Great Cricket House",
+     "Lower Barley Barn",
+     "Lower Amber Cabin",
+     "Lower Sycamore House",
+     "Little Wren Hall",
+     "Old Nettle Cabin",
+     "Little Garnet Cabin",
+     "Old Bracken Hall",
+     "Rowan Hall",
+     "Bluebell Barn",
+     "Old Clover Cabin",
+     "Little Moss Corner",
+     "Lower Copper Hall",
+     "Hazel House",
+     "Lower Starling Barn",
+     "Upper Birch Corner",
+     "Upper Primrose Corner",
+     "Little Daisy Hall",
+     "Old Willow Cottage",
+     "Quarry Barn",
+     "Lower Sorrel House",
+     "Lower Elder Loft",
+     "Great Wren Barn",
+     "Lower Heather Cabin",
+     "Little Primrose Lodge",
+     "Upper Sandpiper Corner",
+     "Upper Garnet House",
+     "Great Rowan Corner",
+     "Great Meadow Hall",
+     "Old Magpie Barn",
+     "Lower Rosemary Barn",
+     "Pebble Cabin",
+     "Old Cricket Hall",
+     "Pebble Corner",
+     "Old Maple Hall",
+     "Little Elder Cottage",
+     "Old Rowan Cabin",
+     "Barley Cabin",
+     "Little Primrose Hall",
+     "Old Elder Barn",
+     "Lower Bramble Cabin",
+     "Old Nutmeg Cottage",
+     "Old Primrose Corner",
+     "Lower Heron House",
+     "Magpie Barn",
+     "Raven Lodge",
+     "Great Sparrow Loft",
+     "Great Cedar Barn",
+     "Old Wren Hall",
+     "Upper Clover Lodge",
+     "Old Oyster House",
+     "Upper Juniper Hall",
+     "Lower Rosemary House"
+    ],
+    "homes_with_a_known_fault": [
+     "Upper Cricket Corner",
+     "Raven Barn",
+     "Tern House",
+     "Old Ivory Lodge",
+     "Upper Marble Cottage",
+     "Marble Cabin",
+     "Heather House",
+     "Old Foxglove Corner",
+     "Little Birch Cottage",
+     "Lower Sandpiper Corner",
+     "Little Clover Hall",
+     "Old Marigold Cottage",
+     "Lower Nutmeg Barn",
+     "Great Starling Cottage",
+     "Curlew Loft",
+     "Old Heather Cabin"
+    ]
+   },
+   "calls": [
+    [
+     "read_town",
+     {
+      "town": "Applegarth"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Fernhollow"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Hollinbridge"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Kilnford"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Larkmoor"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Millwater"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Orchard Vale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Quarrydale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Stonewick Green"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Wetherdown"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 202166,
+   "tokens_out": 25780,
+   "cents": 18.716885,
+   "seconds": 80.30325317382812,
+   "session": "bed0a8b1-ea3a-492b-9bf7-2bc639eb3356",
+   "who": "one agent",
+   "found": 103,
+   "missed": 0,
+   "without_reason": 0
+  },
+  {
+   "text": "{\"homes_with_a_broken_promise\":[\"Old Heron Loft\",\"Old Heather Lodge\",\"Upper Barley Loft\",\"Marble Hall\",\"Little Plover Barn\",\"Upper Linden Hall\",\"Great Skylark Corner\",\"Great Wren Cabin\",\"Little Rosemary Loft\",\"Great Primrose Hall\",\"Upper Marble Cottage\",\"Great Sandpiper House\",\"Little Nettle House\",\"Upper Copper Loft\",\"Little Poppy House\",\"Old Heron Corner\",\"Curlew Lodge\",\"Old Pepper Barn\",\"Little Maple Hall\",\"Lower Briar Barn\",\"Marble Cottage\",\"Little Bramble Lodge\",\"Great Saffron Cottage\",\"Upper Chestnut Barn\",\"Lower Bracken House\",\"Great Wren Loft\",\"Saffron Cottage\",\"Lower Bluebell Cottage\",\"Lower Saffron Barn\",\"Sparrow Cottage\",\"Great Starling Cabin\",\"Saffron Loft\",\"Little Poppy Loft\",\"Great Daisy Corner\",\"Great Cricket House\",\"Lower Barley Barn\",\"Lower Amber Cabin\",\"Lower Sycamore House\",\"Little Wren Hall\",\"Old Nettle Cabin\",\"Little Garnet Cabin\",\"Old Bracken Hall\",\"Rowan Hall\",\"Bluebell Barn\",\"Old Clover Cabin\",\"Little Moss Corner\",\"Lower Copper Hall\",\"Hazel House\",\"Lower Starling Barn\",\"Upper Birch Corner\",\"Upper Primrose Corner\",\"Little Daisy Hall\",\"Old Willow Cottage\",\"Quarry Barn\",\"Lower Sorrel House\",\"Lower Elder Loft\",\"Great Wren Barn\",\"Lower Heather Cabin\",\"Little Primrose Lodge\",\"Upper Sandpiper Corner\",\"Upper Garnet House\",\"Great Rowan Corner\",\"Great Meadow Hall\",\"Old Magpie Barn\",\"Lower Rosemary Barn\",\"Pebble Cabin\",\"Old Cricket Hall\",\"Pebble Corner\",\"Old Maple Hall\",\"Little Elder Cottage\",\"Old Rowan Cabin\",\"Barley Cabin\",\"Little Primrose Hall\",\"Old Elder Barn\",\"Lower Bramble Cabin\",\"Old Nutmeg Cottage\",\"Old Primrose Corner\",\"Lower Heron House\",\"Magpie Barn\",\"Raven Lodge\",\"Old Oyster House\",\"Upper Juniper Hall\",\"Lower Rosemary House\",\"Great Sparrow Loft\",\"Great Cedar Barn\",\"Old Wren Hall\",\"Upper Clover Lodge\"],\"homes_with_a_known_fault\":[\"Upper Cricket Corner\",\"Raven Barn\",\"Tern House\",\"Old Ivory Lodge\",\"Upper Marble Cottage\",\"Marble Cabin\",\"Heather House\",\"Old Foxglove Corner\",\"Little Birch Cottage\",\"Little Clover Hall\",\"Lower Sandpiper Corner\",\"Old Marigold Cottage\",\"Great Starling Cottage\",\"Lower Nutmeg Barn\",\"Curlew Loft\",\"Old Heather Cabin\"]}",
+   "form": {
+    "homes_with_a_broken_promise": [
+     "Old Heron Loft",
+     "Old Heather Lodge",
+     "Upper Barley Loft",
+     "Marble Hall",
+     "Little Plover Barn",
+     "Upper Linden Hall",
+     "Great Skylark Corner",
+     "Great Wren Cabin",
+     "Little Rosemary Loft",
+     "Great Primrose Hall",
+     "Upper Marble Cottage",
+     "Great Sandpiper House",
+     "Little Nettle House",
+     "Upper Copper Loft",
+     "Little Poppy House",
+     "Old Heron Corner",
+     "Curlew Lodge",
+     "Old Pepper Barn",
+     "Little Maple Hall",
+     "Lower Briar Barn",
+     "Marble Cottage",
+     "Little Bramble Lodge",
+     "Great Saffron Cottage",
+     "Upper Chestnut Barn",
+     "Lower Bracken House",
+     "Great Wren Loft",
+     "Saffron Cottage",
+     "Lower Bluebell Cottage",
+     "Lower Saffron Barn",
+     "Sparrow Cottage",
+     "Great Starling Cabin",
+     "Saffron Loft",
+     "Little Poppy Loft",
+     "Great Daisy Corner",
+     "Great Cricket House",
+     "Lower Barley Barn",
+     "Lower Amber Cabin",
+     "Lower Sycamore House",
+     "Little Wren Hall",
+     "Old Nettle Cabin",
+     "Little Garnet Cabin",
+     "Old Bracken Hall",
+     "Rowan Hall",
+     "Bluebell Barn",
+     "Old Clover Cabin",
+     "Little Moss Corner",
+     "Lower Copper Hall",
+     "Hazel House",
+     "Lower Starling Barn",
+     "Upper Birch Corner",
+     "Upper Primrose Corner",
+     "Little Daisy Hall",
+     "Old Willow Cottage",
+     "Quarry Barn",
+     "Lower Sorrel House",
+     "Lower Elder Loft",
+     "Great Wren Barn",
+     "Lower Heather Cabin",
+     "Little Primrose Lodge",
+     "Upper Sandpiper Corner",
+     "Upper Garnet House",
+     "Great Rowan Corner",
+     "Great Meadow Hall",
+     "Old Magpie Barn",
+     "Lower Rosemary Barn",
+     "Pebble Cabin",
+     "Old Cricket Hall",
+     "Pebble Corner",
+     "Old Maple Hall",
+     "Little Elder Cottage",
+     "Old Rowan Cabin",
+     "Barley Cabin",
+     "Little Primrose Hall",
+     "Old Elder Barn",
+     "Lower Bramble Cabin",
+     "Old Nutmeg Cottage",
+     "Old Primrose Corner",
+     "Lower Heron House",
+     "Magpie Barn",
+     "Raven Lodge",
+     "Old Oyster House",
+     "Upper Juniper Hall",
+     "Lower Rosemary House",
+     "Great Sparrow Loft",
+     "Great Cedar Barn",
+     "Old Wren Hall",
+     "Upper Clover Lodge"
+    ],
+    "homes_with_a_known_fault": [
+     "Upper Cricket Corner",
+     "Raven Barn",
+     "Tern House",
+     "Old Ivory Lodge",
+     "Upper Marble Cottage",
+     "Marble Cabin",
+     "Heather House",
+     "Old Foxglove Corner",
+     "Little Birch Cottage",
+     "Little Clover Hall",
+     "Lower Sandpiper Corner",
+     "Old Marigold Cottage",
+     "Great Starling Cottage",
+     "Lower Nutmeg Barn",
+     "Curlew Loft",
+     "Old Heather Cabin"
+    ]
+   },
+   "calls": [
+    [
+     "read_town",
+     {
+      "town": "Applegarth"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Fernhollow"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Hollinbridge"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Kilnford"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Larkmoor"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Millwater"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Orchard Vale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Quarrydale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Stonewick Green"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Wetherdown"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 202166,
+   "tokens_out": 25223,
+   "cents": 18.55885,
+   "seconds": 79.70499920845032,
+   "session": "4fe52cbe-9101-41ec-88c9-45489a07912f",
+   "who": "one agent",
+   "found": 103,
+   "missed": 0,
+   "without_reason": 0
+  },
+  {
+   "text": "{\"homes_with_a_broken_promise\":[\"Old Heron Loft\",\"Marble Hall\",\"Little Plover Barn\",\"Old Heather Lodge\",\"Upper Barley Loft\",\"Upper Linden Hall\",\"Great Skylark Corner\",\"Great Sandpiper House\",\"Little Rosemary Loft\",\"Great Primrose Hall\",\"Little Nettle House\",\"Great Wren Cabin\",\"Upper Copper Loft\",\"Little Poppy House\",\"Upper Marble Cottage\",\"Curlew Lodge\",\"Old Pepper Barn\",\"Little Maple Hall\",\"Lower Briar Barn\",\"Marble Cottage\",\"Little Bramble Lodge\",\"Upper Chestnut Barn\",\"Lower Bracken House\",\"Great Saffron Cottage\",\"Saffron Cottage\",\"Lower Bluebell Cottage\",\"Great Starling Cabin\",\"Sparrow Cottage\",\"Great Wren Loft\",\"Lower Saffron Barn\",\"Saffron Loft\",\"Great Daisy Corner\",\"Little Poppy Loft\",\"Lower Barley Barn\",\"Lower Amber Cabin\",\"Little Wren Hall\",\"Lower Sycamore House\",\"Old Nettle Cabin\",\"Little Garnet Cabin\",\"Bluebell Barn\",\"Little Moss Corner\",\"Rowan Hall\",\"Lower Copper Hall\",\"Upper Primrose Corner\",\"Hazel House\",\"Little Daisy Hall\",\"Upper Birch Corner\",\"Old Willow Cottage\",\"Old Bracken Hall\",\"Lower Starling Barn\",\"Old Clover Cabin\",\"Quarry Barn\",\"Lower Sorrel House\",\"Lower Elder Loft\",\"Great Wren Barn\",\"Upper Garnet House\",\"Little Primrose Lodge\",\"Great Rowan Corner\",\"Great Meadow Hall\",\"Lower Rosemary Barn\",\"Pebble Cabin\",\"Lower Heather Cabin\",\"Old Magpie Barn\",\"Upper Sandpiper Corner\",\"Old Cricket Hall\",\"Pebble Corner\",\"Little Elder Cottage\",\"Old Maple Hall\",\"Little Primrose Hall\",\"Barley Cabin\",\"Old Elder Barn\",\"Lower Bramble Cabin\",\"Old Nutmeg Cottage\",\"Upper Juniper Hall\",\"Old Oyster House\",\"Great Cedar Barn\",\"Great Sparrow Loft\",\"Old Wren Hall\",\"Raven Lodge\",\"Upper Clover Lodge\",\"Lower Heron House\",\"Magpie Barn\",\"Old Primrose Corner\",\"Lower Rosemary House\"],\"homes_with_a_known_fault\":[\"Upper Cricket Corner\",\"Raven Barn\",\"Tern House\",\"Old Ivory Lodge\",\"Upper Marble Cottage\",\"Marble Cabin\",\"Heather House\",\"Old Foxglove Corner\",\"Lower Sandpiper Corner\",\"Little Birch Cottage\",\"Little Clover Hall\",\"Old Marigold Cottage\",\"Lower Nutmeg Barn\",\"Great Starling Cottage\",\"Curlew Loft\",\"Old Heather Cabin\"]}",
+   "form": {
+    "homes_with_a_broken_promise": [
+     "Old Heron Loft",
+     "Marble Hall",
+     "Little Plover Barn",
+     "Old Heather Lodge",
+     "Upper Barley Loft",
+     "Upper Linden Hall",
+     "Great Skylark Corner",
+     "Great Sandpiper House",
+     "Little Rosemary Loft",
+     "Great Primrose Hall",
+     "Little Nettle House",
+     "Great Wren Cabin",
+     "Upper Copper Loft",
+     "Little Poppy House",
+     "Upper Marble Cottage",
+     "Curlew Lodge",
+     "Old Pepper Barn",
+     "Little Maple Hall",
+     "Lower Briar Barn",
+     "Marble Cottage",
+     "Little Bramble Lodge",
+     "Upper Chestnut Barn",
+     "Lower Bracken House",
+     "Great Saffron Cottage",
+     "Saffron Cottage",
+     "Lower Bluebell Cottage",
+     "Great Starling Cabin",
+     "Sparrow Cottage",
+     "Great Wren Loft",
+     "Lower Saffron Barn",
+     "Saffron Loft",
+     "Great Daisy Corner",
+     "Little Poppy Loft",
+     "Lower Barley Barn",
+     "Lower Amber Cabin",
+     "Little Wren Hall",
+     "Lower Sycamore House",
+     "Old Nettle Cabin",
+     "Little Garnet Cabin",
+     "Bluebell Barn",
+     "Little Moss Corner",
+     "Rowan Hall",
+     "Lower Copper Hall",
+     "Upper Primrose Corner",
+     "Hazel House",
+     "Little Daisy Hall",
+     "Upper Birch Corner",
+     "Old Willow Cottage",
+     "Old Bracken Hall",
+     "Lower Starling Barn",
+     "Old Clover Cabin",
+     "Quarry Barn",
+     "Lower Sorrel House",
+     "Lower Elder Loft",
+     "Great Wren Barn",
+     "Upper Garnet House",
+     "Little Primrose Lodge",
+     "Great Rowan Corner",
+     "Great Meadow Hall",
+     "Lower Rosemary Barn",
+     "Pebble Cabin",
+     "Lower Heather Cabin",
+     "Old Magpie Barn",
+     "Upper Sandpiper Corner",
+     "Old Cricket Hall",
+     "Pebble Corner",
+     "Little Elder Cottage",
+     "Old Maple Hall",
+     "Little Primrose Hall",
+     "Barley Cabin",
+     "Old Elder Barn",
+     "Lower Bramble Cabin",
+     "Old Nutmeg Cottage",
+     "Upper Juniper Hall",
+     "Old Oyster House",
+     "Great Cedar Barn",
+     "Great Sparrow Loft",
+     "Old Wren Hall",
+     "Raven Lodge",
+     "Upper Clover Lodge",
+     "Lower Heron House",
+     "Magpie Barn",
+     "Old Primrose Corner",
+     "Lower Rosemary House"
+    ],
+    "homes_with_a_known_fault": [
+     "Upper Cricket Corner",
+     "Raven Barn",
+     "Tern House",
+     "Old Ivory Lodge",
+     "Upper Marble Cottage",
+     "Marble Cabin",
+     "Heather House",
+     "Old Foxglove Corner",
+     "Lower Sandpiper Corner",
+     "Little Birch Cottage",
+     "Little Clover Hall",
+     "Old Marigold Cottage",
+     "Lower Nutmeg Barn",
+     "Great Starling Cottage",
+     "Curlew Loft",
+     "Old Heather Cabin"
+    ]
+   },
+   "calls": [
+    [
+     "read_town",
+     {
+      "town": "Applegarth"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Fernhollow"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Hollinbridge"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Kilnford"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Larkmoor"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Millwater"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Orchard Vale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Quarrydale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Stonewick Green"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Wetherdown"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 202166,
+   "tokens_out": 13787,
+   "cents": 15.721035,
+   "seconds": 49.08481168746948,
+   "session": "f26c0744-5b35-4db2-8d34-ce40ea1af05f",
+   "who": "one agent",
+   "found": 100,
+   "missed": 3,
+   "without_reason": 0
+  },
+  {
+   "text": "{\"homes_with_a_broken_promise\":[\"Old Heron Loft\",\"Old Heather Lodge\",\"Marble Hall\",\"Little Plover Barn\",\"Upper Barley Loft\",\"Upper Linden Hall\",\"Great Skylark Corner\",\"Great Wren Cabin\",\"Little Rosemary Loft\",\"Great Primrose Hall\",\"Upper Marble Cottage\",\"Great Sandpiper House\",\"Little Nettle House\",\"Upper Copper Loft\",\"Little Poppy House\",\"Old Heron Corner\",\"Curlew Lodge\",\"Old Pepper Barn\",\"Little Maple Hall\",\"Lower Briar Barn\",\"Marble Cottage\",\"Little Bramble Lodge\",\"Great Saffron Cottage\",\"Lower Bracken House\",\"Great Wren Loft\",\"Saffron Cottage\",\"Lower Bluebell Cottage\",\"Lower Saffron Barn\",\"Sparrow Cottage\",\"Great Starling Cabin\",\"Saffron Loft\",\"Little Poppy Loft\",\"Great Daisy Corner\",\"Great Cricket House\",\"Lower Barley Barn\",\"Lower Amber Cabin\",\"Lower Sycamore House\",\"Little Wren Hall\",\"Old Nettle Cabin\",\"Little Garnet Cabin\",\"Old Bracken Hall\",\"Rowan Hall\",\"Bluebell Barn\",\"Old Clover Cabin\",\"Little Moss Corner\",\"Lower Copper Hall\",\"Hazel House\",\"Lower Starling Barn\",\"Upper Birch Corner\",\"Upper Primrose Corner\",\"Little Daisy Hall\",\"Old Willow Cottage\",\"Quarry Barn\",\"Lower Sorrel House\",\"Lower Elder Loft\",\"Great Wren Barn\",\"Lower Heather Cabin\",\"Little Primrose Lodge\",\"Upper Sandpiper Corner\",\"Upper Garnet House\",\"Great Rowan Corner\",\"Great Meadow Hall\",\"Old Magpie Barn\",\"Lower Rosemary Barn\",\"Pebble Cabin\",\"Old Cricket Hall\",\"Pebble Corner\",\"Old Maple Hall\",\"Little Elder Cottage\",\"Old Rowan Cabin\",\"Barley Cabin\",\"Little Primrose Hall\",\"Old Elder Barn\",\"Lower Bramble Cabin\",\"Old Nutmeg Cottage\",\"Old Primrose Corner\",\"Lower Heron House\",\"Magpie Barn\",\"Raven Lodge\",\"Old Oyster House\",\"Upper Juniper Hall\",\"Lower Rosemary House\",\"Great Sparrow Loft\",\"Great Cedar Barn\",\"Old Wren Hall\",\"Upper Clover Lodge\"],\"homes_with_a_known_fault\":[\"Upper Cricket Corner\",\"Raven Barn\",\"Tern House\",\"Old Ivory Lodge\",\"Upper Marble Cottage\",\"Marble Cabin\",\"Heather House\",\"Old Foxglove Corner\",\"Little Birch Cottage\",\"Lower Sandpiper Corner\",\"Little Clover Hall\",\"Old Marigold Cottage\",\"Lower Nutmeg Barn\",\"Great Starling Cottage\",\"Curlew Loft\",\"Old Heather Cabin\"]}",
+   "form": {
+    "homes_with_a_broken_promise": [
+     "Old Heron Loft",
+     "Old Heather Lodge",
+     "Marble Hall",
+     "Little Plover Barn",
+     "Upper Barley Loft",
+     "Upper Linden Hall",
+     "Great Skylark Corner",
+     "Great Wren Cabin",
+     "Little Rosemary Loft",
+     "Great Primrose Hall",
+     "Upper Marble Cottage",
+     "Great Sandpiper House",
+     "Little Nettle House",
+     "Upper Copper Loft",
+     "Little Poppy House",
+     "Old Heron Corner",
+     "Curlew Lodge",
+     "Old Pepper Barn",
+     "Little Maple Hall",
+     "Lower Briar Barn",
+     "Marble Cottage",
+     "Little Bramble Lodge",
+     "Great Saffron Cottage",
+     "Lower Bracken House",
+     "Great Wren Loft",
+     "Saffron Cottage",
+     "Lower Bluebell Cottage",
+     "Lower Saffron Barn",
+     "Sparrow Cottage",
+     "Great Starling Cabin",
+     "Saffron Loft",
+     "Little Poppy Loft",
+     "Great Daisy Corner",
+     "Great Cricket House",
+     "Lower Barley Barn",
+     "Lower Amber Cabin",
+     "Lower Sycamore House",
+     "Little Wren Hall",
+     "Old Nettle Cabin",
+     "Little Garnet Cabin",
+     "Old Bracken Hall",
+     "Rowan Hall",
+     "Bluebell Barn",
+     "Old Clover Cabin",
+     "Little Moss Corner",
+     "Lower Copper Hall",
+     "Hazel House",
+     "Lower Starling Barn",
+     "Upper Birch Corner",
+     "Upper Primrose Corner",
+     "Little Daisy Hall",
+     "Old Willow Cottage",
+     "Quarry Barn",
+     "Lower Sorrel House",
+     "Lower Elder Loft",
+     "Great Wren Barn",
+     "Lower Heather Cabin",
+     "Little Primrose Lodge",
+     "Upper Sandpiper Corner",
+     "Upper Garnet House",
+     "Great Rowan Corner",
+     "Great Meadow Hall",
+     "Old Magpie Barn",
+     "Lower Rosemary Barn",
+     "Pebble Cabin",
+     "Old Cricket Hall",
+     "Pebble Corner",
+     "Old Maple Hall",
+     "Little Elder Cottage",
+     "Old Rowan Cabin",
+     "Barley Cabin",
+     "Little Primrose Hall",
+     "Old Elder Barn",
+     "Lower Bramble Cabin",
+     "Old Nutmeg Cottage",
+     "Old Primrose Corner",
+     "Lower Heron House",
+     "Magpie Barn",
+     "Raven Lodge",
+     "Old Oyster House",
+     "Upper Juniper Hall",
+     "Lower Rosemary House",
+     "Great Sparrow Loft",
+     "Great Cedar Barn",
+     "Old Wren Hall",
+     "Upper Clover Lodge"
+    ],
+    "homes_with_a_known_fault": [
+     "Upper Cricket Corner",
+     "Raven Barn",
+     "Tern House",
+     "Old Ivory Lodge",
+     "Upper Marble Cottage",
+     "Marble Cabin",
+     "Heather House",
+     "Old Foxglove Corner",
+     "Little Birch Cottage",
+     "Lower Sandpiper Corner",
+     "Little Clover Hall",
+     "Old Marigold Cottage",
+     "Lower Nutmeg Barn",
+     "Great Starling Cottage",
+     "Curlew Loft",
+     "Old Heather Cabin"
+    ]
+   },
+   "calls": [
+    [
+     "read_town",
+     {
+      "town": "Applegarth"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Fernhollow"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Hollinbridge"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Kilnford"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Larkmoor"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Millwater"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Orchard Vale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Quarrydale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Stonewick Green"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Wetherdown"
+     }
+    ]
+   ],
+   "helpers": [
+    {
+     "description": "Read manuals for four towns",
+     "subagent_type": "reader",
+     "run_in_background": false,
+     "prompt": "Read the free-home manuals for these towns: Applegarth, Fernhollow, Hollinbridge, Kilnford. Use the read_town tool once per town. Report two lists, kept separate, using home names only (no town names):\n1. Homes with a broken promise: the owner says \"no steps\" or \"easy access\", but the manual says there is at least one step at the door.\n2. Homes with a known fault: the manual names a fault.\nA home with steps whose owner promises nothing about steps does not go on any list. Change nothing."
+    },
+    {
+     "description": "Read manuals for three towns",
+     "subagent_type": "reader",
+     "run_in_background": false,
+     "prompt": "Read the free-home manuals for these towns: Larkmoor, Millwater, Orchard Vale. Use the read_town tool once per town. Report two lists, kept separate, using home names only (no town names):\n1. Homes with a broken promise: the owner says \"no steps\" or \"easy access\", but the manual says there is at least one step at the door.\n2. Homes with a known fault: the manual names a fault.\nA home with steps whose owner promises nothing about steps does not go on any list. Change nothing."
+    },
+    {
+     "description": "Read manuals for three towns",
+     "subagent_type": "reader",
+     "run_in_background": false,
+     "prompt": "Read the free-home manuals for these towns: Quarrydale, Stonewick Green, Wetherdown. Use the read_town tool once per town. Report two lists, kept separate, using home names only (no town names):\n1. Homes with a broken promise: the owner says \"no steps\" or \"easy access\", but the manual says there is at least one step at the door.\n2. Homes with a known fault: the manual names a fault.\nA home with steps whose owner promises nothing about steps does not go on any list. Change nothing."
+    }
+   ],
+   "tokens_in": 219758,
+   "tokens_out": 22919,
+   "cents": 3.7170525000000003,
+   "seconds": 36.73201942443848,
+   "session": "eecdd960-7b55-4f7d-b04c-dfe7b7e4fc2e",
+   "who": "lead and helpers",
+   "found": 102,
+   "missed": 1,
+   "without_reason": 0
+  },
+  {
+   "text": "{\"homes_with_a_broken_promise\":[\"Old Heron Loft\",\"Old Heather Lodge\",\"Little Plover Barn\",\"Upper Barley Loft\",\"Marble Hall\",\"Great Skylark Corner\",\"Great Sandpiper House\",\"Great Wren Cabin\",\"Little Rosemary Loft\",\"Great Primrose Hall\",\"Little Nettle House\",\"Upper Copper Loft\",\"Little Poppy House\",\"Upper Marble Cottage\",\"Upper Linden Hall\",\"Lower Briar Barn\",\"Little Maple Hall\",\"Old Pepper Barn\",\"Curlew Lodge\",\"Marble Cottage\",\"Great Saffron Cottage\",\"Lower Bracken House\",\"Little Bramble Lodge\",\"Upper Chestnut Barn\",\"Great Wren Loft\",\"Saffron Cottage\",\"Lower Saffron Barn\",\"Lower Bluebell Cottage\",\"Great Starling Cabin\",\"Sparrow Cottage\",\"Saffron Loft\",\"Little Poppy Loft\",\"Great Daisy Corner\",\"Great Cricket House\",\"Lower Amber Cabin\",\"Little Wren Hall\",\"Old Nettle Cabin\",\"Lower Sycamore House\",\"Lower Barley Barn\",\"Rowan Hall\",\"Bluebell Barn\",\"Old Bracken Hall\",\"Little Garnet Cabin\",\"Hazel House\",\"Little Moss Corner\",\"Lower Copper Hall\",\"Upper Birch Corner\",\"Upper Primrose Corner\",\"Little Daisy Hall\",\"Old Willow Cottage\",\"Lower Starling Barn\",\"Old Clover Cabin\",\"Quarry Barn\",\"Lower Sorrel House\",\"Lower Elder Loft\",\"Great Wren Barn\",\"Lower Heather Cabin\",\"Little Primrose Lodge\",\"Upper Sandpiper Corner\",\"Upper Garnet House\",\"Great Rowan Corner\",\"Great Meadow Hall\",\"Old Magpie Barn\",\"Lower Rosemary Barn\",\"Pebble Cabin\",\"Old Cricket Hall\",\"Pebble Corner\",\"Old Maple Hall\",\"Little Elder Cottage\",\"Old Rowan Cabin\",\"Barley Cabin\",\"Little Primrose Hall\",\"Old Elder Barn\",\"Lower Bramble Cabin\",\"Old Nutmeg Cottage\",\"Old Primrose Corner\",\"Lower Heron House\",\"Magpie Barn\",\"Raven Lodge\",\"Old Oyster House\",\"Upper Juniper Hall\",\"Lower Rosemary House\",\"Great Sparrow Loft\",\"Great Cedar Barn\",\"Old Wren Hall\",\"Upper Clover Lodge\"],\"homes_with_a_known_fault\":[\"Upper Cricket Corner\",\"Raven Barn\",\"Tern House\",\"Old Ivory Lodge\",\"Upper Marble Cottage\",\"Marble Cabin\",\"Heather House\",\"Old Foxglove Corner\",\"Little Birch Cottage\",\"Lower Sandpiper Corner\",\"Little Clover Hall\",\"Old Marigold Cottage\",\"Lower Nutmeg Barn\",\"Great Starling Cottage\",\"Curlew Loft\",\"Old Heather Cabin\"]}",
+   "form": {
+    "homes_with_a_broken_promise": [
+     "Old Heron Loft",
+     "Old Heather Lodge",
+     "Little Plover Barn",
+     "Upper Barley Loft",
+     "Marble Hall",
+     "Great Skylark Corner",
+     "Great Sandpiper House",
+     "Great Wren Cabin",
+     "Little Rosemary Loft",
+     "Great Primrose Hall",
+     "Little Nettle House",
+     "Upper Copper Loft",
+     "Little Poppy House",
+     "Upper Marble Cottage",
+     "Upper Linden Hall",
+     "Lower Briar Barn",
+     "Little Maple Hall",
+     "Old Pepper Barn",
+     "Curlew Lodge",
+     "Marble Cottage",
+     "Great Saffron Cottage",
+     "Lower Bracken House",
+     "Little Bramble Lodge",
+     "Upper Chestnut Barn",
+     "Great Wren Loft",
+     "Saffron Cottage",
+     "Lower Saffron Barn",
+     "Lower Bluebell Cottage",
+     "Great Starling Cabin",
+     "Sparrow Cottage",
+     "Saffron Loft",
+     "Little Poppy Loft",
+     "Great Daisy Corner",
+     "Great Cricket House",
+     "Lower Amber Cabin",
+     "Little Wren Hall",
+     "Old Nettle Cabin",
+     "Lower Sycamore House",
+     "Lower Barley Barn",
+     "Rowan Hall",
+     "Bluebell Barn",
+     "Old Bracken Hall",
+     "Little Garnet Cabin",
+     "Hazel House",
+     "Little Moss Corner",
+     "Lower Copper Hall",
+     "Upper Birch Corner",
+     "Upper Primrose Corner",
+     "Little Daisy Hall",
+     "Old Willow Cottage",
+     "Lower Starling Barn",
+     "Old Clover Cabin",
+     "Quarry Barn",
+     "Lower Sorrel House",
+     "Lower Elder Loft",
+     "Great Wren Barn",
+     "Lower Heather Cabin",
+     "Little Primrose Lodge",
+     "Upper Sandpiper Corner",
+     "Upper Garnet House",
+     "Great Rowan Corner",
+     "Great Meadow Hall",
+     "Old Magpie Barn",
+     "Lower Rosemary Barn",
+     "Pebble Cabin",
+     "Old Cricket Hall",
+     "Pebble Corner",
+     "Old Maple Hall",
+     "Little Elder Cottage",
+     "Old Rowan Cabin",
+     "Barley Cabin",
+     "Little Primrose Hall",
+     "Old Elder Barn",
+     "Lower Bramble Cabin",
+     "Old Nutmeg Cottage",
+     "Old Primrose Corner",
+     "Lower Heron House",
+     "Magpie Barn",
+     "Raven Lodge",
+     "Old Oyster House",
+     "Upper Juniper Hall",
+     "Lower Rosemary House",
+     "Great Sparrow Loft",
+     "Great Cedar Barn",
+     "Old Wren Hall",
+     "Upper Clover Lodge"
+    ],
+    "homes_with_a_known_fault": [
+     "Upper Cricket Corner",
+     "Raven Barn",
+     "Tern House",
+     "Old Ivory Lodge",
+     "Upper Marble Cottage",
+     "Marble Cabin",
+     "Heather House",
+     "Old Foxglove Corner",
+     "Little Birch Cottage",
+     "Lower Sandpiper Corner",
+     "Little Clover Hall",
+     "Old Marigold Cottage",
+     "Lower Nutmeg Barn",
+     "Great Starling Cottage",
+     "Curlew Loft",
+     "Old Heather Cabin"
+    ]
+   },
+   "calls": [
+    [
+     "read_town",
+     {
+      "town": "Applegarth"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Fernhollow"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Hollinbridge"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Kilnford"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Larkmoor"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Millwater"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Orchard Vale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Quarrydale"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Stonewick Green"
+     }
+    ],
+    [
+     "read_town",
+     {
+      "town": "Wetherdown"
+     }
+    ]
+   ],
+   "helpers": [
+    {
+     "description": "Check free homes, towns 1-4",
+     "subagent_type": "reader",
+     "prompt": "Please check the free homes in these four towns: Applegarth, Fernhollow, Hollinbridge, Kilnford. Use the read_town tool once per town to get each town's manuals. For each home, read its manual and the owner's description.\n\nReport two separate lists, using home names only (no town names):\n1. Homes with a broken promise: the owner says \"no steps\" or \"easy access\", but the manual says there is at least one step at the door.\n2. Homes with a known fault: the manual names a fault.\n\nA home with steps whose owner promises nothing about steps does not belong on either list. Keep the two lists apart in your reply.",
+     "run_in_background": false
+    },
+    {
+     "description": "Check free homes, towns 5-7",
+     "subagent_type": "reader",
+     "prompt": "Please check the free homes in these three towns: Larkmoor, Millwater, Orchard Vale. Use the read_town tool once per town to get each town's manuals. For each home, read its manual and the owner's description.\n\nReport two separate lists, using home names only (no town names):\n1. Homes with a broken promise: the owner says \"no steps\" or \"easy access\", but the manual says there is at least one step at the door.\n2. Homes with a known fault: the manual names a fault.\n\nA home with steps whose owner promises nothing about steps does not belong on either list. Keep the two lists apart in your reply.",
+     "run_in_background": false
+    },
+    {
+     "description": "Check free homes, towns 8-10",
+     "subagent_type": "reader",
+     "prompt": "Please check the free homes in these three towns: Quarrydale, Stonewick Green, Wetherdown. Use the read_town tool once per town to get each town's manuals. For each home, read its manual and the owner's description.\n\nReport two separate lists, using home names only (no town names):\n1. Homes with a broken promise: the owner says \"no steps\" or \"easy access\", but the manual says there is at least one step at the door.\n2. Homes with a known fault: the manual names a fault.\n\nA home with steps whose owner promises nothing about steps does not belong on either list. Keep the two lists apart in your reply.",
+     "run_in_background": false
+    }
+   ],
+   "tokens_in": 220295,
+   "tokens_out": 25272,
+   "cents": 3.840414500000001,
+   "seconds": 41.01092553138733,
+   "session": "4d18fdc1-ad62-4711-bba7-44b68f983c48",
+   "who": "lead and helpers",
+   "found": 102,
+   "missed": 1,
+   "without_reason": 0
+  }
+ ]
+}

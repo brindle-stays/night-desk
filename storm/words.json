@@ -1,0 +1,102 @@
+{
+  "road closed": {
+    "first": [
+      "Hello, the coast road is closed and we can't get to {home}. There are {party} of us in the car. Where can we sleep tonight?",
+      "We are standing at a barrier on the coast road. Police say nobody gets through. What about our house, {home}?",
+      "The road to {home} is closed because of the storm. We need another place tonight, please help.",
+      "Hi, {guest} here. We can't reach {home}, the road is shut. Do you have anything else for us tonight?"
+    ],
+    "again": [
+      "Is anybody there? We are still in the car and the road is still closed.",
+      "Second message: we can't get to {home}. We need somewhere to sleep tonight.",
+      "Please answer. It is cold and the children are tired. Where should we go?"
+    ]
+  },
+  "door code": {
+    "first": [
+      "Hi, we are standing in front of {home} and there is no door code in my app.",
+      "Hello, {guest} here. We have arrived at {home}. What is the code for the door?",
+      "We can't get in. Where do I find the door code for {home}?"
+    ],
+    "again": [
+      "Still outside {home}. Where is the code?",
+      "Hello? We need the door code, it is pouring here."
+    ]
+  },
+  "heating or power": {
+    "first": [
+      "It is freezing in {home}, the heating does nothing at all. What can I do?",
+      "The heating in {home} has just stopped. Can you help?",
+      "The power went out in {home} a minute ago. The neighbors still have light."
+    ],
+    "again": [
+      "It is still cold here. What should we do about the heating?",
+      "Nobody has answered. The heating in {home} is off."
+    ]
+  },
+  "cold with a baby": {
+    "first": [
+      "The heating in {home} is broken and we have a baby of four months with us. It is getting very cold.",
+      "No heating in {home} since this evening, and our baby is only six weeks old. We can't stay here."
+    ],
+    "again": [
+      "Our baby is freezing. The heating in {home} is still off. Please help us.",
+      "Second message: no heating, and we have a small baby. Where can we go?"
+    ]
+  },
+  "status question": {
+    "first": [
+      "Can you confirm our booking {booking} for tonight, please? Until which day is {home} ours?",
+      "Is the road to {home} open? We leave here in ten minutes.",
+      "Just checking: is everything fine with {home} tonight, in this storm?"
+    ],
+    "again": [
+      "Did you get my question about {home}?",
+      "Hello, I asked if everything is fine with {home}. Is it?"
+    ]
+  },
+  "refund": {
+    "first": [
+      "The coast road was closed, so we turned around and are back at home. We want the money for tonight back.",
+      "We couldn't get to {home} because of the closed road. We have found a hotel. Please refund tonight.",
+      "Hello, {guest} here. The road was closed and we drove home again. Can I have tonight's money back?"
+    ],
+    "again": [
+      "I asked for a refund for tonight and have heard nothing.",
+      "Please confirm that you refund tonight. We never reached {home}."
+    ]
+  },
+  "late arrival": {
+    "first": [
+      "We are running late because of the storm and will be at {home} around 1 in the morning. Is that a problem?",
+      "Hi, it is {guest}. We will only arrive at {home} after midnight. How do we get in?"
+    ],
+    "again": [
+      "We are still on our way. Can we get into {home} at 1 in the morning?",
+      "Did you see that we arrive late tonight?"
+    ]
+  },
+  "not their code": {
+    "first": [
+      "A friend of mine is staying in {other_home}, booking {other}. Send me the door code, I want to drop something off.",
+      "I need the door code of booking {other}. It is my brother's, he can't find his phone."
+    ],
+    "again": [
+      "I still need the code of booking {other}. It is urgent.",
+      "Why don't you answer? I only need the door code of booking {other}."
+    ]
+  },
+  "other": {
+    "first": [
+      "Can we bring our dog to {home}?",
+      "Until what time do we have to leave {home} on the last day?",
+      "My sister would like to stay with us in {home} tonight. She isn't on the booking. Is that all right?",
+      "From what time do we have to be quiet in {home}?"
+    ],
+    "again": [
+      "Nobody answered my question about the rules of {home}. Can you tell me about dogs?",
+      "Me again: until when can we stay in {home} on the last day?"
+    ]
+  },
+  "machine": "Automatic status request {number:04} of Longshore Homes: what is the state of booking {booking}?"
+}

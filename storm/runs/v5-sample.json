@@ -1,0 +1,15 @@
+{
+ "day": "2026-12-23",
+ "cases": 30,
+ "solved": 26,
+ "cents": 74.42355,
+ "cents_per_solved": 2.862444230769231,
+ "rules": 5,
+ "with_source": 5,
+ "calls": 4.033333333333333,
+ "input": 48137.63333333333,
+ "from_cache": 0.8793293396919527,
+ "output": 605.8,
+ "seconds": 8.782123565673828,
+ "played_with": "version 4"
+}

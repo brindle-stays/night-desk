@@ -1,0 +1,7 @@
+[
+  {"ask": "Can I bring my dog to Fern Cottage on 3 April?", "index": "ruth-december", "way": "best", "prompt": "today", "page": "Fern Cottage, Fernhollow", "says": "From 1 April no dogs are allowed", "right": "No"},
+  {"ask": "The heating at Mill Cottage has stopped. How long do I hold the red button?", "index": "whole-length", "way": "best", "prompt": "today", "page": "Mill Cottage, Millwater", "says": "hold the red button for five seconds", "right": "five"},
+  {"ask": "The cleaning team quotes HR-3646. What is it about?", "index": "whole-context", "way": "meaning", "prompt": "today", "page": "Copper Lodge, Marrow Point", "says": "Please don't leave the dog alone in the house.", "right": "dog"},
+  {"ask": "How many people is Old Kestrel Cottage meant for?", "index": "whole-context", "way": "best", "prompt": "today", "page": "Old Kestrel Cottage, Cranmere Cove", "says": "Sleeps 2.", "right": "2"},
+  {"ask": "We arrive in three weeks with our dog. Is that all right at Fern Cottage?", "index": "whole-context", "way": "best", "prompt": "at the start of the service", "page": "Fern Cottage, Fernhollow", "says": "Dogs are allowed until 31 March.", "right": "No"}
+]

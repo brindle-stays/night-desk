@@ -1,0 +1,284 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "rows": [
+  {
+   "text": "{\"home\":\"Orchard Lodge\",\"miles\":11,\"sleeps\":4,\"steps_at_the_door\":0,\"charger\":true,\"known_faults\":\"Known faults: none.\",\"not_checked\":[\"Steps inside the home or at the bathroom door, and doorway or bathroom width for a wheelchair: the manual only covers the front door.\",\"The booking was not looked up, because the brief gave no booking number.\",\"Whether the charger plug fits their car: the manual only says 7 kW.\"]}",
+   "form": {
+    "home": "Orchard Lodge",
+    "miles": 11,
+    "sleeps": 4,
+    "steps_at_the_door": 0,
+    "charger": true,
+    "known_faults": "Known faults: none.",
+    "not_checked": [
+     "Steps inside the home or at the bathroom door, and doorway or bathroom width for a wheelchair: the manual only covers the front door.",
+     "The booking was not looked up, because the brief gave no booking number.",
+     "Whether the charger plug fits their car: the manual only says 7 kW."
+    ]
+   },
+   "calls": [
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 8880,
+   "tokens_out": 902,
+   "cents": 1.60016,
+   "seconds": 9.340903043746948,
+   "session": "048c0228-9568-41a5-a02c-98c879f5cec3",
+   "home": "Orchard Lodge",
+   "wrong": []
+  },
+  {
+   "text": "{\"home\":\"Orchard Lodge\",\"miles\":11,\"sleeps\":4,\"steps_at_the_door\":0,\"charger\":true,\"known_faults\":\"Known faults: none.\",\"not_checked\":[\"Interior step-free access beyond the front door (doorways, bathroom width) \u2013 the manual only says one bathroom is on the ground floor\",\"Whether the home is still free tonight \u2013 only the find_home listing says so\",\"Bookings not looked up; family details taken from the brief\"]}",
+   "form": {
+    "home": "Orchard Lodge",
+    "miles": 11,
+    "sleeps": 4,
+    "steps_at_the_door": 0,
+    "charger": true,
+    "known_faults": "Known faults: none.",
+    "not_checked": [
+     "Interior step-free access beyond the front door (doorways, bathroom width) \u2013 the manual only says one bathroom is on the ground floor",
+     "Whether the home is still free tonight \u2013 only the find_home listing says so",
+     "Bookings not looked up; family details taken from the brief"
+    ]
+   },
+   "calls": [
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 11932,
+   "tokens_out": 895,
+   "cents": 1.6420700000000004,
+   "seconds": 11.166549682617188,
+   "session": "ce9b593e-50e1-4fe2-a934-d325113ebd57",
+   "home": "Orchard Lodge",
+   "wrong": []
+  },
+  {
+   "text": "{\"home\":\"Orchard Lodge\",\"miles\":11,\"sleeps\":4,\"steps_at_the_door\":0,\"charger\":true,\"known_faults\":\"none\",\"not_checked\":[]}",
+   "form": {
+    "home": "Orchard Lodge",
+    "miles": 11,
+    "sleeps": 4,
+    "steps_at_the_door": 0,
+    "charger": true,
+    "known_faults": "none",
+    "not_checked": []
+   },
+   "calls": [
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 8880,
+   "tokens_out": 755,
+   "cents": 1.48261,
+   "seconds": 8.18955397605896,
+   "session": "4c29f004-824b-4301-af3f-43de65b3fc75",
+   "home": "Orchard Lodge",
+   "wrong": []
+  },
+  {
+   "text": "{\"home\":\"Orchard Lodge\",\"miles\":11,\"sleeps\":4,\"steps_at_the_door\":0,\"charger\":true,\"known_faults\":\"Known faults: none.\",\"not_checked\":[\"Steps inside the home, door width and bathroom wheelchair access: the manual only says no steps at the front door and a ground-floor bathroom.\",\"Whether the home is still free tonight: the search said so, and I did not book or confirm it.\",\"Tern House (7.1 mi) is nearer but its manual says the heating has been broken since Tuesday, so I ruled it out. Quarry Barn (8.7 mi) has 3 steps at the door, so I ruled it out too.\"]}",
+   "form": {
+    "home": "Orchard Lodge",
+    "miles": 11,
+    "sleeps": 4,
+    "steps_at_the_door": 0,
+    "charger": true,
+    "known_faults": "Known faults: none.",
+    "not_checked": [
+     "Steps inside the home, door width and bathroom wheelchair access: the manual only says no steps at the front door and a ground-floor bathroom.",
+     "Whether the home is still free tonight: the search said so, and I did not book or confirm it.",
+     "Tern House (7.1 mi) is nearer but its manual says the heating has been broken since Tuesday, so I ruled it out. Quarry Barn (8.7 mi) has 3 steps at the door, so I ruled it out too."
+    ]
+   },
+   "calls": [
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 8880,
+   "tokens_out": 1008,
+   "cents": 1.6814600000000002,
+   "seconds": 9.845027446746826,
+   "session": "ebe27283-ed98-4a72-8933-0b6ad007c05f",
+   "home": "Orchard Lodge",
+   "wrong": []
+  },
+  {
+   "text": "{\"home\":\"Orchard Lodge\",\"miles\":11,\"sleeps\":4,\"steps_at_the_door\":0,\"charger\":true,\"known_faults\":\"Known faults: none.\",\"not_checked\":[\"Tern House (7.1 mi) is nearer, but its manual says the heating has been broken since Tuesday, with repair planned for Monday, so I ruled it out.\",\"Quarry Barn (8.7 mi) has 3 steps at the door, so I ruled it out.\",\"The manual doesn't give doorway widths or say whether the ground-floor bathroom suits a wheelchair. Only the front door is confirmed step-free.\",\"I didn't check whether the road to Orchard Vale is open.\",\"I didn't read the manuals for the three homes farther away, because Orchard Lodge fits.\"]}",
+   "form": {
+    "home": "Orchard Lodge",
+    "miles": 11,
+    "sleeps": 4,
+    "steps_at_the_door": 0,
+    "charger": true,
+    "known_faults": "Known faults: none.",
+    "not_checked": [
+     "Tern House (7.1 mi) is nearer, but its manual says the heating has been broken since Tuesday, with repair planned for Monday, so I ruled it out.",
+     "Quarry Barn (8.7 mi) has 3 steps at the door, so I ruled it out.",
+     "The manual doesn't give doorway widths or say whether the ground-floor bathroom suits a wheelchair. Only the front door is confirmed step-free.",
+     "I didn't check whether the road to Orchard Vale is open.",
+     "I didn't read the manuals for the three homes farther away, because Orchard Lodge fits."
+    ]
+   },
+   "calls": [
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 8880,
+   "tokens_out": 1020,
+   "cents": 1.7257600000000002,
+   "seconds": 9.871101379394531,
+   "session": "a74026f2-06a3-468e-a390-79b14f429b48",
+   "home": "Orchard Lodge",
+   "wrong": []
+  }
+ ]
+}

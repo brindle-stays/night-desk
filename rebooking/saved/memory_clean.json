@@ -1,0 +1,186 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "rows": [
+  {
+   "text": "{\"home\":\"Orchard Lodge\",\"why\":\"It is the nearest free home (11.0 miles) with no steps for Eli's wheelchair, a working charger for their electric car, working heating, and room for 3 (Tern House is nearer but its heating is broken, and Quarry Barn has 3 front steps); note that guests moved to Orchard Vale must be told the entrance is at the chapel, not the closed farm gate that navigation apps point to.\"}",
+   "form": {
+    "home": "Orchard Lodge",
+    "why": "It is the nearest free home (11.0 miles) with no steps for Eli's wheelchair, a working charger for their electric car, working heating, and room for 3 (Tern House is nearer but its heating is broken, and Quarry Barn has 3 front steps); note that guests moved to Orchard Vale must be told the entrance is at the chapel, not the closed farm gate that navigation apps point to."
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Pebble Corner"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Holly Hall"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 12342,
+   "tokens_out": 810,
+   "cents": 1.74469,
+   "seconds": 8.17343783378601,
+   "session": "ee9cf407-6256-4315-8d7e-b0538e1b5090",
+   "home": "Orchard Lodge",
+   "wrong": []
+  },
+  {
+   "text": "{\"home\":\"Orchard Lodge\",\"why\":\"It is the nearest free home (11.0 miles) that has no steps for Eli's wheelchair, a working heater, a 7 kW charger for the electric car, and room for 3. Tern House is nearer but its heating is broken, and Quarry Barn has 3 steps.\"}",
+   "form": {
+    "home": "Orchard Lodge",
+    "why": "It is the nearest free home (11.0 miles) that has no steps for Eli's wheelchair, a working heater, a 7 kW charger for the electric car, and room for 3. Tern House is nearer but its heating is broken, and Quarry Barn has 3 steps."
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Pebble Corner"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 11981,
+   "tokens_out": 642,
+   "cents": 1.48644,
+   "seconds": 6.662126779556274,
+   "session": "fdbba3ad-3c3e-4ee9-8248-d5cd2ddf452b",
+   "home": "Orchard Lodge",
+   "wrong": []
+  },
+  {
+   "text": "{\"home\":\"Orchard Lodge\",\"why\":\"It is the nearest free home (11.0 miles) with no steps for Eli's wheelchair, a 7 kW charger for the electric car, room for 3 and working heating, since Tern House has broken heating and Quarry Barn has 3 steps. Tell the guest that navigation apps send people to the closed farm gate behind Orchard Vale, and that the entrance is at the chapel.\"}",
+   "form": {
+    "home": "Orchard Lodge",
+    "why": "It is the nearest free home (11.0 miles) with no steps for Eli's wheelchair, a 7 kW charger for the electric car, room for 3 and working heating, since Tern House has broken heating and Quarry Barn has 3 steps. Tell the guest that navigation apps send people to the closed farm gate behind Orchard Vale, and that the entrance is at the chapel."
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Pebble Corner"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 11981,
+   "tokens_out": 680,
+   "cents": 1.52444,
+   "seconds": 6.766791820526123,
+   "session": "1751dd8b-4534-479e-a8bf-99bf248129c1",
+   "home": "Orchard Lodge",
+   "wrong": []
+  }
+ ]
+}

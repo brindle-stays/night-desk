@@ -1,0 +1,13 @@
+{
+ "day": "23 December 2026",
+ "sites": [
+  "weather.gov"
+ ],
+ "searches": 1,
+ "found": [
+  "https://www.weather.gov/media/okx/coastalflood/Battery%20impacts.pdf"
+ ],
+ "answer": "The allowed sites don't say.",
+ "quotes": [],
+ "bill": "1 request, 6,293 tokens in (0 from the cache), 3.2 seconds, 2.40 cents"
+}

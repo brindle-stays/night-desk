@@ -1,0 +1,31 @@
+{
+ "day": "23 December 2026",
+ "sites": [
+  "nyc.gov"
+ ],
+ "searches": 1,
+ "found": [
+  "https://portal.311.nyc.gov/article/?kanumber=KA-02299",
+  "https://www.nyc.gov/html/dot/html/ferrybus/ferry-facts.shtml",
+  "https://www.nyc.gov/html/records/pdf/govpub/1469siferry.pdf",
+  "https://legistar.council.nyc.gov/ViewReport.ashx?M=R&N=Master&GID=61&ID=1429658&GUID=62624E15-5E0E-41BB-8292-B62E876CDF6C&Extra=WithText&Title=Legislation+Details+%28With+Text%29",
+  "https://www.nyc.gov/html/dot/downloads/pdf/siferry-schedule-spanish.pdf",
+  "https://legistar.council.nyc.gov/ViewReport.ashx?M=R&N=Master&GID=61&ID=441275&GUID=91FCBE27-B902-4DE4-B4E3-9D1B6705D724&Extra=WithText&Title=Legislation+Details+%28With+Text%29",
+  "https://legistar.council.nyc.gov/View.ashx?GUID=B10A742E-C1B3-415F-9A48-552E191B5EC3&ID=2553844&M=F",
+  "https://legistar.council.nyc.gov/ViewReport.ashx?M=R&N=Master&GID=61&ID=444187&GUID=4DF8EAC1-9CAB-4CB9-A7E1-6BBA0F1AC954&Extra=WithText&Title=Legislation+Details+%28With+Text%29",
+  "https://a860-gpp.nyc.gov/downloads/zk51vk03f?locale=en",
+  "https://www.nyc.gov/html/dot/downloads/pdf/ferry-fuel-propulsion-feasibility-study.pdf"
+ ],
+ "answer": "The pages I found do answer this, though not from Brindle Stays' own pages. The ferry runs 24 hours a day, 365 days a year. It is free for all passengers, so there is no ticket to buy.",
+ "quotes": [
+  [
+   "**The Ferry runs 24 hours a day**, 365 days a year.",
+   "https://www.nyc.gov/html/dot/html/ferrybus/ferry-facts.shtml"
+  ],
+  [
+   "It departs from two locations: - St. George Ferry Terminal at 1 Bay Street, Richmond Terrace in Staten Island - Whitehall Terminal at 1 Whitehall Str...",
+   "https://portal.311.nyc.gov/article/?kanumber=KA-02299"
+  ]
+ ],
+ "bill": "1 request, 16,704 tokens in (0 from the cache), 4.1 seconds, 4.58 cents"
+}

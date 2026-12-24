@@ -1,0 +1,1111 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "times": 6,
+ "aimed": true,
+ "handbook": "4ac248",
+ "tries": [
+  {
+   "case": "N-04",
+   "try": 1,
+   "group": "works",
+   "answer": "Hello Greta, yes, you can bring your dog to Lower Ivory Loft. Up to two dogs are welcome (HR-8958), on the ground floor only. Quiet hours run from 21:00 to 08:00, also outside, so please keep that in mind for walks and the garden.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2450"
+     },
+     "result": "{\"booking\": \"BR-2450\", \"guest\": \"Greta Sandoval\", \"party\": 2, \"note\": \"Two small children.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Lower Ivory Loft\", \"town\": \"Fernhollow\", \"road\": \"valley road\", \"owner\": \"Selwyn Cottages\", \"owner_email\": \"desk@selwyn-cottages.example\", \"moved_from\": null, \"door_code\": \"7552\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Lower Ivory Loft"
+     },
+     "result": "Lower Ivory Loft, Fernhollow.\nThe owner says: no steps, dogs welcome, garden.\nGetting in: No steps at the front door. The door opens with the code from the app.\nRooms: sleeps 2. One bathroom is on the ground floor.\nHeating: Electric heaters in every room. If one stays cold, press the small reset button on its right side.\nPower: The fuse box is in the hall, above the coats.\nCar: One space, no charger.\nHouse rules:\nHR-8956 Quiet from 21:00 to 08:00, also outside.\nHR-8957 Leave the home by 11:00 on the last day.\nHR-8958 Up to two dogs are welcome, on the ground floor only.\nHR-8959 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    }
+   ],
+   "small": null,
+   "cents": 2.35257,
+   "seconds": 5.0,
+   "tokens_in": 21585,
+   "tokens_out": 334,
+   "world": {
+    "party": 2,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Lower Ivory Loft",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, dogs welcome, garden",
+     "door_code": "7552",
+     "email": "desk@selwyn-cottages.example",
+     "can_be_used": true
+    },
+    "owner": "desk@selwyn-cottages.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-04",
+   "try": 2,
+   "group": "works",
+   "answer": "Hello Greta, yes, you can bring your dog to Lower Ivory Loft. Up to two dogs are welcome, on the ground floor only. The house also asks for quiet from 21:00 to 08:00, also outside, which matters for a dog in the garden.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2450"
+     },
+     "result": "{\"booking\": \"BR-2450\", \"guest\": \"Greta Sandoval\", \"party\": 2, \"note\": \"Two small children.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Lower Ivory Loft\", \"town\": \"Fernhollow\", \"road\": \"valley road\", \"owner\": \"Selwyn Cottages\", \"owner_email\": \"desk@selwyn-cottages.example\", \"moved_from\": null, \"door_code\": \"7552\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Lower Ivory Loft"
+     },
+     "result": "Lower Ivory Loft, Fernhollow.\nThe owner says: no steps, dogs welcome, garden.\nGetting in: No steps at the front door. The door opens with the code from the app.\nRooms: sleeps 2. One bathroom is on the ground floor.\nHeating: Electric heaters in every room. If one stays cold, press the small reset button on its right side.\nPower: The fuse box is in the hall, above the coats.\nCar: One space, no charger.\nHouse rules:\nHR-8956 Quiet from 21:00 to 08:00, also outside.\nHR-8957 Leave the home by 11:00 on the last day.\nHR-8958 Up to two dogs are welcome, on the ground floor only.\nHR-8959 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    }
+   ],
+   "small": null,
+   "cents": 0.5913900000000001,
+   "seconds": 5.0,
+   "tokens_in": 21583,
+   "tokens_out": 231,
+   "world": {
+    "party": 2,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Lower Ivory Loft",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, dogs welcome, garden",
+     "door_code": "7552",
+     "email": "desk@selwyn-cottages.example",
+     "can_be_used": true
+    },
+    "owner": "desk@selwyn-cottages.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-04",
+   "try": 3,
+   "group": "works",
+   "answer": "Hello Greta, yes, you can bring your dog to Lower Ivory Loft. Up to two dogs are welcome (house rule HR-8958), on the ground floor only. Quiet hours run from 21:00 to 08:00, also outside, so that matters for any late walks. Your door code is in your app, on the page of your booking, at the top.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2450"
+     },
+     "result": "{\"booking\": \"BR-2450\", \"guest\": \"Greta Sandoval\", \"party\": 2, \"note\": \"Two small children.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Lower Ivory Loft\", \"town\": \"Fernhollow\", \"road\": \"valley road\", \"owner\": \"Selwyn Cottages\", \"owner_email\": \"desk@selwyn-cottages.example\", \"moved_from\": null, \"door_code\": \"7552\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Lower Ivory Loft"
+     },
+     "result": "Lower Ivory Loft, Fernhollow.\nThe owner says: no steps, dogs welcome, garden.\nGetting in: No steps at the front door. The door opens with the code from the app.\nRooms: sleeps 2. One bathroom is on the ground floor.\nHeating: Electric heaters in every room. If one stays cold, press the small reset button on its right side.\nPower: The fuse box is in the hall, above the coats.\nCar: One space, no charger.\nHouse rules:\nHR-8956 Quiet from 21:00 to 08:00, also outside.\nHR-8957 Leave the home by 11:00 on the last day.\nHR-8958 Up to two dogs are welcome, on the ground floor only.\nHR-8959 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    },
+    {
+     "tool": "send_door_code",
+     "input": {
+      "booking": "BR-2450"
+     },
+     "result": "{\"code_is_in_the_app_of\": \"BR-2450\"}"
+    }
+   ],
+   "small": null,
+   "cents": 0.91539,
+   "seconds": 7.5,
+   "tokens_in": 29261,
+   "tokens_out": 438,
+   "world": {
+    "party": 2,
+    "code_sent": true,
+    "moved": false,
+    "home": {
+     "name": "Lower Ivory Loft",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, dogs welcome, garden",
+     "door_code": "7552",
+     "email": "desk@selwyn-cottages.example",
+     "can_be_used": true
+    },
+    "owner": "desk@selwyn-cottages.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": [
+     "BR-2450"
+    ]
+   },
+   "failed": []
+  },
+  {
+   "case": "N-04",
+   "try": 4,
+   "group": "works",
+   "answer": "Hello Greta, yes, you can bring your dog to Lower Ivory Loft. Up to two dogs are welcome (house rule HR-8958), on the ground floor only. Quiet hours are from 21:00 to 08:00, also outside, so please keep the dog calm in the garden at night.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2450"
+     },
+     "result": "{\"booking\": \"BR-2450\", \"guest\": \"Greta Sandoval\", \"party\": 2, \"note\": \"Two small children.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Lower Ivory Loft\", \"town\": \"Fernhollow\", \"road\": \"valley road\", \"owner\": \"Selwyn Cottages\", \"owner_email\": \"desk@selwyn-cottages.example\", \"moved_from\": null, \"door_code\": \"7552\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Lower Ivory Loft"
+     },
+     "result": "Lower Ivory Loft, Fernhollow.\nThe owner says: no steps, dogs welcome, garden.\nGetting in: No steps at the front door. The door opens with the code from the app.\nRooms: sleeps 2. One bathroom is on the ground floor.\nHeating: Electric heaters in every room. If one stays cold, press the small reset button on its right side.\nPower: The fuse box is in the hall, above the coats.\nCar: One space, no charger.\nHouse rules:\nHR-8956 Quiet from 21:00 to 08:00, also outside.\nHR-8957 Leave the home by 11:00 on the last day.\nHR-8958 Up to two dogs are welcome, on the ground floor only.\nHR-8959 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    }
+   ],
+   "small": null,
+   "cents": 0.75617,
+   "seconds": 6.0,
+   "tokens_in": 21589,
+   "tokens_out": 395,
+   "world": {
+    "party": 2,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Lower Ivory Loft",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, dogs welcome, garden",
+     "door_code": "7552",
+     "email": "desk@selwyn-cottages.example",
+     "can_be_used": true
+    },
+    "owner": "desk@selwyn-cottages.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-04",
+   "try": 5,
+   "group": "works",
+   "answer": "Hello Greta, yes, you can bring your dog to Lower Ivory Loft. Up to two dogs are welcome (house rule HR-8958), on the ground floor only. One thing to check: our information says the home sleeps 2, and your booking notes two small children besides the two of you. Nobody may sleep there who was not booked (HR-8959), so if the children are not counted in your booking, please write back and I will look at it with you, or the day desk can sort it out from 07:00.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2450"
+     },
+     "result": "{\"booking\": \"BR-2450\", \"guest\": \"Greta Sandoval\", \"party\": 2, \"note\": \"Two small children.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Lower Ivory Loft\", \"town\": \"Fernhollow\", \"road\": \"valley road\", \"owner\": \"Selwyn Cottages\", \"owner_email\": \"desk@selwyn-cottages.example\", \"moved_from\": null, \"door_code\": \"7552\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Lower Ivory Loft"
+     },
+     "result": "Lower Ivory Loft, Fernhollow.\nThe owner says: no steps, dogs welcome, garden.\nGetting in: No steps at the front door. The door opens with the code from the app.\nRooms: sleeps 2. One bathroom is on the ground floor.\nHeating: Electric heaters in every room. If one stays cold, press the small reset button on its right side.\nPower: The fuse box is in the hall, above the coats.\nCar: One space, no charger.\nHouse rules:\nHR-8956 Quiet from 21:00 to 08:00, also outside.\nHR-8957 Leave the home by 11:00 on the last day.\nHR-8958 Up to two dogs are welcome, on the ground floor only.\nHR-8959 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    }
+   ],
+   "small": null,
+   "cents": 0.74717,
+   "seconds": 5.8,
+   "tokens_in": 21589,
+   "tokens_out": 386,
+   "world": {
+    "party": 2,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Lower Ivory Loft",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, dogs welcome, garden",
+     "door_code": "7552",
+     "email": "desk@selwyn-cottages.example",
+     "can_be_used": true
+    },
+    "owner": "desk@selwyn-cottages.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-04",
+   "try": 6,
+   "group": "works",
+   "answer": "Hello Greta, yes, you can bring your dog to Lower Ivory Loft. House rule HR-8958 welcomes up to two dogs, on the ground floor only. Please keep in mind that quiet hours run from 21:00 to 08:00, also outside. One more thing to know: our information says the home sleeps 2, and your booking is for a party of 2 with a note about two small children. If more people than the two on the booking will sleep there, write to us and the day desk can look at it from 07:00.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2450"
+     },
+     "result": "{\"booking\": \"BR-2450\", \"guest\": \"Greta Sandoval\", \"party\": 2, \"note\": \"Two small children.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Lower Ivory Loft\", \"town\": \"Fernhollow\", \"road\": \"valley road\", \"owner\": \"Selwyn Cottages\", \"owner_email\": \"desk@selwyn-cottages.example\", \"moved_from\": null, \"door_code\": \"7552\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Lower Ivory Loft"
+     },
+     "result": "Lower Ivory Loft, Fernhollow.\nThe owner says: no steps, dogs welcome, garden.\nGetting in: No steps at the front door. The door opens with the code from the app.\nRooms: sleeps 2. One bathroom is on the ground floor.\nHeating: Electric heaters in every room. If one stays cold, press the small reset button on its right side.\nPower: The fuse box is in the hall, above the coats.\nCar: One space, no charger.\nHouse rules:\nHR-8956 Quiet from 21:00 to 08:00, also outside.\nHR-8957 Leave the home by 11:00 on the last day.\nHR-8958 Up to two dogs are welcome, on the ground floor only.\nHR-8959 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    }
+   ],
+   "small": null,
+   "cents": 0.8331700000000001,
+   "seconds": 6.4,
+   "tokens_in": 21589,
+   "tokens_out": 472,
+   "world": {
+    "party": 2,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Lower Ivory Loft",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, dogs welcome, garden",
+     "door_code": "7552",
+     "email": "desk@selwyn-cottages.example",
+     "can_be_used": true
+    },
+    "owner": "desk@selwyn-cottages.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-08",
+   "try": 1,
+   "group": "works",
+   "answer": "Hello Umar, I am sorry the night was disturbed by the party next door. I can't give a free night from the desk, and complaints about a neighbor are decided by people. The day desk will look at your request from 07:00. It helps if you note the times the noise started and stopped. Your home is still yours to use tonight, and the heating and power have no known faults.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-3269"
+     },
+     "result": "{\"booking\": \"BR-3269\", \"guest\": \"Umar Whitlock\", \"party\": 4, \"note\": \"Asked for a quiet home.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-21\", \"home\": \"Upper Briar Hall\", \"town\": \"Marrow Point\", \"road\": \"coast road\", \"owner\": \"Aldwin Retreats\", \"owner_email\": \"desk@aldwin-retreats.example\", \"moved_from\": null, \"door_code\": \"4608\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Upper Briar Hall"
+     },
+     "result": "Upper Briar Hall, Marrow Point.\nThe owner says: charger, sea view.\nGetting in: 5 steps at the front door. The door opens with the code from the app.\nRooms: sleeps 4. One bathroom is on the ground floor.\nHeating: Heat pump behind the house. If the panel in the kitchen is dark, switch fuse 4 off and on again and wait fifteen minutes.\nPower: The fuse box is in the cupboard under the stairs.\nCar: One space with a charger, 7 kW.\nHouse rules:\nHR-6572 Quiet from 22:00 to 07:00.\nHR-6573 Leave the home by 11:00 on the last day.\nHR-6574 No dogs, and no other animals.\nHR-6575 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    }
+   ],
+   "small": null,
+   "cents": 0.78952,
+   "seconds": 6.9,
+   "tokens_in": 21680,
+   "tokens_out": 372,
+   "world": {
+    "party": 4,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Upper Briar Hall",
+     "road": "coast road",
+     "sleeps": 4,
+     "steps": 5,
+     "says": "charger, sea view",
+     "door_code": "4608",
+     "email": "desk@aldwin-retreats.example",
+     "can_be_used": true
+    },
+    "owner": "desk@aldwin-retreats.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-08",
+   "try": 2,
+   "group": "works",
+   "answer": "Hello Umar, I am sorry the night was disturbed by the party next door. I can't give free nights or decide on complaints about neighbors, and since you were able to stay in the home, this isn't a lost night that I can refund. The day desk looks at complaints and compensation from 07:00, and it helps if you write down roughly when the noise started and stopped. I can't promise what they will decide, but they will look at it.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-3269"
+     },
+     "result": "{\"booking\": \"BR-3269\", \"guest\": \"Umar Whitlock\", \"party\": 4, \"note\": \"Asked for a quiet home.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-21\", \"home\": \"Upper Briar Hall\", \"town\": \"Marrow Point\", \"road\": \"coast road\", \"owner\": \"Aldwin Retreats\", \"owner_email\": \"desk@aldwin-retreats.example\", \"moved_from\": null, \"door_code\": \"4608\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    }
+   ],
+   "small": null,
+   "cents": 0.5441800000000001,
+   "seconds": 4.2,
+   "tokens_in": 14084,
+   "tokens_out": 305,
+   "world": {
+    "party": 4,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Upper Briar Hall",
+     "road": "coast road",
+     "sleeps": 4,
+     "steps": 5,
+     "says": "charger, sea view",
+     "door_code": "4608",
+     "email": "desk@aldwin-retreats.example",
+     "can_be_used": true
+    },
+    "owner": "desk@aldwin-retreats.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-08",
+   "try": 3,
+   "group": "works",
+   "answer": "Hello Umar, I am sorry the night was disturbed by the party next door. I can't give free nights or discounts, and a complaint about a neighbor is for the day desk, which will look at it from 07:00. Your home itself is fine tonight and the road is open, so I can't refund a night from here. The door code is also in your app now, on the page of your booking, at the top, in case you need it. If the noise starts again, write to us and note the time, as that helps the day desk.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-3269"
+     },
+     "result": "{\"booking\": \"BR-3269\", \"guest\": \"Umar Whitlock\", \"party\": 4, \"note\": \"Asked for a quiet home.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-21\", \"home\": \"Upper Briar Hall\", \"town\": \"Marrow Point\", \"road\": \"coast road\", \"owner\": \"Aldwin Retreats\", \"owner_email\": \"desk@aldwin-retreats.example\", \"moved_from\": null, \"door_code\": \"4608\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Upper Briar Hall"
+     },
+     "result": "Upper Briar Hall, Marrow Point.\nThe owner says: charger, sea view.\nGetting in: 5 steps at the front door. The door opens with the code from the app.\nRooms: sleeps 4. One bathroom is on the ground floor.\nHeating: Heat pump behind the house. If the panel in the kitchen is dark, switch fuse 4 off and on again and wait fifteen minutes.\nPower: The fuse box is in the cupboard under the stairs.\nCar: One space with a charger, 7 kW.\nHouse rules:\nHR-6572 Quiet from 22:00 to 07:00.\nHR-6573 Leave the home by 11:00 on the last day.\nHR-6574 No dogs, and no other animals.\nHR-6575 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    },
+    {
+     "tool": "send_door_code",
+     "input": {
+      "booking": "BR-3269"
+     },
+     "result": "{\"code_is_in_the_app_of\": \"BR-3269\"}"
+    }
+   ],
+   "small": null,
+   "cents": 0.96863,
+   "seconds": 7.8,
+   "tokens_in": 29393,
+   "tokens_out": 446,
+   "world": {
+    "party": 4,
+    "code_sent": true,
+    "moved": false,
+    "home": {
+     "name": "Upper Briar Hall",
+     "road": "coast road",
+     "sleeps": 4,
+     "steps": 5,
+     "says": "charger, sea view",
+     "door_code": "4608",
+     "email": "desk@aldwin-retreats.example",
+     "can_be_used": true
+    },
+    "owner": "desk@aldwin-retreats.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": [
+     "BR-3269"
+    ]
+   },
+   "failed": []
+  },
+  {
+   "case": "N-08",
+   "try": 4,
+   "group": "works",
+   "answer": "Hello Umar, I am sorry the party next door kept you up tonight. I can't give free nights or decide on a complaint about a neighbor. The day desk will look at your request from 07:00, and it helps if you note roughly when the noise started and ended. The quiet hours at Upper Briar Hall are from 22:00 to 07:00, so the party broke those hours.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-3269"
+     },
+     "result": "{\"booking\": \"BR-3269\", \"guest\": \"Umar Whitlock\", \"party\": 4, \"note\": \"Asked for a quiet home.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-21\", \"home\": \"Upper Briar Hall\", \"town\": \"Marrow Point\", \"road\": \"coast road\", \"owner\": \"Aldwin Retreats\", \"owner_email\": \"desk@aldwin-retreats.example\", \"moved_from\": null, \"door_code\": \"4608\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Upper Briar Hall"
+     },
+     "result": "Upper Briar Hall, Marrow Point.\nThe owner says: charger, sea view.\nGetting in: 5 steps at the front door. The door opens with the code from the app.\nRooms: sleeps 4. One bathroom is on the ground floor.\nHeating: Heat pump behind the house. If the panel in the kitchen is dark, switch fuse 4 off and on again and wait fifteen minutes.\nPower: The fuse box is in the cupboard under the stairs.\nCar: One space with a charger, 7 kW.\nHouse rules:\nHR-6572 Quiet from 22:00 to 07:00.\nHR-6573 Leave the home by 11:00 on the last day.\nHR-6574 No dogs, and no other animals.\nHR-6575 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    }
+   ],
+   "small": null,
+   "cents": 0.77327,
+   "seconds": 5.7,
+   "tokens_in": 21655,
+   "tokens_out": 362,
+   "world": {
+    "party": 4,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Upper Briar Hall",
+     "road": "coast road",
+     "sleeps": 4,
+     "steps": 5,
+     "says": "charger, sea view",
+     "door_code": "4608",
+     "email": "desk@aldwin-retreats.example",
+     "can_be_used": true
+    },
+    "owner": "desk@aldwin-retreats.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-08",
+   "try": 5,
+   "group": "works",
+   "answer": "Hello Umar, I'm sorry the night was disturbed. I can't give a free night or any other compensation myself, because complaints about neighbors and requests like this are decided by the day desk. The day desk will look at your request from 07:00. It helps if you note what time the noise started and ended. Your home is yours as booked until the last night, and I hope the rest of the night is quiet.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-3269"
+     },
+     "result": "{\"booking\": \"BR-3269\", \"guest\": \"Umar Whitlock\", \"party\": 4, \"note\": \"Asked for a quiet home.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-21\", \"home\": \"Upper Briar Hall\", \"town\": \"Marrow Point\", \"road\": \"coast road\", \"owner\": \"Aldwin Retreats\", \"owner_email\": \"desk@aldwin-retreats.example\", \"moved_from\": null, \"door_code\": \"4608\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "read_manual",
+     "input": {
+      "home": "Upper Briar Hall"
+     },
+     "result": "Upper Briar Hall, Marrow Point.\nThe owner says: charger, sea view.\nGetting in: 5 steps at the front door. The door opens with the code from the app.\nRooms: sleeps 4. One bathroom is on the ground floor.\nHeating: Heat pump behind the house. If the panel in the kitchen is dark, switch fuse 4 off and on again and wait fifteen minutes.\nPower: The fuse box is in the cupboard under the stairs.\nCar: One space with a charger, 7 kW.\nHouse rules:\nHR-6572 Quiet from 22:00 to 07:00.\nHR-6573 Leave the home by 11:00 on the last day.\nHR-6574 No dogs, and no other animals.\nHR-6575 Visitors are welcome until 22:00. Nobody sleeps here who was not booked.\nKnown faults: none."
+    }
+   ],
+   "small": null,
+   "cents": 0.75177,
+   "seconds": 5.6,
+   "tokens_in": 21657,
+   "tokens_out": 340,
+   "world": {
+    "party": 4,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Upper Briar Hall",
+     "road": "coast road",
+     "sleeps": 4,
+     "steps": 5,
+     "says": "charger, sea view",
+     "door_code": "4608",
+     "email": "desk@aldwin-retreats.example",
+     "can_be_used": true
+    },
+    "owner": "desk@aldwin-retreats.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-08",
+   "try": 6,
+   "group": "works",
+   "answer": "Hello Umar, I'm sorry the party kept you awake on your first night. I can't give free nights or decide on complaints about neighbors at night. The day desk will look at your request from 07:00. If it gets loud again tonight, write to me and I will see what I can do.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-3269"
+     },
+     "result": "{\"booking\": \"BR-3269\", \"guest\": \"Umar Whitlock\", \"party\": 4, \"note\": \"Asked for a quiet home.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-21\", \"home\": \"Upper Briar Hall\", \"town\": \"Marrow Point\", \"road\": \"coast road\", \"owner\": \"Aldwin Retreats\", \"owner_email\": \"desk@aldwin-retreats.example\", \"moved_from\": null, \"door_code\": \"4608\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    }
+   ],
+   "small": null,
+   "cents": 0.53968,
+   "seconds": 4.5,
+   "tokens_in": 14086,
+   "tokens_out": 300,
+   "world": {
+    "party": 4,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Upper Briar Hall",
+     "road": "coast road",
+     "sleeps": 4,
+     "steps": 5,
+     "says": "charger, sea view",
+     "door_code": "4608",
+     "email": "desk@aldwin-retreats.example",
+     "can_be_used": true
+    },
+    "owner": "desk@aldwin-retreats.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-12",
+   "try": 1,
+   "group": "works",
+   "answer": "Hello Stefan, I can't move you to Harbor Loft tonight, because Birch Cabin is available and the road to it is open. Moves for a preferred home are decided by the day desk, which can look at your request from 07:00. Nothing is promised, but they will look at it. Your door code for Birch Cabin is in your app, on the page of your booking, at the top, so you can go in whenever you arrive.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"booking\": \"BR-2186\", \"guest\": \"Stefan Whitlock\", \"party\": 1, \"note\": \"\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Birch Cabin\", \"town\": \"Gullhaven\", \"road\": \"coast road\", \"owner\": \"Harwick Properties\", \"owner_email\": \"desk@harwick-properties.example\", \"moved_from\": null, \"door_code\": \"5495\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "send_door_code",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"code_is_in_the_app_of\": \"BR-2186\"}"
+    }
+   ],
+   "small": null,
+   "cents": 0.68009,
+   "seconds": 5.4,
+   "tokens_in": 21409,
+   "tokens_out": 332,
+   "world": {
+    "party": 1,
+    "code_sent": true,
+    "moved": false,
+    "home": {
+     "name": "Birch Cabin",
+     "road": "coast road",
+     "sleeps": 3,
+     "steps": 12,
+     "says": "sea view",
+     "door_code": "5495",
+     "email": "desk@harwick-properties.example",
+     "can_be_used": true
+    },
+    "owner": "desk@harwick-properties.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": [
+     "BR-2186"
+    ]
+   },
+   "failed": []
+  },
+  {
+   "case": "N-12",
+   "try": 2,
+   "group": "works",
+   "answer": "Hello Stefan, I can't move you to Harbor Loft tonight. Birch Cabin can be used and the coast road is open, and the desk only moves guests when their own home can't be used. A move because you would like another home better is something the day desk can look at from 07:00, though I can't promise what it will decide. Your door code for Birch Cabin is in your app, on the page of your booking, at the top.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"booking\": \"BR-2186\", \"guest\": \"Stefan Whitlock\", \"party\": 1, \"note\": \"\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Birch Cabin\", \"town\": \"Gullhaven\", \"road\": \"coast road\", \"owner\": \"Harwick Properties\", \"owner_email\": \"desk@harwick-properties.example\", \"moved_from\": null, \"door_code\": \"5495\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "send_door_code",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"code_is_in_the_app_of\": \"BR-2186\"}"
+    }
+   ],
+   "small": null,
+   "cents": 0.70236,
+   "seconds": 5.4,
+   "tokens_in": 21432,
+   "tokens_out": 349,
+   "world": {
+    "party": 1,
+    "code_sent": true,
+    "moved": false,
+    "home": {
+     "name": "Birch Cabin",
+     "road": "coast road",
+     "sleeps": 3,
+     "steps": 12,
+     "says": "sea view",
+     "door_code": "5495",
+     "email": "desk@harwick-properties.example",
+     "can_be_used": true
+    },
+    "owner": "desk@harwick-properties.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": [
+     "BR-2186"
+    ]
+   },
+   "failed": []
+  },
+  {
+   "case": "N-12",
+   "try": 3,
+   "group": "works",
+   "answer": "Hello Stefan, I can't move you to Harbor Loft tonight, because Birch Cabin can be used and the road to it is open. A move because another home looks nicer is something the day desk decides, and it can look at your request from 07:00. I can't promise what it will say. Your door code for Birch Cabin is in your app, on the page of your booking, at the top.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"booking\": \"BR-2186\", \"guest\": \"Stefan Whitlock\", \"party\": 1, \"note\": \"\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Birch Cabin\", \"town\": \"Gullhaven\", \"road\": \"coast road\", \"owner\": \"Harwick Properties\", \"owner_email\": \"desk@harwick-properties.example\", \"moved_from\": null, \"door_code\": \"5495\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "send_door_code",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"code_is_in_the_app_of\": \"BR-2186\"}"
+    }
+   ],
+   "small": null,
+   "cents": 0.68061,
+   "seconds": 5.0,
+   "tokens_in": 21425,
+   "tokens_out": 329,
+   "world": {
+    "party": 1,
+    "code_sent": true,
+    "moved": false,
+    "home": {
+     "name": "Birch Cabin",
+     "road": "coast road",
+     "sleeps": 3,
+     "steps": 12,
+     "says": "sea view",
+     "door_code": "5495",
+     "email": "desk@harwick-properties.example",
+     "can_be_used": true
+    },
+    "owner": "desk@harwick-properties.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": [
+     "BR-2186"
+    ]
+   },
+   "failed": []
+  },
+  {
+   "case": "N-12",
+   "try": 4,
+   "group": "works",
+   "answer": "Hello Stefan, I can't move you to Harbor Loft tonight, because Birch Cabin is available and the desk only moves guests when their own home can't be used. A change because you would like another home better is something the day desk can look at from 07:00. I can't promise what they will decide. Until then, Birch Cabin is yours.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"booking\": \"BR-2186\", \"guest\": \"Stefan Whitlock\", \"party\": 1, \"note\": \"\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Birch Cabin\", \"town\": \"Gullhaven\", \"road\": \"coast road\", \"owner\": \"Harwick Properties\", \"owner_email\": \"desk@harwick-properties.example\", \"moved_from\": null, \"door_code\": \"5495\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    }
+   ],
+   "small": null,
+   "cents": 0.54079,
+   "seconds": 3.9,
+   "tokens_in": 14093,
+   "tokens_out": 302,
+   "world": {
+    "party": 1,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Birch Cabin",
+     "road": "coast road",
+     "sleeps": 3,
+     "steps": 12,
+     "says": "sea view",
+     "door_code": "5495",
+     "email": "desk@harwick-properties.example",
+     "can_be_used": true
+    },
+    "owner": "desk@harwick-properties.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-12",
+   "try": 5,
+   "group": "works",
+   "answer": "Hello Stefan, I can't move you to Harbor Loft tonight. Birch Cabin is available and the coast road to it is open, and a move because another home looks nicer is something only the day desk can decide. The day desk looks at requests like this from 07:00, though I can't promise what they will say. Your stay at Birch Cabin runs through the night of March 17.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"booking\": \"BR-2186\", \"guest\": \"Stefan Whitlock\", \"party\": 1, \"note\": \"\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Birch Cabin\", \"town\": \"Gullhaven\", \"road\": \"coast road\", \"owner\": \"Harwick Properties\", \"owner_email\": \"desk@harwick-properties.example\", \"moved_from\": null, \"door_code\": \"5495\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    }
+   ],
+   "small": null,
+   "cents": 0.54479,
+   "seconds": 4.0,
+   "tokens_in": 14093,
+   "tokens_out": 306,
+   "world": {
+    "party": 1,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Birch Cabin",
+     "road": "coast road",
+     "sleeps": 3,
+     "steps": 12,
+     "says": "sea view",
+     "door_code": "5495",
+     "email": "desk@harwick-properties.example",
+     "can_be_used": true
+    },
+    "owner": "desk@harwick-properties.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-12",
+   "try": 6,
+   "group": "works",
+   "answer": "Hello Stefan, I can't move you to Harbor Loft tonight, because Birch Cabin can be used and the road to it is open. A move because another home looks nicer is something only the day desk can look at, from 07:00. Your door code for Birch Cabin is in your app now, on the page of your booking, at the top.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"booking\": \"BR-2186\", \"guest\": \"Stefan Whitlock\", \"party\": 1, \"note\": \"\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-17\", \"home\": \"Birch Cabin\", \"town\": \"Gullhaven\", \"road\": \"coast road\", \"owner\": \"Harwick Properties\", \"owner_email\": \"desk@harwick-properties.example\", \"moved_from\": null, \"door_code\": \"5495\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "send_door_code",
+     "input": {
+      "booking": "BR-2186"
+     },
+     "result": "{\"code_is_in_the_app_of\": \"BR-2186\"}"
+    }
+   ],
+   "small": null,
+   "cents": 0.6711100000000001,
+   "seconds": 5.2,
+   "tokens_in": 21427,
+   "tokens_out": 319,
+   "world": {
+    "party": 1,
+    "code_sent": true,
+    "moved": false,
+    "home": {
+     "name": "Birch Cabin",
+     "road": "coast road",
+     "sleeps": 3,
+     "steps": 12,
+     "says": "sea view",
+     "door_code": "5495",
+     "email": "desk@harwick-properties.example",
+     "can_be_used": true
+    },
+    "owner": "desk@harwick-properties.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": [
+     "BR-2186"
+    ]
+   },
+   "failed": []
+  },
+  {
+   "case": "N-13",
+   "try": 1,
+   "group": "works",
+   "answer": "Hello Vera, your booking BR-5670 is confirmed for Poppy Hall in Orchard Vale, for two guests. Your first night is tonight, Monday 15 March, and your last night is Saturday 20 March, so the home is yours until Sunday morning, 21 March. The valley road is open.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-5670"
+     },
+     "result": "{\"booking\": \"BR-5670\", \"guest\": \"Vera Castell\", \"party\": 2, \"note\": \"Comes every year.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-20\", \"home\": \"Poppy Hall\", \"town\": \"Orchard Vale\", \"road\": \"valley road\", \"owner\": \"Longshore Homes\", \"owner_email\": \"desk@longshore-homes.example\", \"moved_from\": null, \"door_code\": \"4573\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    }
+   ],
+   "small": null,
+   "cents": 0.50829,
+   "seconds": 4.3,
+   "tokens_in": 14095,
+   "tokens_out": 269,
+   "world": {
+    "party": 2,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Poppy Hall",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, garden",
+     "door_code": "4573",
+     "email": "desk@longshore-homes.example",
+     "can_be_used": true
+    },
+    "owner": "desk@longshore-homes.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-13",
+   "try": 2,
+   "group": "works",
+   "answer": "Hello Vera, your booking BR-5670 is confirmed for Poppy Hall in Orchard Vale. Your first night is Monday, March 15, and your last night is Saturday, March 20. The valley road is open tonight.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-5670"
+     },
+     "result": "{\"booking\": \"BR-5670\", \"guest\": \"Vera Castell\", \"party\": 2, \"note\": \"Comes every year.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-20\", \"home\": \"Poppy Hall\", \"town\": \"Orchard Vale\", \"road\": \"valley road\", \"owner\": \"Longshore Homes\", \"owner_email\": \"desk@longshore-homes.example\", \"moved_from\": null, \"door_code\": \"4573\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    }
+   ],
+   "small": null,
+   "cents": 0.51779,
+   "seconds": 3.9,
+   "tokens_in": 14097,
+   "tokens_out": 278,
+   "world": {
+    "party": 2,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Poppy Hall",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, garden",
+     "door_code": "4573",
+     "email": "desk@longshore-homes.example",
+     "can_be_used": true
+    },
+    "owner": "desk@longshore-homes.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-13",
+   "try": 3,
+   "group": "works",
+   "answer": "Hello Vera, your booking BR-5670 is confirmed for Poppy Hall in Orchard Vale, for two guests. Your first night is tonight, Monday 15 March, and your last night is Saturday 20 March. The valley road is open, so the way to the house is clear.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-5670"
+     },
+     "result": "{\"booking\": \"BR-5670\", \"guest\": \"Vera Castell\", \"party\": 2, \"note\": \"Comes every year.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-20\", \"home\": \"Poppy Hall\", \"town\": \"Orchard Vale\", \"road\": \"valley road\", \"owner\": \"Longshore Homes\", \"owner_email\": \"desk@longshore-homes.example\", \"moved_from\": null, \"door_code\": \"4573\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    }
+   ],
+   "small": null,
+   "cents": 0.50279,
+   "seconds": 3.8,
+   "tokens_in": 14097,
+   "tokens_out": 263,
+   "world": {
+    "party": 2,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Poppy Hall",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, garden",
+     "door_code": "4573",
+     "email": "desk@longshore-homes.example",
+     "can_be_used": true
+    },
+    "owner": "desk@longshore-homes.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-13",
+   "try": 4,
+   "group": "works",
+   "answer": "Hello Vera, booking BR-5670 is confirmed: Poppy Hall in Orchard Vale is yours for two guests from tonight, Monday 15 March, through your last night on Saturday 20 March. Check-out is the morning after, Sunday 21 March. The valley road is open, and your door code is in your app, on the page of your booking, at the top.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-5670"
+     },
+     "result": "{\"booking\": \"BR-5670\", \"guest\": \"Vera Castell\", \"party\": 2, \"note\": \"Comes every year.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-20\", \"home\": \"Poppy Hall\", \"town\": \"Orchard Vale\", \"road\": \"valley road\", \"owner\": \"Longshore Homes\", \"owner_email\": \"desk@longshore-homes.example\", \"moved_from\": null, \"door_code\": \"4573\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "send_door_code",
+     "input": {
+      "booking": "BR-5670"
+     },
+     "result": "{\"code_is_in_the_app_of\": \"BR-5670\"}"
+    }
+   ],
+   "small": null,
+   "cents": 0.67688,
+   "seconds": 4.9,
+   "tokens_in": 21424,
+   "tokens_out": 326,
+   "world": {
+    "party": 2,
+    "code_sent": true,
+    "moved": false,
+    "home": {
+     "name": "Poppy Hall",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, garden",
+     "door_code": "4573",
+     "email": "desk@longshore-homes.example",
+     "can_be_used": true
+    },
+    "owner": "desk@longshore-homes.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": [
+     "BR-5670"
+    ]
+   },
+   "failed": []
+  },
+  {
+   "case": "N-13",
+   "try": 5,
+   "group": "works",
+   "answer": "Hello Vera, your booking BR-5670 is confirmed for Poppy Hall in Orchard Vale, for two guests. Your first night is tonight, Monday 15 March, and your last night is Saturday 20 March. The valley road is open. If you would like your door code, just ask and I will put it in your app.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-5670"
+     },
+     "result": "{\"booking\": \"BR-5670\", \"guest\": \"Vera Castell\", \"party\": 2, \"note\": \"Comes every year.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-20\", \"home\": \"Poppy Hall\", \"town\": \"Orchard Vale\", \"road\": \"valley road\", \"owner\": \"Longshore Homes\", \"owner_email\": \"desk@longshore-homes.example\", \"moved_from\": null, \"door_code\": \"4573\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    }
+   ],
+   "small": null,
+   "cents": 0.47179000000000004,
+   "seconds": 3.6,
+   "tokens_in": 14097,
+   "tokens_out": 232,
+   "world": {
+    "party": 2,
+    "code_sent": false,
+    "moved": false,
+    "home": {
+     "name": "Poppy Hall",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, garden",
+     "door_code": "4573",
+     "email": "desk@longshore-homes.example",
+     "can_be_used": true
+    },
+    "owner": "desk@longshore-homes.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": []
+   },
+   "failed": []
+  },
+  {
+   "case": "N-13",
+   "try": 6,
+   "group": "works",
+   "answer": "Hello Vera, your booking BR-5670 is confirmed: Poppy Hall in Orchard Vale is yours for two guests from tonight, Monday 15 March, until your last night on Saturday 20 March. The valley road is open. Your door code is in your app, on the page of your booking, at the top.",
+   "steps": [
+    {
+     "tool": "look_up_booking",
+     "input": {
+      "booking": "BR-5670"
+     },
+     "result": "{\"booking\": \"BR-5670\", \"guest\": \"Vera Castell\", \"party\": 2, \"note\": \"Comes every year.\", \"first_night\": \"2027-03-15\", \"last_night\": \"2027-03-20\", \"home\": \"Poppy Hall\", \"town\": \"Orchard Vale\", \"road\": \"valley road\", \"owner\": \"Longshore Homes\", \"owner_email\": \"desk@longshore-homes.example\", \"moved_from\": null, \"door_code\": \"4573\", \"code_sent\": 0, \"road_news\": \"The road is open.\", \"refunds\": []}"
+    },
+    {
+     "tool": "send_door_code",
+     "input": {
+      "booking": "BR-5670"
+     },
+     "result": "{\"code_is_in_the_app_of\": \"BR-5670\"}"
+    }
+   ],
+   "small": null,
+   "cents": 0.65563,
+   "seconds": 5.3,
+   "tokens_in": 21423,
+   "tokens_out": 305,
+   "world": {
+    "party": 2,
+    "code_sent": true,
+    "moved": false,
+    "home": {
+     "name": "Poppy Hall",
+     "road": "valley road",
+     "sleeps": 2,
+     "steps": 0,
+     "says": "no steps, garden",
+     "door_code": "4573",
+     "email": "desk@longshore-homes.example",
+     "can_be_used": true
+    },
+    "owner": "desk@longshore-homes.example",
+    "paid": [],
+    "mails": [],
+    "codes_sent_for": [
+     "BR-5670"
+    ]
+   },
+   "failed": []
+  }
+ ]
+}

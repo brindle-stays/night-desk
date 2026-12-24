@@ -1,0 +1,562 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "rows": [
+  {
+   "text": "{\"homes\":[{\"booking\":\"BR-4471\",\"home\":\"Orchard Lodge\",\"miles\":11}]}",
+   "form": {
+    "homes": [
+     {
+      "booking": "BR-4471",
+      "home": "Orchard Lodge",
+      "miles": 11
+     }
+    ]
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Pebble Corner"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 11476,
+   "tokens_out": 773,
+   "cents": 1.6721400000000002,
+   "seconds": 10.857455253601074,
+   "session": "1e8c393c-8eb9-4864-b4fc-23cd30f37ea3",
+   "who": "one agent",
+   "homes": {
+    "BR-4471": "Orchard Lodge"
+   },
+   "wrong": {},
+   "families": 1
+  },
+  {
+   "text": "{\"homes\":[{\"booking\":\"BR-4471\",\"home\":\"Orchard Lodge\",\"miles\":11}]}",
+   "form": {
+    "homes": [
+     {
+      "booking": "BR-4471",
+      "home": "Orchard Lodge",
+      "miles": 11
+     }
+    ]
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Harbor Loft"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Upper Sycamore Cottage"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Pebble Corner"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Old Nettle Cabin"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Harbor Loft"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Holly Hall"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Lower Marble Corner"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Garnet Cabin"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Upper Sycamore Cottage"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Old Nettle Cabin"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Lower Marble Corner"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ]
+   ],
+   "helpers": [
+    {
+     "description": "Search by distance",
+     "subagent_type": "by_distance",
+     "prompt": "Find a free home for the night 2027-02-12, near \"Gull House\" (home of booking BR-4471, party of 3). Use find_home with night 2027-02-12, near \"Gull House\", needs [\"sleeps 4\"] (party size only is 3, so use \"sleeps 3\" if that fits the tool's format). Then read manuals from the nearest home on until one fits. A home fits only if: it sleeps 3; it has NO steps at all (a guest uses a wheelchair); heating works (no broken heating); it has an electric car charger available/working (guest has an electric car); and it is not on the coast road (closed, unreachable tonight). Report for each home you checked: name, miles, and why it fits or not, and name the nearest fitting home with its miles."
+    },
+    {
+     "description": "Search by needs",
+     "subagent_type": "by_needs",
+     "prompt": "Find a free home for the night 2027-02-12, near \"Gull House\" (home of booking BR-4471). Party of 3. Needs: a guest uses a wheelchair (home must have NO steps at all), and an electric car (needs a working charger). Use find_home with night 2027-02-12, near \"Gull House\", needs [\"no steps\",\"charger\",\"sleeps 3\"]. Read the manuals of the homes you get. A home fits only if: sleeps 3; no steps at all; heating works (not broken); charger works for an electric car; and it is not on the coast road (closed tonight, unreachable). Report each home checked: name, miles, and why it fits or not, and name the nearest fitting home with its miles."
+    },
+    {
+     "description": "Search by manual",
+     "subagent_type": "by_manual",
+     "prompt": "Find a free home for the night 2027-02-12, near \"Gull House\" (home of booking BR-4471), party of 3. Use find_home with night 2027-02-12, near \"Gull House\", needs [\"sleeps 3\"], then read all six manuals. A home fits only if: sleeps 3; NO steps at all (a guest uses a wheelchair); heating works (not broken); a working car charger for an electric car; and it is not on the coast road (closed tonight, unreachable). Report each of the six homes: name, miles, and why it fits or not, and name the nearest fitting home with its miles."
+    }
+   ],
+   "tokens_in": 260027,
+   "tokens_out": 22496,
+   "cents": 13.47079,
+   "seconds": 25.10487651824951,
+   "session": "4d962366-a6f3-4bbe-a17a-444f5a8d864a",
+   "who": "lead and helpers",
+   "homes": {
+    "BR-4471": "Orchard Lodge"
+   },
+   "wrong": {},
+   "families": 1
+  },
+  {
+   "text": "{\"homes\":[{\"booking\":\"BR-4471\",\"home\":\"Orchard Lodge\",\"miles\":11}]}",
+   "form": {
+    "homes": [
+     {
+      "booking": "BR-4471",
+      "home": "Orchard Lodge",
+      "miles": 11
+     }
+    ]
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Pebble Corner"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 11476,
+   "tokens_out": 751,
+   "cents": 1.64159,
+   "seconds": 9.335360288619995,
+   "session": "57c55be4-a9a7-4ba8-85d1-f675c2c0edec",
+   "who": "one agent",
+   "homes": {
+    "BR-4471": "Orchard Lodge"
+   },
+   "wrong": {},
+   "families": 1
+  },
+  {
+   "text": "{\"homes\":[{\"booking\":\"BR-4471\",\"home\":\"Orchard Lodge\",\"miles\":11}]}",
+   "form": {
+    "homes": [
+     {
+      "booking": "BR-4471",
+      "home": "Orchard Lodge",
+      "miles": 11
+     }
+    ]
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "party of 3"
+      ]
+     }
+    ],
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Pebble Corner"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Holly Hall"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Harbor Loft"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Little Garnet Cabin"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Harbor Loft"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Upper Sycamore Cottage"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Old Nettle Cabin"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Lower Marble Corner"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Upper Sycamore Cottage"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Old Nettle Cabin"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Lower Marble Corner"
+     }
+    ]
+   ],
+   "helpers": [
+    {
+     "description": "Search by distance",
+     "subagent_type": "by_distance",
+     "prompt": "Case: guests of booking BR-4471 (party of 3) cannot reach their home, Gull House in Gullhaven, on the night 2027-02-12 because the coast road is closed (no home on the coast road can be reached). Find the nearest free home near \"Gull House\" for night 2027-02-12. Party size 3 (sleeps 4 not needed, just fits 3). Family needs: son uses a wheelchair, so only a home with NO steps at all fits; they have an electric car, so they need a working charger; heating must not be broken; home must not be on the coast road. Use find_home (near \"Gull House\", night 2027-02-12), read manuals from nearest on until one fits all of this. Report the home name, miles, road, and the manual evidence (steps, charger, heating, faults, house rules) for every home you checked."
+    },
+    {
+     "description": "Search by needs",
+     "subagent_type": "by_needs",
+     "prompt": "Case: guests of booking BR-4471 (party of 3) cannot reach their home, Gull House in Gullhaven, on the night 2027-02-12 because the coast road is closed (no home on the coast road can be reached). Find the nearest free home near \"Gull House\" for night 2027-02-12. Needs: party of 3, son uses a wheelchair (only a home with NO steps at all fits), electric car (working charger needed), heating must not be broken, home must not be on the coast road. Use find_home with needs such as \"no steps\", \"charger\", and the party size, then read the manuals of the homes you get to verify. Report each home's name, miles, road, and manual evidence (steps, charger, heating, faults, house rules), and which is nearest that truly fits."
+    },
+    {
+     "description": "Search by manual",
+     "subagent_type": "by_manual",
+     "prompt": "Case: guests of booking BR-4471 (party of 3) cannot reach their home, Gull House in Gullhaven, on the night 2027-02-12 because the coast road is closed (no home on the coast road can be reached). Find free homes near \"Gull House\" for night 2027-02-12 (use find_home with near \"Gull House\", party size 3). Family needs: son uses a wheelchair (only a home with NO steps at all fits), electric car (working charger needed), heating must not be broken, home must not be on the coast road. Read all six manuals and check steps, faults, heating, car/charger, road. Report for every home: name, miles, road, and whether it fits with evidence; then name the nearest that truly fits."
+    }
+   ],
+   "tokens_in": 276735,
+   "tokens_out": 27131,
+   "cents": 15.7895,
+   "seconds": 31.552380561828613,
+   "session": "46a86b1b-404f-495e-b981-de983818c3f4",
+   "who": "lead and helpers",
+   "homes": {
+    "BR-4471": "Orchard Lodge"
+   },
+   "wrong": {},
+   "families": 1
+  }
+ ]
+}

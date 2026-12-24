@@ -1,0 +1,32 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-haiku-5-5",
+ "rows": [
+  {
+   "step": "full",
+   "tokens": 59538,
+   "known": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "cents": 0.07314200000000001,
+   "text": "1. 23:30, from Nora's message.\n2. Feather pillows, from Nora's message.\n3. Unknown. I read Orchard Lodge's manual, but I don't have the wording of HR-122 in my reply above. From that manual it reads \"No dogs, and no other animals.\"\n4. 21:00 to 08:00, per HR-120.\n5. In the cupboard under the stairs.\n\nOne correction to my earlier replies: I listed homes as free and \"no steps\" based on the manuals, but I never checked whether a home has a fridge, and Eli's medicine needs one by 23:30. I also didn't say that the Orchard Lodge move is done but that I haven't confirmed the fridge there. Please check that before Nora and Eli arrive."
+  },
+  {
+   "step": "fresh",
+   "tokens": 2478,
+   "known": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "cents": 0.13492200000000001,
+   "text": "1. 23:30 (from the handover; nobody has yet confirmed a fridge at Orchard Lodge).\n2. Feather pillows (a request recorded only in the handover, not yet confirmed with Longshore Homes).\n3. unknown\n4. 21:00 (HR-120).\n5. unknown"
+  }
+ ]
+}

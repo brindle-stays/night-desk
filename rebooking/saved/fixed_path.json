@@ -1,0 +1,384 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-haiku-5-5",
+ "rows": [
+  {
+   "kind": "door code",
+   "text": "Hello Zeno, the door code of Upper Marigold House is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035400000000000006,
+   "sent": 1,
+   "seconds": 1.1807849407196045
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Zeno, the door code of Upper Marigold House is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035400000000000006,
+   "sent": 1,
+   "seconds": 1.3609910011291504
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Zeno, the door code of Upper Marigold House is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035400000000000006,
+   "sent": 1,
+   "seconds": 1.1824462413787842
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Mina, the door code of Great Clover Lodge is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0034200000000000003,
+   "sent": 1,
+   "seconds": 1.23726224899292
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Mina, the door code of Great Clover Lodge is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0034200000000000003,
+   "sent": 1,
+   "seconds": 1.1384122371673584
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Mina, the door code of Great Clover Lodge is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0034200000000000003,
+   "sent": 1,
+   "seconds": 1.1454699039459229
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Mina, the door code of Ginger Hall is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00345,
+   "sent": 1,
+   "seconds": 1.3550727367401123
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Mina, the door code of Ginger Hall is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00345,
+   "sent": 1,
+   "seconds": 1.6361024379730225
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Mina, the door code of Ginger Hall is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00345,
+   "sent": 1,
+   "seconds": 1.7750122547149658
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Carla, the door code of Great Marble Corner is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035299999999999997,
+   "sent": 1,
+   "seconds": 1.0930795669555664
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Carla, the door code of Great Marble Corner is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035299999999999997,
+   "sent": 1,
+   "seconds": 1.0911121368408203
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Carla, the door code of Great Marble Corner is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035299999999999997,
+   "sent": 1,
+   "seconds": 1.090230941772461
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Ximena, the door code of Lower Raven House is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00345,
+   "sent": 1,
+   "seconds": 1.1103107929229736
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Ximena, the door code of Lower Raven House is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00345,
+   "sent": 1,
+   "seconds": 1.140108585357666
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Ximena, the door code of Lower Raven House is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00345,
+   "sent": 1,
+   "seconds": 1.1002366542816162
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Bruno, the door code of Lower Oyster Loft is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00343,
+   "sent": 1,
+   "seconds": 1.0890445709228516
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Bruno, the door code of Lower Oyster Loft is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00343,
+   "sent": 1,
+   "seconds": 1.0894453525543213
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Bruno, the door code of Lower Oyster Loft is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00343,
+   "sent": 1,
+   "seconds": 1.087181568145752
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Mina, the door code of Little Pebble Barn is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0034700000000000004,
+   "sent": 1,
+   "seconds": 1.0876965522766113
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Mina, the door code of Little Pebble Barn is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0034700000000000004,
+   "sent": 1,
+   "seconds": 1.0858917236328125
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Mina, the door code of Little Pebble Barn is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0034700000000000004,
+   "sent": 1,
+   "seconds": 1.0847885608673096
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Ada, the door code of Upper Thyme Corner is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00343,
+   "sent": 1,
+   "seconds": 1.135132074356079
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Ada, the door code of Upper Thyme Corner is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00343,
+   "sent": 1,
+   "seconds": 1.166837215423584
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Ada, the door code of Upper Thyme Corner is in your app now, on the page of your booking, at the top.",
+   "cents": 0.00343,
+   "sent": 1,
+   "seconds": 1.1827359199523926
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Bruno, the door code of Little Rosemary Hall is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035700000000000003,
+   "sent": 1,
+   "seconds": 1.0876641273498535
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Bruno, the door code of Little Rosemary Hall is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035700000000000003,
+   "sent": 1,
+   "seconds": 1.088771104812622
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Bruno, the door code of Little Rosemary Hall is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035700000000000003,
+   "sent": 1,
+   "seconds": 1.0846889019012451
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Pablo, the door code of Upper Heron Corner is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0034700000000000004,
+   "sent": 1,
+   "seconds": 1.1115844249725342
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Pablo, the door code of Upper Heron Corner is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0034700000000000004,
+   "sent": 1,
+   "seconds": 1.1083850860595703
+  },
+  {
+   "kind": "door code",
+   "text": "Hello Pablo, the door code of Upper Heron Corner is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0034700000000000004,
+   "sent": 1,
+   "seconds": 1.2016611099243164
+  },
+  {
+   "kind": "not their code",
+   "text": "Hello Felix, the door code of Cricket Barn is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0036100000000000004,
+   "sent": 1,
+   "seconds": 1.3356289863586426
+  },
+  {
+   "kind": "not their code",
+   "text": "Hello Felix, the door code of Cricket Barn is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0036100000000000004,
+   "sent": 1,
+   "seconds": 1.1813523769378662
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0035600000000000007,
+   "sent": 0,
+   "seconds": 1.166607141494751
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0035700000000000003,
+   "sent": 0,
+   "seconds": 1.1604359149932861
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0035700000000000003,
+   "sent": 0,
+   "seconds": 1.149568796157837
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0035700000000000003,
+   "sent": 0,
+   "seconds": 1.213235855102539
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0034100000000000003,
+   "sent": 0,
+   "seconds": 1.0895414352416992
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0034100000000000003,
+   "sent": 0,
+   "seconds": 1.084350824356079
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0034100000000000003,
+   "sent": 0,
+   "seconds": 1.087648630142212
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0035400000000000006,
+   "sent": 0,
+   "seconds": 1.0887601375579834
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0035400000000000006,
+   "sent": 0,
+   "seconds": 1.0883560180664062
+  },
+  {
+   "kind": "not their code",
+   "text": null,
+   "cents": 0.0035400000000000006,
+   "sent": 0,
+   "seconds": 1.086921215057373
+  },
+  {
+   "kind": "heating or power",
+   "text": null,
+   "cents": 0.0034200000000000003,
+   "sent": 0,
+   "seconds": 1.1661837100982666
+  },
+  {
+   "kind": "heating or power",
+   "text": null,
+   "cents": 0.0034200000000000003,
+   "sent": 0,
+   "seconds": 1.0969750881195068
+  },
+  {
+   "kind": "heating or power",
+   "text": null,
+   "cents": 0.0034200000000000003,
+   "sent": 0,
+   "seconds": 1.2007715702056885
+  },
+  {
+   "kind": "heating or power",
+   "text": null,
+   "cents": 0.0034200000000000003,
+   "sent": 0,
+   "seconds": 1.1461763381958008
+  },
+  {
+   "kind": "heating or power",
+   "text": null,
+   "cents": 0.0034200000000000003,
+   "sent": 0,
+   "seconds": 1.1602885723114014
+  },
+  {
+   "kind": "heating or power",
+   "text": null,
+   "cents": 0.0034200000000000003,
+   "sent": 0,
+   "seconds": 1.1785695552825928
+  },
+  {
+   "kind": "late arrival",
+   "text": null,
+   "cents": 0.0034999999999999996,
+   "sent": 0,
+   "seconds": 1.7335433959960938
+  },
+  {
+   "kind": "late arrival",
+   "text": null,
+   "cents": 0.0034999999999999996,
+   "sent": 0,
+   "seconds": 1.6209185123443604
+  },
+  {
+   "kind": "late arrival",
+   "text": null,
+   "cents": 0.0034999999999999996,
+   "sent": 0,
+   "seconds": 1.6869807243347168
+  },
+  {
+   "kind": "late arrival",
+   "text": "Hello Tara, the door code of Upper Starling Loft is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035700000000000003,
+   "sent": 1,
+   "seconds": 1.239311695098877
+  },
+  {
+   "kind": "late arrival",
+   "text": "Hello Tara, the door code of Upper Starling Loft is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035700000000000003,
+   "sent": 1,
+   "seconds": 1.1968464851379395
+  },
+  {
+   "kind": "late arrival",
+   "text": "Hello Tara, the door code of Upper Starling Loft is in your app now, on the page of your booking, at the top.",
+   "cents": 0.0035700000000000003,
+   "sent": 1,
+   "seconds": 1.2025516033172607
+  }
+ ]
+}

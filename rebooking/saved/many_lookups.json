@@ -1,0 +1,87 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-haiku-5-5",
+ "rows": [
+  {
+   "way": "one by one",
+   "calls": 21,
+   "tokens": 83608,
+   "cents": 0.249887,
+   "seconds": 18.292054176330566,
+   "right": true,
+   "text": "I read all 20 manuals. Four homes have no steps at the front door and no known faults: Orchard Lodge, Great Pebble Hall, Little Amber House, and Lower Falcon Hall. Tern House has no steps but has a known heating fault, and the other homes all have steps.\n\nHomes: Orchard Lodge, Great Pebble Hall, Little Amber House, Lower Falcon Hall"
+  },
+  {
+   "way": "one by one",
+   "calls": 21,
+   "tokens": 83088,
+   "cents": 0.24126799999999998,
+   "seconds": 16.39091730117798,
+   "right": true,
+   "text": "I read all 20 manuals. Four homes have no steps at the front door and no known faults: Orchard Lodge, Great Pebble Hall, Little Amber House, and Lower Falcon Hall. Tern House has no steps but a known heating fault.\n\nHomes: Orchard Lodge, Great Pebble Hall, Little Amber House, Lower Falcon Hall"
+  },
+  {
+   "way": "one by one",
+   "calls": 21,
+   "tokens": 83088,
+   "cents": 0.21254749999999997,
+   "seconds": 16.96052646636963,
+   "right": true,
+   "text": "Four homes have no steps and no known fault: Orchard Lodge, Great Pebble Hall, Little Amber House, and Lower Falcon Hall. Tern House has no steps but a broken heating fault, so it is excluded. The other homes all have at least one step at the front door.\n\nHomes: Orchard Lodge, Great Pebble Hall, Little Amber House, Lower Falcon Hall"
+  },
+  {
+   "way": "together",
+   "calls": 2,
+   "tokens": 8251,
+   "cents": 0.1635855,
+   "seconds": 5.073690414428711,
+   "right": true,
+   "text": "Four of the 20 homes have no steps at the front door and no known fault: Orchard Lodge, Great Pebble Hall, Little Amber House, and Lower Falcon Hall. Tern House also has no steps, but its heating is broken, so it's excluded.\n\nHomes: Orchard Lodge, Great Pebble Hall, Little Amber House, Lower Falcon Hall"
+  },
+  {
+   "way": "together",
+   "calls": 2,
+   "tokens": 8255,
+   "cents": 0.1755855,
+   "seconds": 5.97054386138916,
+   "right": true,
+   "text": "Four homes have no steps and no known fault: Orchard Lodge, Great Pebble Hall, Little Amber House, and Lower Falcon Hall. Tern House has no steps but a heating fault, so it is excluded.\n\nHomes: Orchard Lodge, Great Pebble Hall, Little Amber House, Lower Falcon Hall"
+  },
+  {
+   "way": "together",
+   "calls": 2,
+   "tokens": 8229,
+   "cents": 0.1612605,
+   "seconds": 5.052820920944214,
+   "right": true,
+   "text": "Four homes have no steps and no known fault: Orchard Lodge, Great Pebble Hall, Little Amber House, and Lower Falcon Hall. Tern House has no steps but has a known fault (broken heating). The other homes all have steps at the front door.\n\nHomes: Orchard Lodge, Great Pebble Hall, Little Amber House, Lower Falcon Hall"
+  },
+  {
+   "way": "in one program",
+   "calls": 2,
+   "tokens": 14751,
+   "cents": 0.17961800000000003,
+   "seconds": 5.725795030593872,
+   "right": true,
+   "text": "Four of the 20 homes have no steps and no known fault: Orchard Lodge, Great Pebble Hall, Little Amber House and Lower Falcon Hall. Each of the other 16 has either steps at the front door or a listed fault.\n\nHomes: Orchard Lodge, Great Pebble Hall, Little Amber House, Lower Falcon Hall"
+  },
+  {
+   "way": "in one program",
+   "calls": 2,
+   "tokens": 22000,
+   "cents": 0.1754055,
+   "seconds": 6.747431516647339,
+   "right": true,
+   "text": "I read the manual for all 20 homes. Four have no steps at the front door and no known fault:\n\n- **Orchard Lodge**: \"No steps\", known faults: none.\n- **Great Pebble Hall**: \"No steps\", known faults: none.\n- **Little Amber House**: \"No steps\", known faults: none.\n- **Lower Falcon Hall**: \"No steps\", known faults: none.\n\nTern House also has no steps, but its manual reports a known fault (the heating has been broken since Tuesday), so it is excluded.\n\nHomes: Orchard Lodge, Great Pebble Hall, Little Amber House, Lower Falcon Hall"
+  },
+  {
+   "way": "in one program",
+   "calls": 2,
+   "tokens": 14773,
+   "cents": 0.17994300000000002,
+   "seconds": 5.801460027694702,
+   "right": true,
+   "text": "I read all 20 manuals. Four homes have \"No steps\" under Getting in and \"Known faults: none\": Orchard Lodge, Great Pebble Hall, Little Amber House, and Lower Falcon Hall. Tern House also has no steps, but its heating is broken, so it is excluded.\n\nHomes: Orchard Lodge, Great Pebble Hall, Little Amber House, Lower Falcon Hall"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+# When does somebody get woken?
+groups:
+  - name: before
+    rules:
+      # The alarm that Marcus had before: more than 5 % of the calls failed.
+      - alert: OldErrorRate
+        expr: >
+          sum(rate(desk_calls_total{status!="200"}[5m]))
+            / sum(rate(desk_calls_total[5m])) > 0.05
+        labels: {who: wake Marcus}
+
+  # The promise: 99 of 100 answers help. So 1 in 100 may fail: that is the budget.
+  # Pace 1: the budget lasts the month. Pace 14.4: it is gone in two nights.
+  - name: promise
+    rules:
+      - alert: FastFire
+        expr: >
+          sum(rate(desk_answers_total{result!="good"}[1h]))
+            / sum(rate(desk_answers_total[1h])) > 14.4 * 0.01
+          and
+          sum(rate(desk_answers_total{result!="good"}[5m]))
+            / sum(rate(desk_answers_total[5m])) > 14.4 * 0.01
+          and sum(increase(desk_answers_total[1h])) > 20
+        labels: {who: wake Marcus}
+      # A slow leak: nobody is woken, somebody looks at it in the morning.
+      - alert: SlowLeak
+        expr: >
+          sum(increase(desk_answers_total{result!="good"}[3d]))
+            / sum(increase(desk_answers_total[3d])) > 1 * 0.01
+          and
+          sum(increase(desk_answers_total{result!="good"}[9h]))
+            / sum(increase(desk_answers_total[9h])) > 1 * 0.01
+          and sum(increase(desk_answers_total[9h])) > 200
+        labels: {who: write a ticket}

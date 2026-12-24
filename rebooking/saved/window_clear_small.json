@@ -1,0 +1,32 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-haiku-5-5",
+ "rows": [
+  {
+   "step": "full",
+   "tokens": 59538,
+   "known": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "cents": 0.06739200000000001,
+   "text": "1. 23:30, from Nora's message.\n2. Feather pillows, from Nora's message.\n3. Unknown. I have HR-122 from Orchard Lodge's manual, which says \"No dogs, and no other animals,\" but I'm answering from memory here, so I'm not certain of the exact wording.\n4. 21:00, under HR-120.\n5. In the cupboard under the stairs."
+  },
+  {
+   "step": "clear",
+   "tokens": 22374,
+   "known": [
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "cents": 0.031578,
+   "text": "1. 23:30.\n2. Feather pillows.\n3. Unknown. I don't have Orchard Lodge's rule HR-122 in what I've read, and I'm not going to guess at it.\n4. Unknown. I read Orchard Lodge's manual earlier, but its results have been cleared from my context, so I can't give the quiet hours from memory.\n5. Unknown. The same applies: I can't recall where Orchard Lodge's fuse box is from what I've read."
+  }
+ ]
+}

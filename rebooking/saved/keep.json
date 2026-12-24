@@ -1,0 +1,45 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "rows": [
+  {
+   "text": "{\"notes\":[{\"about\":\"BR-6548\",\"page\":false,\"reason\":\"Booking can be looked up\"},{\"about\":\"Orchard Vale drive\",\"page\":true,\"reason\":\"Recurring problem, bookings verifiable, not looked up elsewhere\"},{\"about\":\"Mill Cottage\",\"page\":false,\"reason\":\"Home news goes in manual; tell owner\"},{\"about\":\"BR-5364\",\"page\":false,\"reason\":\"Only a guest's claim, no askable source\"},{\"about\":\"BR-6050\",\"page\":false,\"reason\":\"Health information, and booking is lookup-able\"}]}",
+   "form": {
+    "notes": [
+     {
+      "about": "BR-6548",
+      "page": false,
+      "reason": "Booking can be looked up"
+     },
+     {
+      "about": "Orchard Vale drive",
+      "page": true,
+      "reason": "Recurring problem, bookings verifiable, not looked up elsewhere"
+     },
+     {
+      "about": "Mill Cottage",
+      "page": false,
+      "reason": "Home news goes in manual; tell owner"
+     },
+     {
+      "about": "BR-5364",
+      "page": false,
+      "reason": "Only a guest's claim, no askable source"
+     },
+     {
+      "about": "BR-6050",
+      "page": false,
+      "reason": "Health information, and booking is lookup-able"
+     }
+    ]
+   },
+   "calls": [],
+   "helpers": [],
+   "tokens_in": 2861,
+   "tokens_out": 854,
+   "cents": 0.9953,
+   "seconds": 8.963940143585205,
+   "session": "75f4d0c4-42ab-420a-9b74-fc167ac43d2d"
+  }
+ ]
+}

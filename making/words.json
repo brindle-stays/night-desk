@@ -1,0 +1,30 @@
+{
+  "coast": ["Gullhaven", "Pellmouth", "Saltwick Bay", "Marrow Point", "Cranmere Cove", "Driftmouth"],
+  "inland": ["Orchard Vale", "Stonewick Green", "Fernhollow", "Quarrydale", "Larkmoor", "Hollinbridge", "Millwater", "Kilnford", "Applegarth", "Wetherdown"],
+  "roads": ["valley road", "hill road", "mill lane", "forest road"],
+  "first": ["Amber", "Barley", "Birch", "Bluebell", "Bracken", "Bramble", "Briar", "Cedar", "Chestnut", "Clover", "Copper", "Coral", "Cricket", "Curlew", "Daisy", "Elder", "Falcon", "Foxglove", "Garnet", "Ginger", "Hazel", "Heather", "Heron", "Holly", "Ivory", "Juniper", "Kestrel", "Lantern", "Lavender", "Linden", "Magpie", "Maple", "Marble", "Marigold", "Meadow", "Moss", "Nettle", "Nutmeg", "Oyster", "Pebble", "Pepper", "Plover", "Poppy", "Primrose", "Raven", "Robin", "Rosemary", "Rowan", "Saffron", "Sage", "Sandpiper", "Skylark", "Sorrel", "Sparrow", "Starling", "Sycamore", "Thistle", "Thyme", "Willow", "Wren"],
+  "second": ["House", "Cottage", "Lodge", "Barn", "Loft", "Cabin", "Hall", "Corner"],
+  "before": ["", "Little ", "Old ", "Upper ", "Lower ", "Great "],
+  "owner_first": ["Aldwin", "Birchall", "Corran", "Dunmere", "Eastlake", "Farrow", "Gale", "Harwick", "Innes", "Jarrow", "Kelby", "Lorne", "Marlow", "Norcross", "Oakley", "Penrose", "Quillan", "Rushby", "Selwyn", "Thorley", "Upham", "Varley", "Westry", "Yarrow"],
+  "owner_second": ["Stays", "Holidays", "Homes", "Rentals", "Retreats", "Family", "and Daughters", "and Sons", "Estates", "Cottages", "Getaways", "Lets", "Properties"],
+  "guest_first": ["Ada", "Bruno", "Carla", "Dev", "Edith", "Felix", "Greta", "Hugo", "Ines", "Jonas", "Kira", "Leon", "Mina", "Nils", "Olive", "Pablo", "Quinn", "Rosa", "Stefan", "Tara", "Umar", "Vera", "Wes", "Ximena", "Yara", "Zeno"],
+  "guest_last": ["Abbot", "Barlow", "Castell", "Dorsey", "Ekberg", "Fontane", "Garrick", "Holm", "Ibsen", "Jessop", "Kessler", "Lindqvist", "Moreau", "Naylor", "Osei", "Petrov", "Quist", "Ramires", "Sandoval", "Tindall", "Underhay", "Vance", "Whitlock", "Yilmaz", "Zeller"],
+  "notes": ["", "", "", "", "Arrives by train and taxi.", "Two small children.", "Asked for a quiet home.", "First stay with us.", "Comes every year.", "Celebrates a birthday."],
+  "heating": [
+    "Gas boiler in the hall cupboard. If it stops, hold the red button for five seconds and wait ten minutes.",
+    "Heat pump behind the house. If the panel in the kitchen is dark, switch fuse 4 off and on again and wait fifteen minutes.",
+    "Electric heaters in every room. If one stays cold, press the small reset button on its right side.",
+    "Oil heating in the cellar. If it stops, open the small valve, press the green button once, and wait ten minutes."
+  ],
+  "power": [
+    "The fuse box is behind the kitchen door.",
+    "The fuse box is in the hall, above the coats.",
+    "The fuse box is in the cupboard under the stairs."
+  ],
+  "rules": {
+    "quiet": ["Quiet from 22:00 to 07:00.", "Quiet from 21:00 to 08:00, also outside."],
+    "leave": ["Leave the home by 10:00 on the last day.", "Leave the home by 11:00 on the last day."],
+    "dogs": ["No dogs, and no other animals.", "Up to two dogs are welcome, on the ground floor only."],
+    "guests": ["No parties. Not more people at night than were booked.", "Visitors are welcome until 22:00. Nobody sleeps here who was not booked."]
+  }
+}

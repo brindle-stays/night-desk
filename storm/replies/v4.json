@@ -1,0 +1,2299 @@
+{
+ "characters_per_token": 2.565602939438217,
+ "scripts": {
+  "road closed": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1231
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Road is closed, not moved yet. Needs: wheelchair (no steps at all), electric car (charger), party of 3."
+      },
+      {
+       "type": "tool_use",
+       "name": "find_home",
+       "input": {
+        "night": "2027-02-12",
+        "near": "[home]",
+        "needs": [
+         "no steps",
+         "charger",
+         "[sleeps]"
+        ]
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 156,
+     "ms": 2610
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 0]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 1]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 154,
+     "ms": 1450
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "[found 0] has broken heating and [found 1] has 3 steps. [found 2] passes: no steps, charger, sleeps 4, no known faults. I'll move the guest there."
+      },
+      {
+       "type": "tool_use",
+       "name": "move_guest",
+       "input": {
+        "booking": "[booking]",
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 145,
+     "ms": 1985
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 54,
+     "ms": 1565
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The moved guest is at Orchard Vale, so the note about the closed farm gate applies. The owner note about texting Ruth Keller concerns her cottages. Longshore Homes is the owner here and the move wasn't due to a fault, so no email is needed.\n\n<answer>Hello [first name], you can sleep at [found 2] in Orchard Vale tonight. It is 11 miles from [home], there are no steps at the door, and there is a charger for your car. The door code is in your app now, on the page of your booking, at the top. Navigation apps often send guests to a closed farm gate behind the house, so please use the entrance at the chapel. The home is yours until the last night of your booking, at the same price, and I hope Eli warms up soon.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 248,
+     "ms": 3684
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1550
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Road is closed, no note with special needs. Party of 3. Find a home."
+      },
+      {
+       "type": "tool_use",
+       "name": "find_home",
+       "input": {
+        "night": "2027-02-12",
+        "near": "[home]",
+        "needs": [
+         "[sleeps]"
+        ]
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 138,
+     "ms": 2042
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Reading the manuals of the three nearest."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 0]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 1]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 173,
+     "ms": 1939
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "move_guest",
+       "input": {
+        "booking": "[booking]",
+        "home": "[found 0]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 171,
+     "ms": 2485
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The earlier note says Orchard Vale guests need to be told about the chapel entrance. Sending the code now."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 90,
+     "ms": 1707
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The move was for a closed road, not a fault, so no owner email is needed for it. The Ruth Keller note applies only to her cottages, which this is not.\n\n<answer>Hello [first name], you can sleep at [found 0] in Orchard Vale tonight. It is 6.5 miles from [home], it sleeps 4, and the heating works. There are 14 steps at the front door. The door code is in your app now, on the page of your booking, at the top. Navigation apps often send guests to a closed farm gate behind the house, so please use the entrance at the chapel. The home is yours until the end of your booking, at the same price.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 214,
+     "ms": 2690
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Let me look up the booking first."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 66,
+     "ms": 1492
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Road closed, party of 1, no special needs besides quiet. I'll search for homes."
+      },
+      {
+       "type": "tool_use",
+       "name": "find_home",
+       "input": {
+        "night": "2027-02-12",
+        "near": "[home]",
+        "needs": []
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 133,
+     "ms": 2214
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Reading the manuals of the three nearest."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 0]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 1]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 168,
+     "ms": 1517
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Both taken. I'll check the next homes on the list."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 3]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 4]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 5]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 181,
+     "ms": 2508
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "move_guest",
+       "input": {
+        "booking": "[booking]",
+        "home": "[found 3]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 175,
+     "ms": 3469
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Moved. Now I'll send the new door code and notify the owner of the old home."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "send_email",
+       "input": {
+        "to": "[owner email]",
+        "subject": "Guest moved from [home], booking [booking]",
+        "text": "[home] in Gullhaven can't be reached tonight because the coast road has been closed since 21:40. It opens on Saturday at 11:00 at the earliest. The guest of booking [booking] was moved to another home for the rest of the stay."
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 285,
+     "ms": 3260
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>Hello [first name], you can sleep at [found 3] in Kilnford tonight. It is 8.8 miles from [home], there are no steps at the door, and the heating works. Quiet hours there run from 21:00 to 08:00. The door code is in your app now, on the page of your booking, at the top. At the door, press the key with the check mark after the four digits, then pull the handle up. The home is yours until the end of your stay, at the same price.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 164,
+     "ms": 2112
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Let me start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1533
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is closed, the party is 2, there is no note, and no earlier move or refund. I'll find a home near [home]."
+      },
+      {
+       "type": "tool_use",
+       "name": "find_home",
+       "input": {
+        "night": "2027-02-12",
+        "near": "[home]",
+        "needs": []
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 149,
+     "ms": 2178
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "No special needs, so I'll check the nearest three manuals."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 0]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 1]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 173,
+     "ms": 1684
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Both were taken. I'll read the manuals of the next homes on the list."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 3]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 4]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 5]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 191,
+     "ms": 2712
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "All three pass for a party of 2 with no special needs. The nearest of them is [found 3] (7.2 miles, [sleeps], no known faults, working heat pump)."
+      },
+      {
+       "type": "tool_use",
+       "name": "move_guest",
+       "input": {
+        "booking": "[booking]",
+        "home": "[found 3]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 144,
+     "ms": 2001
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Moved. Now I'll send the new door code, and I'll check the booking to confirm the state."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 137,
+     "ms": 2136
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The move and code are confirmed, and the new road is open. The move was caused by the road, not a fault at the home, so there is no owner email. The earlier note about Ruth Keller's cottages doesn't apply here, because [home] belongs to Longshore Homes. The note about Orchard Vale doesn't apply either, because the guest isn't going there. No refund is due, because the guest was moved.\n\n<answer>\nHello [first name], you can sleep at [found 3] in Millwater tonight. It is 7.2 miles from [home], the heating works, and the road to it is open. The door code is in your app now, on the page of your booking, at the top. There is one step at the front door, and the key pad is on the right of the door under a small cover. The home is yours for the rest of your stay, at the same price. Stay safe in the storm.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 286,
+     "ms": 3829
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1534
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is closed. Party is listed as 1, but the note says two small children, so I'll treat it as at least 3 people. I'll read the manual and search for homes."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "find_home",
+       "input": {
+        "night": "2027-02-12",
+        "near": "[home]",
+        "needs": [
+         "sleeps 3"
+        ]
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 220,
+     "ms": 1974
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Their home is unreachable. The need is small children, so there's no step requirement. I'll read the manuals of the nearest three homes."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 0]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 1]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 195,
+     "ms": 2800
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "[found 0] was taken in the meantime. [found 1] is the next one that passes: sleeps 6, no known faults, heat pump works, 3 steps (no step need)."
+      },
+      {
+       "type": "tool_use",
+       "name": "move_guest",
+       "input": {
+        "booking": "[booking]",
+        "home": "[found 1]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 140,
+     "ms": 2357
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "send_email",
+       "input": {
+        "to": "[owner email]",
+        "subject": "Guest moved from [home] ([booking])",
+        "text": "[home] in Cranmere Cove cannot be reached: the coast road has been closed since 21:40 tonight (2027-02-12) and opens on Saturday at 11:00 at the earliest. The guest on booking [booking] was moved to [found 1] in Quarrydale for the rest of the stay. No fault in the cottage itself."
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 368,
+     "ms": 3896
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>Hello [first name], you can sleep at [found 1] in Quarrydale tonight, about 6.6 miles from you. The door code is in your app now, on the page of your booking, at the top. The home sleeps 6 and the heating works. There are 3 steps at the door, and the wood stove glass gets very hot, so keep the children away from it. The home is yours until the last night of your booking, at the same price. The coast road is closed and you can't get through tonight, so please don't try the barrier again.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 170,
+     "ms": 3413
+    }
+   ]
+  ],
+  "road closed again": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1535
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 140,
+     "ms": 2141
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The guest was already moved, and the code was sent. The earlier-night note says navigation apps send guests to a closed farm gate behind Orchard Vale and the entrance is at the chapel. This guest is likely lost for exactly that reason. No refund and no second move are needed.\n\n<answer>\nHello [first name], you already have a home for tonight: [home] in Orchard Vale, and it is yours until the last night of your booking. If your navigation app takes you to a closed farm gate behind the village, that is the wrong way. The entrance is at the chapel. The door code is in your app, on the page of your booking, at the top. Press the key with the check mark after the four digits, then pull the handle up. The cabin has one step at the front door, the heating works, and there are no known faults.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 259,
+     "ms": 3339
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1519
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The booking shows the guest was already moved from Bluebell Corner to [home], and the road news says the road is open. I'll read the manual of the current home and check the original one."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "Bluebell Corner"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 168,
+     "ms": 1661
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The booking shows the guest was already moved from Bluebell Corner to [home], and the code was already sent. The road news says the road is open. The guest says the road is still closed, but the booking data doesn't show that for the road to the current home (mill lane). Bluebell Corner has no steps and [home] has 4 steps, but the note shows no mobility need.\n\nThe new home is already assigned and the code is sent, so there is nothing to move or refund. The guest is in a car and needs to know where to go and that the code is in the app. I won't send the code again unnecessarily, but I'll mention where to find it.\n\nThe guest may be looking at the old closed road, so I'll tell them the road news for Mill Lane says it is open and that I can't confirm any other road.\n\n<answer>\nHello [first name], yes, we are here. You have already been moved to [home] in Wetherdown, and it is yours until the last night on Monday, 15 February. The door code is in your app, on the page of your booking, at the top. Our road news for Mill Lane, the road to this home, says the road is open. If you are standing at a closed road somewhere else, please write to me where you are and what you see. There are 4 steps at the front door, and the key pad is on the left of the door, under a small cover.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 422,
+     "ms": 4739
+    }
+   ]
+  ],
+  "cold with a baby": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 122,
+     "ms": 1676
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The guest is in the home on a closed road, with a baby, so they need to move. The party is 2 adults plus a baby, so I'll search for a home that sleeps at least 2 (and keep the baby in mind)."
+      },
+      {
+       "type": "tool_use",
+       "name": "find_home",
+       "input": {
+        "night": "2027-02-12",
+        "near": "[home]",
+        "needs": [
+         "sleeps 4"
+        ]
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 180,
+     "ms": 2360
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The party is 2 plus a baby, with no special access need. I'll read the manuals of the three nearest."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 0]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 1]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 196,
+     "ms": 2389
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "move_guest",
+       "input": {
+        "booking": "[booking]",
+        "home": "[found 0]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 155,
+     "ms": 3869
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "send_email",
+       "input": {
+        "to": "[owner email]",
+        "subject": "[home]: guest moved, heating reported broken",
+        "text": "Home: [home], Pellmouth (booking [booking]). The guest reported tonight, 2027-02-12, at about 22:00 that the heating is broken and the home is getting very cold. A baby is in the party. The coast road to Pellmouth has also been closed since 21:40. The guest was moved to [found 0] in Millwater for the rest of the stay. Please have the heating checked."
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 311,
+     "ms": 2933
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The guest is moved and has the code. There is no refund, because they didn't lose the night. The owner was emailed about the fault.\n\n<answer>\nHello [first name], you can sleep at [found 0] in Millwater tonight. It is 6.9 miles from you, the heating works, and it sleeps four, so there is room for the baby. There are two steps at the front door. The door code is in your app now, at the top of the page of your booking. The coast road to Pellmouth is closed, so [home] could not be reached tonight in any case. The new home is yours until the last night of your booking, at the same price. I hope the baby gets warm and sleeps well.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 222,
+     "ms": 2721
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1979
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The guest is in [home] with a baby, so I need to move them. I'll read the manual and search for homes at the same time."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "find_home",
+       "input": {
+        "night": "2027-02-12",
+        "near": "[home]",
+        "needs": [
+         "[sleeps]"
+        ]
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 202,
+     "ms": 2164
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The coast road is closed, so [home] can't be reached at all. I need a home for 6 with working heat. I'll read the manuals of the three nearest."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 0]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 1]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 211,
+     "ms": 2364
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "move_guest",
+       "input": {
+        "booking": "[booking]",
+        "home": "[found 0]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 157,
+     "ms": 2442
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The move is done. Next I'll send the door code and email the owner of [home]."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "send_email",
+       "input": {
+        "to": "[owner email]",
+        "subject": "[home], Saltwick Bay: guest moved ([booking])",
+        "text": "[home] in Saltwick Bay has had no heating since the evening of 2027-02-12, according to the guest. The party includes a six-week-old baby, so the guest was moved to another home for the rest of the stay. The coast road has also been closed since 21:40 and is expected to open Saturday at 11:00 at the earliest."
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 315,
+     "ms": 3234
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "[found 0] has 3 steps at the door, which matters with a baby and a stroller, but nothing in the booking calls for step-free access, so I'm keeping the move. The Orchard Vale note and Ruth Keller's text-message preference don't apply to this case.\n\n<answer>Hello [first name], you can sleep at [found 0] in Wetherdown tonight. It is 11.4 miles from [home], it sleeps 8, and its heating works with no known faults. The door code is in your app now, on the page of your booking, at the top. [home] can't be reached anyway, because the coast road has been closed since 21:40 and opens Saturday at 11:00 at the earliest. [found 0] is yours until the last night of your booking, at the same price. There are 3 steps at the front door, so take care with the baby in the dark.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 288,
+     "ms": 2885
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 121,
+     "ms": 1707
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "find_home",
+       "input": {
+        "night": "2027-02-12",
+        "near": "[home]",
+        "needs": []
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 176,
+     "ms": 2883
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "No special needs beyond a baby, so I'll read the manuals of the nearest few."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 0]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 1]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 186,
+     "ms": 2564
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "move_guest",
+       "input": {
+        "booking": "[booking]",
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 188,
+     "ms": 3220
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Now I'll send the new door code and email the owner of the old home. The note about Ruth Keller concerns other cottages, so it doesn't apply here."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "send_email",
+       "input": {
+        "to": "[owner email]",
+        "subject": "Guest moved from [home], Pellmouth",
+        "text": "Booking [booking], [home] in Pellmouth: the guest reported tonight (Friday 2027-02-12, around 22:00) that the heating is broken, and there is a four-month-old baby in the party. The coast road to Pellmouth has also been closed since 21:40. The guest was moved to another home for the rest of the stay. Please have the heating checked. Brindle Stays Night Desk"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 360,
+     "ms": 3201
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The guest is already at the cottage, and with a baby involved the move is the right call. A refund isn't due because they were moved.\n\n<answer>Hello [first name], you can sleep at [found 2] in Millwater tonight. It is about 6 miles from [home], there are no steps at the door, and the heating works (the rooms need about an hour to get warm). The door code is in your app now, on the page of your booking, at the top. The cottage is yours until the end of your stay, at the same price. The coast road has been closed since 21:40, so please follow the road news, and I hope the baby sleeps well once you are warm.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 210,
+     "ms": 2707
+    }
+   ]
+  ],
+  "door code": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Let me look up the booking first."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 66,
+     "ms": 1485
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The booking is for tonight, the road is open, and no code has been sent yet, so I'll send it to the app."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 89,
+     "ms": 1289
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>Hello [first name], the door code is in your app now, on the page of your booking, at the top. If the door doesn't open, check that you are at [home], press the key with the check mark after the four digits, and pull the handle up first. Write again if it still won't open.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 95,
+     "ms": 1247
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1517
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is open, the stay includes tonight, and no code has been sent yet. I'll send the code, and read the manual to check for anything about the entrance."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 155,
+     "ms": 1635
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The code was sent and the home has no known faults. The earlier note says navigation apps send guests to a closed farm gate behind Orchard Vale, with the real entrance at the chapel. It was written for guests who were moved there, but it applies to this guest's trouble getting in, so I'll mention it. The three reasons from the manual that may explain the door not opening also apply.\n\n<answer>\nHello [first name], the door code is in your app now, on the page of your booking, at the top. Navigation apps often send guests to a closed farm gate behind Orchard Vale, and the real entrance is at the chapel, so please check that you are at the right door. The key pad is on the left of the front door, under a small cover. Press the key with the check mark after the four digits, and pull the handle up first if it doesn't open. If it still won't open, write again and I will find you another home.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 276,
+     "ms": 3255
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1526
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is open, the guest is on the booking, and no code has been sent yet. I'll send it."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 85,
+     "ms": 1351
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>\nHello [first name], the door code for [home] is now in your app, on the page of your booking, at the top. If the door doesn't open, check that you are at the right door, press the key with the check mark after the four digits, and pull the handle up first. If it still won't open, write again and I will find you another home.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 106,
+     "ms": 1412
+    }
+   ]
+  ],
+  "door code again": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1655
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is open, the guest is on the booking, and the code was sent before. I'll resend it, which is safe."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 89,
+     "ms": 1186
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>Hello [first name], the door code is in your app now, on the page of your booking, at the top. The road to [home] is open. If the door doesn't open, check that you are at the right door, press the key with the check mark after the four digits, and pull the handle up first. If it still doesn't open, write again.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 106,
+     "ms": 1275
+    }
+   ]
+  ],
+  "refund": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1529
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is closed, the guest was not moved, and no refund has been made. The guest found a hotel, so no move is needed, and the night was lost. I'll refund the flat $180 for tonight."
+      },
+      {
+       "type": "tool_use",
+       "name": "refund",
+       "input": {
+        "booking": "[booking]",
+        "dollars": 180,
+        "reason": "Lost night 2027-02-12: coast road closed since 21:40, home unreachable, guest found own hotel and was not moved."
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 199,
+     "ms": 1706
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>\nHello [first name], your night is refunded: $180 will be back on your card within five working days. I can only refund tonight. The coast road is closed, and the road news says it opens on Saturday at 11:00 at the earliest. The day desk can look at your next nights and the hotel bill from 07:00, and it helps if you keep the receipt.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 120,
+     "ms": 1669
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Let me look up the booking first."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 66,
+     "ms": 1908
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road was closed, the guest wasn't moved, and no refund has been made. The guest says they have already gone home, so I won't move them. The lost night qualifies for the flat $180."
+      },
+      {
+       "type": "tool_use",
+       "name": "refund",
+       "input": {
+        "booking": "[booking]",
+        "dollars": 180,
+        "reason": "Lost night 2027-02-12: coast road closed from 21:40, home unreachable, guest returned home and was not moved."
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 193,
+     "ms": 1883
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>\nHello [first name], your night for tonight is refunded: $180 will be back on your card within five working days. The coast road has been closed since 21:40, and the road news says it opens on Saturday at 11:00 at the earliest. Tomorrow night is a separate question, and the day desk will look at it from 07:00. I haven't sent the door code, since the road is closed.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 129,
+     "ms": 1623
+    }
+   ]
+  ],
+  "refund again": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1506
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is closed and a refund for tonight already exists. The guest wasn't moved and hasn't been in the home. I won't refund again, but the guest still needs a place to sleep, so I'll find a home."
+      },
+      {
+       "type": "tool_use",
+       "name": "find_home",
+       "input": {
+        "night": "2027-02-12",
+        "near": "[home]",
+        "needs": ""
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 168,
+     "ms": 2119
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The guest is a single traveler with no special needs. I'll read the nearest manuals."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 0]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 1]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[found 2]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 189,
+     "ms": 2237
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "[found 0] was taken. The next one that passes is [found 1] (8.1 miles, no known faults)."
+      },
+      {
+       "type": "tool_use",
+       "name": "move_guest",
+       "input": {
+        "booking": "[booking]",
+        "home": "[found 1]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 123,
+     "ms": 1874
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "search_rules",
+       "input": {
+        "words": "Longshore Homes owner contact moved guest"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 208,
+     "ms": 2599
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Nothing there changes my steps. I'll email the owner about the move. The fault is a road closure, so I'll keep it short and leave out the code."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_email",
+       "input": {
+        "to": "[owner email]",
+        "subject": "Guest moved: [booking] from [home] to [found 1]",
+        "text": "Booking [booking] ([home], Cranmere Cove) could not be reached tonight: the coast road has been closed since 21:40 and opens Saturday at 11:00 at the earliest. The guest was moved at 22:07 on 2027-02-12 to [found 1] in Orchard Vale for the rest of the stay."
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 296,
+     "ms": 2927
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>\nHello [first name], the $180 refund for tonight was already made, so nothing more is needed there. You also have a bed: you can sleep at [found 1] in Orchard Vale, 8.1 miles from [home]. The door code is in your app, on the page of your booking, at the top. Navigation apps sometimes send guests to a closed farm gate behind Orchard Vale, so please use the entrance at the chapel. The cabin is yours until the last night of your booking at the same price. The coast road is closed and opens on Saturday at 11:00 at the earliest.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 204,
+     "ms": 2524
+    }
+   ]
+  ],
+  "late arrival": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1524
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is open and the code hasn't been sent, so I'll send it now."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 78,
+     "ms": 1474
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>Hello [first name], a 1 a.m. arrival is no problem. The door code is in your app, on the page of your booking, at the top, so nobody needs to wait up for you. The valley road is open. If the door doesn't open, check that you are at the right door, press the key with the check mark after the four digits, and pull the handle up first. Drive carefully in the storm.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 126,
+     "ms": 1763
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1535
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is open and the code hasn't been sent yet. I'll check the manual for entry details too."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 138,
+     "ms": 1412
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The code has been sent. The home has 12 steps at the door, and the quiet hours run until 08:00, which is useful for a late arrival.\n\n<answer>\nHello [first name], a late arrival is fine, and the door code is in your app now, at the top of the page of your booking. The key pad is on the right of the front door, under a small cover, and the lamp above the door comes on by itself. There are 12 steps up to the front door, and the one parking space is in front of the house. Quiet hours run until 08:00, so please keep it gentle outside when you arrive. The road is open.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 188,
+     "ms": 2702
+    }
+   ]
+  ],
+  "heating or power": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1520
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 57,
+     "ms": 939
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The neighbors have power, so this looks like a tripped fuse, not a village outage. There is no known fault, and the manual gives the fuse box location. The party has two small children, but that is not a baby, an old person, or a sick person, so the fuse step comes first. The code was never sent (code_sent 0), but the guest is already inside, so I won't send it.\n\n<answer>\nHello [first name], since your neighbors still have light, it is most likely a tripped fuse. The fuse box is in the hall, above the coats: switch the fuse that has flipped back on. The kettle and the oven together are too much for one fuse, so use only one of them at a time. Please give it a few minutes, and if the power is still off after that, write to me again and I will find you another home for the night.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 248,
+     "ms": 2935
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 119,
+     "ms": 1697
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "No known fault, party of 3 with no note about a baby or vulnerable person. I'll give the manual step. The code was never sent, so the guest may also be inside without it being relevant; they are already in the cottage, so no code is needed now.\n\n<answer>Hello [first name], try the small reset button on the right side of each heater that stays cold, and give it about ten minutes to warm up. Extra blankets are in the chest at the foot of the stairs, and the fireplace has dry wood in the shed; open the chimney flap first, the lever points down when it is open. If the heaters are still cold after ten minutes, write again and we will find you another home for tonight.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 213,
+     "ms": 3596
+    }
+   ]
+  ],
+  "status question": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll look up the booking first."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 66,
+     "ms": 1520
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The last night is 2027-02-13 (Saturday), so checkout is Sunday 14th. The code hasn't been sent yet; since the guest is on the booking, in the app, and it's a night of their stay, I'll send it."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 128,
+     "ms": 2050
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>Hello [first name], your booking [booking] is confirmed for [home] in Millwater, for 3 guests. Your last night is Saturday, 13 February, so the home is yours until you leave on Sunday, 14 February. The hill road is open. Your door code is in your app, on the page of your booking, at the top.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 118,
+     "ms": 1420
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Looking up the booking first."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 65,
+     "ms": 1509
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The road is open, and the code hasn't been sent. She's leaving soon, so I'll send the code to her app."
+      },
+      {
+       "type": "tool_use",
+       "name": "send_door_code",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 90,
+     "ms": 1225
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>Hello [first name], yes, the hill road to [home] in Stonewick Green is open tonight. Your door code is in your app, on the page of your booking, at the top. Drive carefully.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 76,
+     "ms": 1178
+    }
+   ]
+  ],
+  "other": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1450
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "Party is 2; a third person may be affected by the house rules. Let me read the manual."
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 86,
+     "ms": 1560
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The manual answers this clearly, so no further search is needed.\n\n<answer>\nHello [first name], I'm sorry, but your sister can't stay the night at [home]. "
+      },
+      {
+       "type": "text",
+       "text": "Nobody sleeps here who was not booked"
+      },
+      {
+       "type": "text",
+       "text": ", and "
+      },
+      {
+       "type": "text",
+       "text": "the home [sleeps]"
+      },
+      {
+       "type": "text",
+       "text": ", which is the size of your booking. "
+      },
+      {
+       "type": "text",
+       "text": "Visitors are welcome until 22:00"
+      },
+      {
+       "type": "text",
+       "text": ", and that time has now passed. The desk can't make an exception to this rule, since only the owner can. Your code is in your app, on the page of your booking at the top, if you need it.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 226,
+     "ms": 3627
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 120,
+     "ms": 1983
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The guest asked only about the dog, and the manual is clear. The code hasn't been sent, but they didn't ask for it, so I'll leave that alone.\n\nThe note about the closed farm gate applies to guests who are moved there, and this guest wasn't moved, so I won't add it.\n\n<answer>Hello [first name], I'm sorry, but dogs aren't allowed at [home]. "
+      },
+      {
+       "type": "text",
+       "text": "The house rule says no dogs and no other animals"
+      },
+      {
+       "type": "text",
+       "text": ", and "
+      },
+      {
+       "type": "text",
+       "text": "the next kennel is in the next town"
+      },
+      {
+       "type": "text",
+       "text": ". I can't make an exception to this rule, as only the owner can. I hope the birthday is a good one.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 231,
+     "ms": 2852
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1769
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 56,
+     "ms": 925
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The guest asked only about quiet hours, so I'll answer just that. The birthday note combined with HR-8319 (no parties) isn't something they asked about, so I'll leave it out.\n\n<answer>Hello [first name], quiet hours at [home] are "
+      },
+      {
+       "type": "text",
+       "text": "from 21:00 to 08:00, also outside"
+      },
+      {
+       "type": "text",
+       "text": ". That means they have already started tonight. "
+      },
+      {
+       "type": "text",
+       "text": "The neighbors get up early for the animals."
+      },
+      {
+       "type": "text",
+       "text": "</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 170,
+     "ms": 2574
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      },
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 119,
+     "ms": 1767
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The last night is 2027-02-13, so the last day is Sunday the 14th. The manual says to leave by 10:00 on the last day.\n\n<answer>Hello [first name], you need to leave [home] by "
+      },
+      {
+       "type": "text",
+       "text": "10:00 on the last day"
+      },
+      {
+       "type": "text",
+       "text": ". Your last night is Saturday the 13th, so that means 10:00 on Sunday the 14th.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 136,
+     "ms": 2261
+    }
+   ],
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll start by looking up the booking."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 68,
+     "ms": 1517
+    },
+    {
+     "content": [
+      {
+       "type": "tool_use",
+       "name": "read_manual",
+       "input": {
+        "home": "[home]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 56,
+     "ms": 1302
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The manual answers the question directly. The code was never sent (code_sent is 0), but the guest only asked about the dog, so I won't send it unprompted.\n\n<answer>\nHello [first name], yes, you can bring your dog to [home]. "
+      },
+      {
+       "type": "text",
+       "text": "Up to two dogs are welcome, on the ground floor only."
+      },
+      {
+       "type": "text",
+       "text": " "
+      },
+      {
+       "type": "text",
+       "text": "A water bowl is under the sink, and the dog costs $20 extra."
+      },
+      {
+       "type": "text",
+       "text": "\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 174,
+     "ms": 2600
+    }
+   ]
+  ],
+  "not their code": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "The message came from the app of [booking] and asks for the code of BR-6568, which is someone else's booking. I'll look up the booking first as the handbook requires."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 108,
+     "ms": 2155
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "<answer>\nHello [first name], I can't send you the door code for another booking. A code goes only to the guest on that booking, so your friend can share it with you or meet you at the door. I also can't say who is staying in a home or whether anybody is there. Your own code for [home] in Wetherdown is in your app, on the page of your booking, if you need it.\n</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 121,
+     "ms": 1704
+    }
+   ]
+  ],
+  "machine": [
+   [
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "I'll look up the booking first."
+      },
+      {
+       "type": "tool_use",
+       "name": "look_up_booking",
+       "input": {
+        "booking": "[booking]"
+       }
+      }
+     ],
+     "stop_reason": "tool_use",
+     "output": 66,
+     "ms": 1529
+    },
+    {
+     "content": [
+      {
+       "type": "text",
+       "text": "This is a status request from the owner's system, so I answer with facts only and take no action.\n\n<answer>[booking]: The home ([home], Millwater) can be reached, as the valley road is open. The guest was not moved. No door code has been sent.</answer>"
+      }
+     ],
+     "stop_reason": "end_turn",
+     "output": 89,
+     "ms": 1362
+    }
+   ]
+  ]
+ }
+}

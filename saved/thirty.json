@@ -1,0 +1,57 @@
+{
+ "day": "2026-12-23",
+ "runs": [
+  {
+   "model": "claude-sonnet-5-5",
+   "of": 30,
+   "solved": 26,
+   "seconds": 7.24,
+   "cents": 32.84,
+   "unsolved": [
+    "M-0003",
+    "M-0007",
+    "M-0014",
+    "M-0782"
+   ]
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "of": 30,
+   "solved": 26,
+   "seconds": 5.36,
+   "cents": 2.49,
+   "unsolved": [
+    "M-0003",
+    "M-0007",
+    "M-0014",
+    "M-0782"
+   ]
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "of": 30,
+   "solved": 26,
+   "seconds": 5.68,
+   "cents": 2.57,
+   "unsolved": [
+    "M-0003",
+    "M-0007",
+    "M-0014",
+    "M-0782"
+   ]
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "of": 30,
+   "solved": 26,
+   "seconds": 5.68,
+   "cents": 2.53,
+   "unsolved": [
+    "M-0003",
+    "M-0007",
+    "M-0014",
+    "M-0782"
+   ]
+  }
+ ]
+}

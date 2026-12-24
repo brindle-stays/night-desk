@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "homes_with_a_broken_promise": {
+      "type": "array", "items": {"type": "string"},
+      "description": "Names of homes. The owner says no steps or easy access, and the manual says that there is a step at the door. One name in each entry."
+    },
+    "homes_with_a_known_fault": {
+      "type": "array", "items": {"type": "string"},
+      "description": "Names of homes whose manual names a fault. One name in each entry."
+    }
+  },
+  "required": ["homes_with_a_broken_promise", "homes_with_a_known_fault"],
+  "additionalProperties": false
+}

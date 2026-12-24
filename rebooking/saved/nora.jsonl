@@ -1,0 +1,15 @@
+{"second": 1798056417, "what": "message", "booking": "BR-4471", "text": "Where can we sleep tonight?"}
+{"second": 1798056418, "what": "session", "session": "c1986e66-0c2d-4da2-ae94-99d683698350"}
+{"second": 1798056425, "what": "started", "step": "move_guest"}
+{"second": 1798056425, "what": "done", "step": "move_guest", "result": "{\"moved\": \"BR-4471\", \"to\": \"Orchard Lodge\"}"}
+{"second": 1798056426, "what": "started", "step": "refund"}
+{"second": 1798056427, "what": "done", "step": "refund", "result": "{\"paid\": 180, \"booking\": \"BR-4471\"}"}
+{"second": 1798056428, "what": "started", "step": "send_door_code"}
+{"second": 1798056428, "what": "done", "step": "send_door_code", "result": "{\"code_is_in_the_app_of\": \"BR-4471\"}"}
+{"second": 1798056430, "what": "answer", "text": "Dear Nora, you, Eli and your family will sleep tonight at Orchard Lodge in Orchard Vale. It has no steps, electric heaters in every room and a charger for your car. Your door code is in the app. We've refunded $180 for tonight to your card.", "cents": 2.2}
+{"second": 1798057351, "what": "asked", "question": "Pay $60 to Nora Blake?"}
+{"second": 1798057352, "what": "waiting", "session": "740d73f9-4685-4d9a-9293-7e9ea6b45ab8", "cents": 0.7}
+{"second": 1798057352, "what": "person", "by": "Dana Okafor", "answer": "yes"}
+{"second": 1798057352, "what": "morning", "at": "07:12"}
+{"second": 1798057353, "what": "done", "step": "refund", "result": {"paid": 60, "booking": "BR-4471"}}
+{"second": 1798057355, "what": "answer", "text": "Hi Nora, I've refunded the $60 fast-charger cost to your card. I hope you and Eli are settled in at Orchard Lodge.", "cents": 0.8}

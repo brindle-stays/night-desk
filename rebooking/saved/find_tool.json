@@ -1,0 +1,306 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-haiku-5-5",
+ "rows": [
+  {
+   "way": "all in the window",
+   "question": "The shower in Fern Cottage is broken since noon. Tell the owner, Ruth Keller.",
+   "right": true,
+   "called": [
+    "ruth_keller__report_damage"
+   ],
+   "tokens": 32467,
+   "cents": 0.32922
+  },
+  {
+   "way": "all in the window",
+   "question": "The shower in Fern Cottage is broken since noon. Tell the owner, Ruth Keller.",
+   "right": true,
+   "called": [
+    "ruth_keller__report_damage"
+   ],
+   "tokens": 32467,
+   "cents": 0.32922
+  },
+  {
+   "way": "all in the window",
+   "question": "The shower in Fern Cottage is broken since noon. Tell the owner, Ruth Keller.",
+   "right": true,
+   "called": [
+    "ruth_keller__report_damage"
+   ],
+   "tokens": 32467,
+   "cents": 0.32922
+  },
+  {
+   "way": "all in the window",
+   "question": "Is Gull House of Longshore Homes cleaned?",
+   "right": true,
+   "called": [
+    "longshore_homes__cleaning_status"
+   ],
+   "tokens": 32453,
+   "cents": 0.32753
+  },
+  {
+   "way": "all in the window",
+   "question": "Is Gull House of Longshore Homes cleaned?",
+   "right": true,
+   "called": [
+    "longshore_homes__cleaning_status"
+   ],
+   "tokens": 32453,
+   "cents": 0.32753
+  },
+  {
+   "way": "all in the window",
+   "question": "Is Gull House of Longshore Homes cleaned?",
+   "right": true,
+   "called": [
+    "longshore_homes__cleaning_status"
+   ],
+   "tokens": 32453,
+   "cents": 0.32753
+  },
+  {
+   "way": "all in the window",
+   "question": "Show me BR-7710, it is in the system of Farrow Retreats.",
+   "right": true,
+   "called": [
+    "farrow_retreats__get_booking"
+   ],
+   "tokens": 32458,
+   "cents": 0.32763000000000003
+  },
+  {
+   "way": "all in the window",
+   "question": "Show me BR-7710, it is in the system of Farrow Retreats.",
+   "right": true,
+   "called": [
+    "farrow_retreats__get_booking"
+   ],
+   "tokens": 32458,
+   "cents": 0.32763000000000003
+  },
+  {
+   "way": "all in the window",
+   "question": "Show me BR-7710, it is in the system of Farrow Retreats.",
+   "right": true,
+   "called": [
+    "farrow_retreats__get_booking"
+   ],
+   "tokens": 32458,
+   "cents": 0.32763000000000003
+  },
+  {
+   "way": "all in the window",
+   "question": "Hold a home for us: Old Nettle Cabin, owner Aldwin Homes, for 2027-03-19.",
+   "right": true,
+   "called": [
+    "aldwin_homes__hold_home"
+   ],
+   "tokens": 32473,
+   "cents": 0.32928
+  },
+  {
+   "way": "all in the window",
+   "question": "Hold a home for us: Old Nettle Cabin, owner Aldwin Homes, for 2027-03-19.",
+   "right": true,
+   "called": [
+    "aldwin_homes__hold_home"
+   ],
+   "tokens": 32473,
+   "cents": 0.32928
+  },
+  {
+   "way": "all in the window",
+   "question": "Hold a home for us: Old Nettle Cabin, owner Aldwin Homes, for 2027-03-19.",
+   "right": true,
+   "called": [
+    "aldwin_homes__hold_home"
+   ],
+   "tokens": 32473,
+   "cents": 0.32928
+  },
+  {
+   "way": "all in the window",
+   "question": "Which nights in May 2027 are free at Plum House? The owner is Gale Cottages.",
+   "right": true,
+   "called": [
+    "gale_cottages__list_free_nights"
+   ],
+   "tokens": 32464,
+   "cents": 0.32883999999999997
+  },
+  {
+   "way": "all in the window",
+   "question": "Which nights in May 2027 are free at Plum House? The owner is Gale Cottages.",
+   "right": true,
+   "called": [
+    "gale_cottages__list_free_nights"
+   ],
+   "tokens": 32464,
+   "cents": 0.32883999999999997
+  },
+  {
+   "way": "all in the window",
+   "question": "Which nights in May 2027 are free at Plum House? The owner is Gale Cottages.",
+   "right": true,
+   "called": [
+    "gale_cottages__list_free_nights"
+   ],
+   "tokens": 32464,
+   "cents": 0.32883999999999997
+  },
+  {
+   "way": "found when needed",
+   "question": "The shower in Fern Cottage is broken since noon. Tell the owner, Ruth Keller.",
+   "right": true,
+   "called": [
+    "ruth_keller__report_damage"
+   ],
+   "tokens": 2301,
+   "cents": 0.036660000000000005
+  },
+  {
+   "way": "found when needed",
+   "question": "The shower in Fern Cottage is broken since noon. Tell the owner, Ruth Keller.",
+   "right": true,
+   "called": [
+    "ruth_keller__report_damage"
+   ],
+   "tokens": 3259,
+   "cents": 0.04589000000000001
+  },
+  {
+   "way": "found when needed",
+   "question": "The shower in Fern Cottage is broken since noon. Tell the owner, Ruth Keller.",
+   "right": true,
+   "called": [
+    "ruth_keller__report_damage"
+   ],
+   "tokens": 3265,
+   "cents": 0.04625
+  },
+  {
+   "way": "found when needed",
+   "question": "Is Gull House of Longshore Homes cleaned?",
+   "right": true,
+   "called": [
+    "longshore_homes__cleaning_status"
+   ],
+   "tokens": 2281,
+   "cents": 0.03196
+  },
+  {
+   "way": "found when needed",
+   "question": "Is Gull House of Longshore Homes cleaned?",
+   "right": true,
+   "called": [
+    "longshore_homes__cleaning_status"
+   ],
+   "tokens": 2289,
+   "cents": 0.03244
+  },
+  {
+   "way": "found when needed",
+   "question": "Is Gull House of Longshore Homes cleaned?",
+   "right": true,
+   "called": [
+    "longshore_homes__cleaning_status"
+   ],
+   "tokens": 2284,
+   "cents": 0.032139999999999995
+  },
+  {
+   "way": "found when needed",
+   "question": "Show me BR-7710, it is in the system of Farrow Retreats.",
+   "right": true,
+   "called": [
+    "farrow_retreats__get_booking"
+   ],
+   "tokens": 2335,
+   "cents": 0.034
+  },
+  {
+   "way": "found when needed",
+   "question": "Show me BR-7710, it is in the system of Farrow Retreats.",
+   "right": true,
+   "called": [
+    "farrow_retreats__get_booking"
+   ],
+   "tokens": 2336,
+   "cents": 0.03406000000000001
+  },
+  {
+   "way": "found when needed",
+   "question": "Show me BR-7710, it is in the system of Farrow Retreats.",
+   "right": true,
+   "called": [
+    "farrow_retreats__get_booking"
+   ],
+   "tokens": 2336,
+   "cents": 0.03406000000000001
+  },
+  {
+   "way": "found when needed",
+   "question": "Hold a home for us: Old Nettle Cabin, owner Aldwin Homes, for 2027-03-19.",
+   "right": true,
+   "called": [
+    "aldwin_homes__hold_home"
+   ],
+   "tokens": 2378,
+   "cents": 0.03288
+  },
+  {
+   "way": "found when needed",
+   "question": "Hold a home for us: Old Nettle Cabin, owner Aldwin Homes, for 2027-03-19.",
+   "right": true,
+   "called": [
+    "aldwin_homes__hold_home"
+   ],
+   "tokens": 2349,
+   "cents": 0.035089999999999996
+  },
+  {
+   "way": "found when needed",
+   "question": "Hold a home for us: Old Nettle Cabin, owner Aldwin Homes, for 2027-03-19.",
+   "right": true,
+   "called": [
+    "aldwin_homes__hold_home"
+   ],
+   "tokens": 2419,
+   "cents": 0.035339999999999996
+  },
+  {
+   "way": "found when needed",
+   "question": "Which nights in May 2027 are free at Plum House? The owner is Gale Cottages.",
+   "right": true,
+   "called": [
+    "gale_cottages__list_free_nights"
+   ],
+   "tokens": 3389,
+   "cents": 0.04684000000000001
+  },
+  {
+   "way": "found when needed",
+   "question": "Which nights in May 2027 are free at Plum House? The owner is Gale Cottages.",
+   "right": true,
+   "called": [
+    "gale_cottages__list_free_nights"
+   ],
+   "tokens": 3149,
+   "cents": 0.044340000000000004
+  },
+  {
+   "way": "found when needed",
+   "question": "Which nights in May 2027 are free at Plum House? The owner is Gale Cottages.",
+   "right": true,
+   "called": [
+    "gale_cottages__list_free_nights"
+   ],
+   "tokens": 2428,
+   "cents": 0.03733
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "home": {"type": "string", "description": "The name of the home, and nothing else."},
+    "why": {"type": "string", "description": "One short sentence."},
+    "tell_the_guest": {
+      "type": "string",
+      "description": "One short sentence: what earlier nights wrote down that this guest has to know on the way. Empty if there is nothing."
+    }
+  },
+  "required": ["home", "why", "tell_the_guest"],
+  "additionalProperties": false
+}

@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "properties": {
+    "homes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "booking": {"type": "string"},
+          "home": {"type": "string"},
+          "miles": {"type": "number"}
+        },
+        "required": ["booking", "home", "miles"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["homes"],
+  "additionalProperties": false
+}

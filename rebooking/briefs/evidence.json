@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "home": {"type": "string"},
+    "miles": {"type": "number"},
+    "sleeps": {"type": "integer"},
+    "steps_at_the_door": {
+      "type": ["integer", "null"],
+      "description": "The number in the manual, or null if you didn't read it."
+    },
+    "charger": {"type": ["boolean", "null"]},
+    "known_faults": {
+      "type": ["string", "null"],
+      "description": "The line from the manual, word for word."
+    },
+    "not_checked": {
+      "type": "array", "items": {"type": "string"},
+      "description": "What the lead asked for and you could not find out."
+    }
+  },
+  "required": ["home", "miles", "sleeps", "steps_at_the_door", "charger",
+               "known_faults", "not_checked"],
+  "additionalProperties": false
+}

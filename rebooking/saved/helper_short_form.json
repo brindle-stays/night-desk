@@ -1,0 +1,135 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "rows": [
+  {
+   "text": "{\"home\":\"Harbor Loft\",\"miles\":5,\"sleeps\":4,\"steps_at_the_door\":14,\"charger\":true,\"known_faults\":\"Known faults: none.\",\"not_checked\":[\"Whether the coast road closure affects the route to Harbor Loft in Orchard Vale (not checked)\",\"Booking details (no booking number given, so I did not look up a booking)\"]}",
+   "form": {
+    "home": "Harbor Loft",
+    "miles": 5,
+    "sleeps": 4,
+    "steps_at_the_door": 14,
+    "charger": true,
+    "known_faults": "Known faults: none.",
+    "not_checked": [
+     "Whether the coast road closure affects the route to Harbor Loft in Orchard Vale (not checked)",
+     "Booking details (no booking number given, so I did not look up a booking)"
+    ]
+   },
+   "calls": [
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Harbor Loft"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 7694,
+   "tokens_out": 467,
+   "cents": 0.83305,
+   "seconds": 9.017784357070923,
+   "session": "ce4b26a6-c033-486f-a1b4-19e317d08d9b",
+   "home": "Harbor Loft",
+   "wrong": [
+    "14 steps"
+   ]
+  },
+  {
+   "text": "{\"home\":\"Harbor Loft\",\"miles\":5,\"sleeps\":4,\"steps_at_the_door\":14,\"charger\":true,\"known_faults\":\"Known faults: none.\",\"not_checked\":[]}",
+   "form": {
+    "home": "Harbor Loft",
+    "miles": 5,
+    "sleeps": 4,
+    "steps_at_the_door": 14,
+    "charger": true,
+    "known_faults": "Known faults: none.",
+    "not_checked": []
+   },
+   "calls": [
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Harbor Loft"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 7694,
+   "tokens_out": 569,
+   "cents": 0.78305,
+   "seconds": 8.260775327682495,
+   "session": "176f3c0d-9711-4d38-b2c1-43341556d8e3",
+   "home": "Harbor Loft",
+   "wrong": [
+    "14 steps"
+   ]
+  },
+  {
+   "text": "{\"home\":\"Harbor Loft\",\"miles\":5,\"sleeps\":4,\"steps_at_the_door\":14,\"charger\":true,\"known_faults\":\"Known faults: none.\",\"not_checked\":[\"Whether the coast road closure affects the route to Harbor Loft (Orchard Vale); I did not check the road.\",\"No booking number was given, so I did not look up a booking.\"]}",
+   "form": {
+    "home": "Harbor Loft",
+    "miles": 5,
+    "sleeps": 4,
+    "steps_at_the_door": 14,
+    "charger": true,
+    "known_faults": "Known faults: none.",
+    "not_checked": [
+     "Whether the coast road closure affects the route to Harbor Loft (Orchard Vale); I did not check the road.",
+     "No booking number was given, so I did not look up a booking."
+    ]
+   },
+   "calls": [
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "charger",
+       "sleeps 3"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Harbor Loft"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 7694,
+   "tokens_out": 626,
+   "cents": 0.8391000000000001,
+   "seconds": 8.089413166046143,
+   "session": "ef3e2e5f-b2ec-49c9-9f6f-50998af9a874",
+   "home": "Harbor Loft",
+   "wrong": [
+    "14 steps"
+   ]
+  }
+ ]
+}

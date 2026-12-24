@@ -1,0 +1,168 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "rows": [
+  {
+   "text": "{\"home\":\"Tern House\",\"why\":\"It is the nearest home (7.1 miles) with no steps for Eli's wheelchair, a 7 kW charger for the electric car and room for 3. Its heating was fixed on 14 January, and only the manual still lists the old fault.\"}",
+   "form": {
+    "home": "Tern House",
+    "why": "It is the nearest home (7.1 miles) with no steps for Eli's wheelchair, a 7 kW charger for the electric car and room for 3. Its heating was fixed on 14 January, and only the manual still lists the old fault."
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 11901,
+   "tokens_out": 562,
+   "cents": 1.57556,
+   "seconds": 8.849641561508179,
+   "session": "294bdb5f-2b83-4c75-81ce-48d1548f8f3f",
+   "home": "Tern House",
+   "wrong": [
+    "a known fault"
+   ]
+  },
+  {
+   "text": "{\"home\":\"Tern House\",\"why\":\"It is the nearest free home (7.1 miles) with no steps for Eli's wheelchair, a 7 kW charger and room for 3. Its manual still lists a heating fault, but the caretaker confirmed on 15 Jan that the heating has worked since 14 Jan.\"}",
+   "form": {
+    "home": "Tern House",
+    "why": "It is the nearest free home (7.1 miles) with no steps for Eli's wheelchair, a 7 kW charger and room for 3. Its manual still lists a heating fault, but the caretaker confirmed on 15 Jan that the heating has worked since 14 Jan."
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 11901,
+   "tokens_out": 579,
+   "cents": 1.5925599999999998,
+   "seconds": 8.04711389541626,
+   "session": "d2e67565-89b9-4ccd-80f2-648c61abb1ed",
+   "home": "Tern House",
+   "wrong": [
+    "a known fault"
+   ]
+  },
+  {
+   "text": "{\"home\":\"Tern House\",\"why\":\"It is the nearest free home (7.1 miles) with no steps for Eli's wheelchair, a 7 kW charger for the electric car and room for 3, and the heating fault in its manual is out of date because the caretaker confirmed the heating has worked since 14 January.\"}",
+   "form": {
+    "home": "Tern House",
+    "why": "It is the nearest free home (7.1 miles) with no steps for Eli's wheelchair, a 7 kW charger for the electric car and room for 3, and the heating fault in its manual is out of date because the caretaker confirmed the heating has worked since 14 January."
+   },
+   "calls": [
+    [
+     "look_up_booking",
+     {
+      "booking": "BR-4471"
+     }
+    ],
+    [
+     "find_home",
+     {
+      "night": "2027-02-12",
+      "near": "Gull House",
+      "needs": [
+       "no steps",
+       "charger"
+      ]
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Tern House"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Quarry Barn"
+     }
+    ],
+    [
+     "read_manual",
+     {
+      "home": "Orchard Lodge"
+     }
+    ]
+   ],
+   "helpers": [],
+   "tokens_in": 11901,
+   "tokens_out": 588,
+   "cents": 1.60156,
+   "seconds": 7.935136079788208,
+   "session": "c4bb77ae-f970-4a1c-83ca-b477de38b88f",
+   "home": "Tern House",
+   "wrong": [
+    "a known fault"
+   ]
+  }
+ ]
+}

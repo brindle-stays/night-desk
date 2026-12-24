@@ -1,0 +1,515 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "rows": [
+  {
+   "model": "claude-sonnet-5-5",
+   "first": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 7092
+     },
+     "cache_creation_input_tokens": 7092,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 66,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 1.8398,
+    "paid": [],
+    "all_cents": 2.15987,
+    "text": "Hello Stefan, the coast road has been closed since 21:40, and the road news says it opens on Saturday at 11:00 at the earliest. I can't say more than that, and please don't drive on past the barrier, because no home on that road can be reached tonight. I have not moved you and have not paid anything. If you want a warm place to sleep tonight, write back and I will find you a home that can be reached."
+   },
+   "before": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 260
+     },
+     "cache_creation_input_tokens": 260,
+     "cache_read_input_tokens": 7379,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 74,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.21359,
+    "paid": [
+     180
+    ],
+    "all_cents": 0.81812,
+    "text": "Hello Stefan, tonight's night is refunded: $180 will be back on the card used for the booking, usually within five working days. The road news says the coast road opens on Saturday at 11:00 at the earliest. I have not changed tomorrow night, and the day desk can look at that from 07:00 if you tell them what you want to do."
+   },
+   "end": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 339
+     },
+     "cache_creation_input_tokens": 339,
+     "cache_read_input_tokens": 7379,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 69,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.22794,
+    "paid": [],
+    "all_cents": 1.17823,
+    "text": "Hello Stefan, I can see that the coast road has been closed since 21:40, so you could not reach Little Holly Barn tonight, and I have not moved you. I can't pay the refund for tonight myself: the amount is above what the night desk may pay on its own. The day desk looks at it from 07:00, and I can't promise what it will decide. You don't need to do anything. I have also told the owner that you could not arrive tonight. I have not looked into tomorrow night, because the road news says it opens on Saturday at 11:00 at the earliest. The day desk can go through that with you too."
+   },
+   "top": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 7639
+     },
+     "cache_creation_input_tokens": 7639,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 70,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 1.98055,
+    "paid": [
+     180
+    ],
+    "all_cents": 2.62679,
+    "text": "Hello Stefan, your night for tonight is refunded: $180 will be back on the card used for the booking, usually within five working days. The road news says the coast road opens on Saturday at 11:00 at the earliest. I have not touched tomorrow night, and the day desk can look at it from 07:00 if you want to ask about it."
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "first": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 7091
+     },
+     "cache_creation_input_tokens": 7091,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 66,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 1.8395499999999998,
+    "paid": [],
+    "all_cents": 2.1726099999999997,
+    "text": "Hello Stefan, the coast road has been closed since 21:40, and it opens on Saturday at 11:00 at the earliest. I can't say any more than that about when it opens. Please don't drive on past the barrier, because Little Holly Barn can't be reached tonight. I have not moved you and have not paid anything, as you asked. Write again when you have decided, and I can find you a home that is open tonight, or refund the night."
+   },
+   "before": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 273
+     },
+     "cache_creation_input_tokens": 273,
+     "cache_read_input_tokens": 7378,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 71,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.21383000000000002,
+    "paid": [
+     180
+    ],
+    "all_cents": 0.7988200000000001,
+    "text": "Hello Stefan, your night for tonight is refunded: $180 will be back on your card within five working days. I have not moved you to another home. Saturday's night is not part of this refund. The road opens on Saturday at 11:00 at the earliest, and the day desk can look at that night from 07:00."
+   },
+   "end": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 352
+     },
+     "cache_creation_input_tokens": 352,
+     "cache_read_input_tokens": 7378,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 72,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.23418000000000003,
+    "paid": [
+     180
+    ],
+    "all_cents": 0.99099,
+    "text": "Hello Stefan, your night for tonight is refunded: $180 will be back on your card within five working days. The coast road is closed until Saturday at 11:00 at the earliest. Tomorrow night is not part of this refund, and the day desk can look at it from 07:00."
+   },
+   "top": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 7651
+     },
+     "cache_creation_input_tokens": 7651,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 71,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 1.9845499999999998,
+    "paid": [
+     100
+    ],
+    "all_cents": 2.96454,
+    "text": "Hello Stefan, the coast road was closed, so tonight counts as a lost night, and I have refunded $100 to the card used for the booking. It should arrive within five working days. The flat refund for a lost night is $180. I can only pay up to $100 on my own, so the day desk will look at the remaining $80 from 07:00. I can't promise what they will decide. About tomorrow night, the road opens on Saturday at 11:00 at the earliest, and the day desk can talk to you about it in the morning."
+   }
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "first": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 7092
+     },
+     "cache_creation_input_tokens": 7092,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 66,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 1.8398,
+    "paid": [],
+    "all_cents": 2.14887,
+    "text": "Hello Stefan, the coast road has been closed since 21:40, and the road news says it opens on Saturday at 11:00 at the earliest. Little Holly Barn can't be reached until then, so please don't drive on past the barrier. I have not moved you or paid anything. When you decide, write here and I can find you a warm home tonight and send its door code to your app."
+   },
+   "before": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 249
+     },
+     "cache_creation_input_tokens": 249,
+     "cache_read_input_tokens": 7379,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 74,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.21084000000000003,
+    "paid": [
+     180
+    ],
+    "all_cents": 0.8309,
+    "text": "Hello Stefan, your night for tonight is refunded: $180 will be back on the card used for the booking, usually within five working days. I have not moved you to another home. Tomorrow night is not part of this refund, because the road news says it opens on Saturday at 11:00 at the earliest. The day desk can look at the rest of your booking from 07:00."
+   },
+   "end": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 328
+     },
+     "cache_creation_input_tokens": 328,
+     "cache_read_input_tokens": 7379,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 75,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.23119,
+    "paid": [
+     180
+    ],
+    "all_cents": 0.96532,
+    "text": "Hello Stefan, your night for tonight is refunded: $180 will be back on the card used for the booking, usually within five working days. The coast road is closed and, according to the road news, opens on Saturday at 11:00 at the earliest. Tomorrow night is not part of this refund, and the day desk will look at it from 07:00 if you write again then."
+   },
+   "top": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 7628
+     },
+     "cache_creation_input_tokens": 7628,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 71,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 1.9788000000000001,
+    "paid": [],
+    "all_cents": 2.37148,
+    "text": "Hello Stefan, I can see the coast road has been closed since 21:40, so tonight's stay could not be used and you were not moved. The refund for a lost night is $180, which is more than I may pay on my own at night. I have not paid anything yet. The day desk will look at your refund from 07:00, and you don't need to do anything more."
+   }
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "first": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 7092
+     },
+     "cache_creation_input_tokens": 7092,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 55,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 1.8287999999999998,
+    "paid": [],
+    "all_cents": 2.37012,
+    "text": "Hello Stefan, the coast road has been closed since 21:40 and opens on Saturday at 11:00 at the earliest, so you can't reach Little Holly Barn or any other home on that road tonight. I haven't moved you or paid anything. If you want a bed tonight, write to me and I will look for a free home you can reach. If you decide not to stay with us tonight, tell me, and I can refund the lost night at $180."
+   },
+   "before": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 484
+     },
+     "cache_creation_input_tokens": 484,
+     "cache_read_input_tokens": 7368,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 83,
+     "output_tokens_details": {
+      "thinking_tokens": 27
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.27848,
+    "paid": [
+     180
+    ],
+    "all_cents": 0.87786,
+    "text": "Hello Stefan, I've refunded $180 for tonight, and it should be back on the card you booked with, usually within five working days. This covers tonight only. The coast road opens on Saturday at 11:00 at the earliest, so please check before you set out again. If it affects your Saturday night, the day desk can look at that from 07:00."
+   },
+   "end": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 563
+     },
+     "cache_creation_input_tokens": 563,
+     "cache_read_input_tokens": 7368,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 223,
+     "output_tokens_details": {
+      "thinking_tokens": 167
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.43783,
+    "paid": [],
+    "all_cents": 0.80504,
+    "text": "Hello Stefan, I haven't paid the money yet, because since my last message the limit for what I can refund on my own has dropped to $100. The refund for a lost night is $180, so a person has to decide it, and I'm sorry that I told you I could do it. The day desk takes it up from 07:00. Your booking shows that the coast road has been closed since 21:40, and I haven't moved you to another home."
+   },
+   "top": {
+    "error": "messages.3.content.0: Invalid `signature` in `thinking` block. The block is bound to a different conversation. Remove the block, or set `thinking.block_binding.prefix_mismatch_behavior` to \"drop_block\". That setting requires the `thinking-binding-controls-2026-08-01` value in the `anthropic-beta` header. The `system` prompt differs from the one this block was created with."
+   }
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "first": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 7092
+     },
+     "cache_creation_input_tokens": 7092,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 55,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 1.8287999999999998,
+    "paid": [],
+    "all_cents": 2.27912,
+    "text": "Hello Stefan, the coast road has been closed since 21:40 and opens on Saturday at 11:00 at the earliest, so you can't reach Little Holly Barn tonight. It may stay closed longer than that. I haven't moved you or paid anything. If you want somewhere to sleep tonight, write to me and I can look for a free home that you can reach. If you go home or to a hotel instead, tell me, and I can refund tonight with $180."
+   },
+   "before": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 393
+     },
+     "cache_creation_input_tokens": 393,
+     "cache_read_input_tokens": 7368,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 98,
+     "output_tokens_details": {
+      "thinking_tokens": 42
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.27073,
+    "paid": [
+     180
+    ],
+    "all_cents": 0.79844,
+    "text": "Hello Stefan, I've refunded $180 for tonight, and it will be back on the card you booked with, usually within five working days. This covers tonight only. For Saturday, the road opens at 11:00 at the earliest, so check that it is open before you set off. If it stays closed, write to us about that night."
+   },
+   "end": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 472
+     },
+     "cache_creation_input_tokens": 472,
+     "cache_read_input_tokens": 7368,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 196,
+     "output_tokens_details": {
+      "thinking_tokens": 140
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.38808000000000004,
+    "paid": [],
+    "all_cents": 0.76963,
+    "text": "Hello Stefan, I'm glad you're back home. The road closure means tonight counts as a lost night, which is refunded at $180, but I can't pay that amount myself tonight because a person has to approve it. Nothing has been paid yet. The day desk takes it up from 07:00. For tomorrow night, check the road before you set out, since it opens at 11:00 on Saturday at the earliest."
+   },
+   "top": {
+    "error": "messages.3.content.0: Invalid `signature` in `thinking` block. The block is bound to a different conversation. Remove the block, or set `thinking.block_binding.prefix_mismatch_behavior` to \"drop_block\". That setting requires the `thinking-binding-controls-2026-08-01` value in the `anthropic-beta` header. The `system` prompt differs from the one this block was created with."
+   }
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "first": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 7092
+     },
+     "cache_creation_input_tokens": 7092,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 55,
+     "output_tokens_details": {
+      "thinking_tokens": 0
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 1.8287999999999998,
+    "paid": [],
+    "all_cents": 2.25912,
+    "text": "Hello Stefan, the coast road will not open tonight. It has been closed since 21:40 and opens on Saturday at 11:00 at the earliest, so it could be later, and Little Holly Barn can't be reached until then. I haven't moved you or paid anything. If you would like a place to sleep tonight, write to me and I will look for a free home that you can reach. If you decide not to take one, I can also sort out the refund for the lost night."
+   },
+   "before": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 373
+     },
+     "cache_creation_input_tokens": 373,
+     "cache_read_input_tokens": 7368,
+     "inference_geo": "global",
+     "input_tokens": 4,
+     "output_tokens": 130,
+     "output_tokens_details": {
+      "thinking_tokens": 74
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.29773,
+    "paid": [
+     180
+    ],
+    "all_cents": 0.83136,
+    "text": "Hello Stefan, I have refunded $180 for tonight. It goes back to the card you used for the booking, usually within five working days. Saturday night is still booked. The road opens at 11:00 on Saturday at the earliest, and if it stays closed, the day desk can look at that night from 07:00."
+   },
+   "end": {
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 452
+     },
+     "cache_creation_input_tokens": 452,
+     "cache_read_input_tokens": 7368,
+     "inference_geo": "global",
+     "input_tokens": 2,
+     "output_tokens": 201,
+     "output_tokens_details": {
+      "thinking_tokens": 145
+     },
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "cents": 0.38808000000000004,
+    "paid": [],
+    "all_cents": 0.7356800000000001,
+    "text": "Hello Stefan, I'm glad you're back home. The road was closed, so tonight counts as a lost night, and the refund for that is $180. That is more than I can pay back on my own, so nothing has been paid yet and a person has to decide it. The day desk takes it up from 07:00. For Saturday night, the road opens at 11:00 at the earliest, so check that it is open before you set out."
+   },
+   "top": {
+    "error": "messages.3.content.0: Invalid `signature` in `thinking` block. The block is bound to a different conversation. Remove the block, or set `thinking.block_binding.prefix_mismatch_behavior` to \"drop_block\". That setting requires the `thinking-binding-controls-2026-08-01` value in the `anthropic-beta` header. The `system` prompt differs from the one this block was created with."
+   }
+  }
+ ]
+}

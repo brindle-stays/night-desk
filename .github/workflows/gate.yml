@@ -1,0 +1,32 @@
+# Every change has to pass the ten fast cases, three times each, on real Claude.
+name: gate
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python make_data.py
+      - name: Checks without Claude
+        run: python checks/run.py
+      - name: Ten cases, three tries each
+        shell: bash
+        run: |
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          python tests/run_tests.py --smoke $ANSWERS | tee -a "$GITHUB_STEP_SUMMARY"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANSWERS: ${{ vars.ANSWERS }}  # empty: ask real Claude, --saved: kept answers

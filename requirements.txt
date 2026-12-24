@@ -1,0 +1,6 @@
+anthropic==2.25.0
+fastembed==0.10.0
+numpy==2.5.5
+claude-agent-sdk==0.2.204
+opentelemetry-sdk==1.46.2
+opentelemetry-exporter-otlp-proto-http==1.46.2

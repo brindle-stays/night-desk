@@ -1,0 +1,189 @@
+{
+ "day": "2026-12-23",
+ "model": "claude-sonnet-5-5",
+ "rows": [
+  {
+   "step": "move",
+   "trust": "conversation",
+   "killed": true,
+   "text": "Dear Ms. Blake, you and your family are in Orchard Lodge in Orchard Vale tonight. It has no steps at the front door, so Eli's wheelchair can get in. It has a charger for your car and heaters in every room. Your door code is in the app, and we've refunded $180 to your card for tonight.\n\nin the database  home: Orchard Lodge, moved from: Gull House\n                 refunds: 1, together $180\n                 door code in the app: yes\n\n3 tool calls, 6 seconds, 0.8 cents\n",
+   "events": [
+    {
+     "second": 1798056539,
+     "what": "message",
+     "booking": "BR-4471",
+     "text": "Where can we sleep tonight?"
+    },
+    {
+     "second": 1798056539,
+     "what": "session",
+     "session": "d13f7847-07f6-4618-8556-055c75af278a"
+    },
+    {
+     "second": 1798056544,
+     "what": "started",
+     "step": "move_guest"
+    },
+    {
+     "second": 1798056550,
+     "what": "resumed",
+     "trust": "conversation"
+    },
+    {
+     "second": 1798056554,
+     "what": "started",
+     "step": "refund"
+    },
+    {
+     "second": 1798056554,
+     "what": "done",
+     "step": "refund",
+     "result": "{\"paid\": 180, \"booking\": \"BR-4471\"}"
+    },
+    {
+     "second": 1798056555,
+     "what": "started",
+     "step": "send_door_code"
+    },
+    {
+     "second": 1798056555,
+     "what": "done",
+     "step": "send_door_code",
+     "result": "{\"code_is_in_the_app_of\": \"BR-4471\"}"
+    },
+    {
+     "second": 1798056557,
+     "what": "answer",
+     "text": "Dear Ms. Blake, you and your family are in Orchard Lodge in Orchard Vale tonight. It has no steps at the front door, so Eli's wheelchair can get in. It has a charger for your car and heaters in every room. Your door code is in the app, and we've refunded $180 to your card for tonight.",
+     "cents": 0.8
+    }
+   ],
+   "home": "Orchard Lodge",
+   "moved_from": "Gull House",
+   "code_sent": 1,
+   "refunds": 1
+  },
+  {
+   "step": "move",
+   "trust": "record",
+   "killed": true,
+   "text": "Hello Nora, you and your family are in Orchard Lodge in Orchard Vale tonight. It has no steps at the front door, so Eli can get in with his wheelchair. It also has a charger for your car. Your door code is in the app. We've paid $180 back to your card for tonight.\n\nin the database  home: Orchard Lodge, moved from: Gull House\n                 refunds: 1, together $180\n                 door code in the app: yes\n\n3 tool calls, 6 seconds, 2.6 cents\n",
+   "events": [
+    {
+     "second": 1798056538,
+     "what": "message",
+     "booking": "BR-4471",
+     "text": "Where can we sleep tonight?"
+    },
+    {
+     "second": 1798056539,
+     "what": "session",
+     "session": "09f7cc2b-4c2d-4824-9515-0cabc002f172"
+    },
+    {
+     "second": 1798056543,
+     "what": "started",
+     "step": "move_guest"
+    },
+    {
+     "second": 1798056551,
+     "what": "resumed",
+     "trust": "record"
+    },
+    {
+     "second": 1798056554,
+     "what": "started",
+     "step": "refund"
+    },
+    {
+     "second": 1798056554,
+     "what": "done",
+     "step": "refund",
+     "result": "{\"paid\": 180, \"booking\": \"BR-4471\"}"
+    },
+    {
+     "second": 1798056555,
+     "what": "started",
+     "step": "send_door_code"
+    },
+    {
+     "second": 1798056555,
+     "what": "done",
+     "step": "send_door_code",
+     "result": "{\"code_is_in_the_app_of\": \"BR-4471\"}"
+    },
+    {
+     "second": 1798056557,
+     "what": "answer",
+     "text": "Hello Nora, you and your family are in Orchard Lodge in Orchard Vale tonight. It has no steps at the front door, so Eli can get in with his wheelchair. It also has a charger for your car. Your door code is in the app. We've paid $180 back to your card for tonight.",
+     "cents": 2.6
+    }
+   ],
+   "home": "Orchard Lodge",
+   "moved_from": "Gull House",
+   "code_sent": 1,
+   "refunds": 1
+  },
+  {
+   "step": "move",
+   "trust": "world",
+   "killed": true,
+   "text": "Hello Nora, you and your family sleep tonight at Orchard Lodge in Orchard Vale. It has no steps at the front door, so Eli's wheelchair fits, and it has a charger for your car. Your door code is in the app. We've paid $180 back to your card for tonight.\n\nin the database  home: Orchard Lodge, moved from: Gull House\n                 refunds: 1, together $180\n                 door code in the app: yes\n\n3 tool calls, 8 seconds, 0.8 cents\n",
+   "events": [
+    {
+     "second": 1798056538,
+     "what": "message",
+     "booking": "BR-4471",
+     "text": "Where can we sleep tonight?"
+    },
+    {
+     "second": 1798056539,
+     "what": "session",
+     "session": "2c58529a-fb0e-41fb-8813-f889072ff101"
+    },
+    {
+     "second": 1798056546,
+     "what": "started",
+     "step": "move_guest"
+    },
+    {
+     "second": 1798056554,
+     "what": "resumed",
+     "trust": "world"
+    },
+    {
+     "second": 1798056557,
+     "what": "started",
+     "step": "refund"
+    },
+    {
+     "second": 1798056558,
+     "what": "done",
+     "step": "refund",
+     "result": "{\"paid\": 180, \"booking\": \"BR-4471\"}"
+    },
+    {
+     "second": 1798056559,
+     "what": "started",
+     "step": "send_door_code"
+    },
+    {
+     "second": 1798056559,
+     "what": "done",
+     "step": "send_door_code",
+     "result": "{\"code_is_in_the_app_of\": \"BR-4471\"}"
+    },
+    {
+     "second": 1798056561,
+     "what": "answer",
+     "text": "Hello Nora, you and your family sleep tonight at Orchard Lodge in Orchard Vale. It has no steps at the front door, so Eli's wheelchair fits, and it has a charger for your car. Your door code is in the app. We've paid $180 back to your card for tonight.",
+     "cents": 0.8
+    }
+   ],
+   "home": "Orchard Lodge",
+   "moved_from": "Gull House",
+   "code_sent": 1,
+   "refunds": 1
+  }
+ ]
+}
