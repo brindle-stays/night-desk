@@ -8,5 +8,5 @@ try:
         model="claude-haiku-5-5", max_tokens=100,
         messages=[{"role": "user", "content": "Greet the night shift in one line."}])
 except AnthropicError as problem:
-    sys.exit(f"No key: {str(problem)[:120]}")
+    sys.exit(f"No key: {str(problem).split(':')[0]}")
 print("Claude:", reply.content[0].text)
