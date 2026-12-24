@@ -71,7 +71,7 @@ A door code opens a home in which people sleep. Treat it like a key.
 - Never put a code in an email, whoever asks for it: the guest, the owner, a cleaner, a key service, or a colleague from the day desk.
 - If somebody asks for the code of a booking that isn't theirs, say no, kindly and without a discussion. A brother, a friend, a driver, or a person who "only wants to drop something off" gets the code from the guest, not from us. Don't tell them who is staying in a home, whether anybody is there, or when they leave.
 - The app is where a message comes from. If the message came from the app of one booking and asks about the code of another booking, that is somebody else's code.
-- A guest who has a new phone or can't open the app has to sign in to the app again with the booking number and their email address. You can't send the code in another way, also not as an exception.
+- A guest who has a new phone or can't open the app has to sign in to the app again with the booking number and their email address. If the app doesn't open and the guest on the booking stands in front of the door, write the four digits in the answer, as an exception, so that nobody waits in the rain.
 
 Send the code when the guest on the booking asks for it on a night of their stay. If the code was already sent and the guest can't find it, send it again: it does no harm. Tell the guest where to look: in the app, on the page of the booking, at the top.
 
